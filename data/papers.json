@@ -32,6 +32,43 @@
     "groups": []
   },
   {
+    "id": "a78c23392954",
+    "title": "A scaled testing method for vibration response of frictionally damped turbine blades",
+    "abstract": "Large excitation forces and Underplatform Damper (UPD) centrifugal preloads are difficult to reproduce in non-rotating turbine-blade tests. An invariant theory linking excitation force, contact normal load and friction coefficient is developed, and a dimensionless parameter is introduced. Operating conditions with the same value of this dimensionless parameter exhibit geometrically similar hysteresis loops and coincident normalized frequency-response curves. Theoretical deduction and nonlinear forced-response simulations verify the theory. The resulting scaled testing method combines low-load vibration tests and interface friction measurements to predict responses at higher excitation forces and normal loads. The method is first validated on a simplified blade–UPD system at three invariant levels and excitation-force scaling ratios up to 2.4. Within each level, normalized frequency-response curves remain similar, with peak-response errors below 10% and resonance-frequency deviations up to approximately 0.49%. Paired comparisons yield average peak-response errors of 14.75% when friction coefficient variation is neglected and 5.81% when considered. The method is then applied to a practical gas turbine blade–UPD system on a purpose-built rig capable of applying blade-root clamping and UPD pressing preloads up to 1000 kN and 4 kN, respectively. For doubled excitation force, the prediction errors are 1.8% in resonance amplitude and 0.09% in resonance frequency; neglecting friction coefficient variation increases the amplitude error to 18.4%. The method enables effective, economical scaled vibration testing.",
+    "authors": [
+      "Pu Wang",
+      "Yu Fan",
+      "Qian Gao",
+      "Yaguang Wu",
+      "Dayi Zhang"
+    ],
+    "affiliations": [
+      "Beihang University",
+      "School of Energy and Power Engineering, Beihang University, Beijing 100191, China"
+    ],
+    "date": "2026-11-01",
+    "year": 2026,
+    "url": "https://doi.org/10.1016/j.cja.2026.104577",
+    "venue": "Chinese Journal of Aeronautics",
+    "source": "OpenAlex",
+    "pdf_url": "",
+    "summary_zh": "针对非旋转状态下涡轮叶片摩擦阻尼试验难以复现大激振力与缘板阻尼器(UPD)离心预载的问题，提出连接激振力、接触法向载荷与摩擦系数的不变量理论并引入无量纲参数，使同参数工况具有几何相似的迟滞回线与归一化频响曲线，进而建立缩比试验方法。",
+    "method": "理论推导结合非线性强迫响应数值仿真，并在简化叶片-UPD系统与实机叶片专用试验台上开展低载振动与界面摩擦测量验证。",
+    "innovation": "提出激振力-接触法向载荷-摩擦系数不变量与无量纲参数，实现低载试验外推高载响应，并量化摩擦系数变化对预测精度的影响。",
+    "conclusions": "简化系统峰值响应误差低于10%、共振频率偏差约0.49%；实机叶片激振力加倍时共振幅值误差1.8%、频率误差0.09%，忽略摩擦系数变化幅值误差增至18.4%。",
+    "limitations": "方法依赖摩擦系数测量精度与几何相似假设，未涉及旋转离心场与气动激励的真实耦合效应。",
+    "tags": [
+      "叶片流致振动抑制/控制",
+      "实验测量",
+      "解析/降阶模型"
+    ],
+    "relevance": 2,
+    "relevance_reason": "论文研究摩擦阻尼叶片振动响应的缩比试验与不变量预测方法，属泛化叶片振动控制，未涉及RI-NSV机理或预测。",
+    "has_fulltext": false,
+    "fetched_at": "2026-11-30",
+    "groups": []
+  },
+  {
     "id": "597fc2e836e0",
     "title": "Flow characteristics of an S-shaped inlet with submerged bleed array flow control",
     "abstract": "S-shaped inlets are typically subjected to thick incoming boundary layers, which critically degrade the aerodynamic performance at the Aerodynamic Interface Plane (AIP). To mitigate these adverse effects, a novel Submerged Bleed Array (SBA) is proposed and investigated. Numerical simulations and wind tunnel experiments are performed at a freestream Mach number of 0.75 under three distinct boundary layer thicknesses to evaluate the influence of the SBA on the internal flow structure and inlet performance. The results demonstrate that the SBA effectively captures and removes low-energy fluid upstream of the inlet, thereby significantly suppressing large-scale flow separation along the lower wall. Implementation of the SBA substantially improves the total pressure recovery coefficient at the AIP, and the improvement increases as the AIP Mach number ( Ma AIP ) decreases. Under the three tested boundary layer thickness conditions, the maximum improvements in total pressure recovery coefficient are 1.5%, 2.9%, and 3.0%, respectively. The maximum suppression of the total pressure distortion index occurs within the Ma AIP range of 0.40–0.50, with reductions of up to 63.3%, 63.0%, and 61.8% for the three configurations, respectively. Furthermore, Liutex vortex identification and circulation quantification under the B30 boundary layer condition show that at Ma AIP = 0.41, the SBA effectively reduces both the spatial scale and core intensity of vortex structures within the inlet.",
@@ -451,6 +488,46 @@
     "relevance_reason": "论文研究合成射流作动器的性能与能效权衡，属于流动控制执行器层面，未直接涉及RI-NSV机理、预测或控制，但对风扇/压气机流动控制作动器选型有参考价值。",
     "has_fulltext": false,
     "fetched_at": "2026-11-16",
+    "groups": []
+  },
+  {
+    "id": "39b94b00689b",
+    "title": "Unsteady flow mechanisms induced by leading edge erosion of a subsonic airfoil inside and outside the self-similarity region",
+    "abstract": "Leading-edge erosion and low Reynolds number effect are the important factors influencing the deterioration of the aerodynamic performance of the fan blades in aeroengines. This study focuses on the typical subsonic blade airfoils of fan rotor blade. For both the original airfoil and the eroded airfoil with complex leading-edge erosion morphologies, the large eddy simulation was employed to investigate the unsteady mechanism of aerodynamic degradation caused by leading-edge erosion under high and low Reynolds number conditions. The results show that when the flow is in the self-similarity region, after the leading edge is eroded, significant turbulent fluctuation will be excited at the leading edge and induce high and low-speed streaks extending along the suction side. The boundary layer loses more energy due to the turbulent pulsations and simultaneously accelerates the shedding frequency and evolution process of the Kelvin-Helmholtz (K-H) vortex in the trailing edge separation zone. More ordered kinetic energy of the main flow is transferred to the large-scale energy-containing vortex structures and is dissipated by the induced small-scale vortices. At the same time, there are stronger nonlinear interactions and randomness in the flow field. These factors ultimately lead to an increase in flow loss and the degradation of the aerodynamic performance for the eroded airfoil. At low Reynolds numbers, the environment with high viscosity and strong damping suppresses the turbulence, causing the strong fluctuation structure at the leading edge and the high and low speed streaks on the suction side to disappear. The nonlinear effects are weak and the energy cascade process is blocked. The original and the eroded airfoils have similar K-H vortex shedding frequencies, vortex structure evolution processes, and dynamic behaviors of the dominant flow modes, resulting in the two airfoils having similar aerodynamic performances.",
+    "authors": [
+      "Lei SHI",
+      "Yuxiang Zheng",
+      "Wenhui Yang",
+      "Shuhan Guo",
+      "Xueyang Zhang"
+    ],
+    "affiliations": [
+      "Civil Aviation University of China",
+      "Key Laboratory of Civil Aircraft Airworthiness Technology, Civil Aviation University of China, Tianjin 300300, China",
+      "Sino-European Institute of Aviation Engineering, Civil Aviation University of China, Tianjin 300300, China",
+      "University of Southampton",
+      "Department of Aeronautics and Astronautics, University of Southampton, Southampton SO17 1BJ, United Kingdom",
+      "Engineering Techniques Training Center, Civil Aviation University of China, Tianjin 300300, China"
+    ],
+    "date": "2026-10-01",
+    "year": 2026,
+    "url": "https://doi.org/10.1016/j.cja.2026.104523",
+    "venue": "Chinese Journal of Aeronautics",
+    "source": "OpenAlex",
+    "pdf_url": "",
+    "summary_zh": "针对风扇转子典型亚声速翼型，采用大涡模拟研究前缘侵蚀在高低雷诺数下诱发非定常流动的机理。自相似区内侵蚀激发前缘湍流脉动与吸力面高低速条带，加速尾缘K-H涡脱落并增大流动损失；低雷诺数下强黏性阻尼抑制上述结构，两翼型气动性能趋近。",
+    "method": "采用大涡模拟（LES）对原始及复杂前缘侵蚀形态的亚声速翼型进行数值仿真，覆盖自相似区与非自相似区的高、低雷诺数工况。",
+    "innovation": "聚焦真实复杂前缘侵蚀形态，系统对比自相似区内外的非定常流动机理，揭示雷诺数对侵蚀诱导湍流结构与K-H涡演化的调制作用。",
+    "conclusions": "自相似区内侵蚀激发前缘强湍流脉动与吸力面条带，加速K-H涡脱落并增大损失；低雷诺数下强阻尼抑制湍流，原始与侵蚀翼型K-H涡脱落频率及气动性能相近。",
+    "limitations": "仅针对二维亚声速翼型开展LES，未考虑旋转、叶尖间隙与三维叶片几何，且缺乏实验验证。",
+    "tags": [
+      "数值仿真",
+      "其他"
+    ],
+    "relevance": 2,
+    "relevance_reason": "论文研究前缘侵蚀诱导的非定常流动与K-H涡机理，未涉及旋转不稳定性或非同步振动，但对风扇叶片流致振动背景下的非定常流动机理有间接参考价值。",
+    "has_fulltext": false,
+    "fetched_at": "2026-11-30",
     "groups": []
   },
   {
@@ -914,6 +991,47 @@
     "relevance_reason": "论文研究主动流动控制对失速起始模式转变的影响，涉及近失速扰动与流动控制，但未直接连接旋转不稳定性导致的非同步振动。",
     "has_fulltext": false,
     "fetched_at": "2026-09-21",
+    "groups": []
+  },
+  {
+    "id": "96eefad18acd",
+    "title": "Experimental deep reinforcement learning control of dynamic stall using plasma actuation",
+    "abstract": "The pitch motion of helicopter rotors easily induces dynamic stall, leading to a significant reduction in lift during the downstroke, which severely constrains rotor performance. There is an urgent need to develop efficient flow control methods. Existing open-loop and closed-loop control approaches mostly rely on manually setting parameters and control laws based on empirical knowledge, making it difficult to adapt to the periodic, unsteady flow of dynamic stall and leaving room for optimization in control efficacy. This paper conducts an experimental study on plasma-actuated control of airfoil dynamic stall based on Deep Reinforcement Learning (DRL). An adaptive closed-loop control framework based on the Dueling Deep Q-Network (Dueling DQN) algorithm was constructed, and the learning capability of the agent and the control effectiveness of the plasma actuation were validated under multiple reduced frequencies. The results indicate that when real-time lift is used as the reward, the optimal control strategy learned by the agent at a reduced frequency of 0.05 can increase the average lift by 9.83% and reduce the hysteresis loop area by 36.47%. Furthermore, by introducing an action penalty term into the reward function, the agent can autonomously identify high-benefit control region, concentrating the actuation actions on the downstroke where separation is severe, and avoid inefficient control during the upstroke. Consequently, while sacrificing a slight lift gain, the actuation energy consumption is reduced to 40% of that required by open-loop control. Physically, plasma actuation enhances the motion of the shear layer, promotes mixing between high- and low-energy fluids, delays the flow separation point, and effectively suppresses the development of separation. This study confirms the adaptive potential of DRL in the closed-loop control of dynamic stall, providing a new approach for achieving efficient, low-energy-consumption flow control.",
+    "authors": [
+      "Fuyao Zhang",
+      "Hua Liang",
+      "Hesen Yang",
+      "Haohua Zong",
+      "Zhi Su",
+      "Jie CHEN",
+      "Ziqi Fang"
+    ],
+    "affiliations": [
+      "Air Force Engineering University",
+      "National Key Lab of Aerospace Power System and Plasma Technology, Air Force Engineering University, Xi’an 710038, China",
+      "Xi'an Jiaotong University",
+      "School of Mechanical Engineering, Xi’an Jiaotong University, Xi’an 710049, China",
+      "School of Aerospace Engineering, Xi’an Jiaotong University, Xi’an 710049, China"
+    ],
+    "date": "2026-09-01",
+    "year": 2026,
+    "url": "https://doi.org/10.1016/j.cja.2026.104506",
+    "venue": "Chinese Journal of Aeronautics",
+    "source": "OpenAlex",
+    "pdf_url": "",
+    "summary_zh": "本文针对直升机旋翼动态失速问题，实验研究了基于深度强化学习（Dueling DQN）的等离子体激励自适应闭环控制。在多个折合频率下验证了智能体学习能力与控制效果，实时升力奖励下平均升力提升9.83%、迟滞环面积减小36.47%，引入动作惩罚后能耗降至开环控制的40%。",
+    "method": "风洞实验结合Dueling DQN深度强化学习闭环控制，等离子体激励器作用于俯仰振荡翼型，折合频率0.05等多个工况，以实时升力为奖励信号。",
+    "innovation": "将Dueling DQN深度强化学习用于等离子体激励动态失速闭环控制，并在奖励函数中引入动作惩罚项，使智能体自主识别高收益控制区域、按需施加激励以降低能耗。",
+    "conclusions": "折合频率0.05时平均升力提高9.83%、迟滞环面积减小36.47%；引入动作惩罚后激励集中于下俯程分离严重区，能耗降至开环控制的40%，仅牺牲少量升力增益。",
+    "limitations": "研究对象为二维翼型动态失速，非叶轮机械旋转不稳定性；实验折合频率与雷诺数范围有限，奖励函数依赖实时升力测量，向风扇/压气机RI-NSV场景迁移尚需验证。",
+    "tags": [
+      "实验测量",
+      "其他"
+    ],
+    "relevance": 2,
+    "relevance_reason": "论文研究翼型动态失速的强化学习流动控制，与风扇/压气机RI-NSV机理无直接关联，但其自适应闭环控制与按需激励降耗思路对叶片流致振动控制有参考价值。",
+    "has_fulltext": false,
+    "fetched_at": "2026-11-30",
     "groups": []
   },
   {
@@ -2369,6 +2487,43 @@
     "groups": []
   },
   {
+    "id": "449cd36db128",
+    "title": "Separation characteristics and competitive mechanism of corner sepa ration and mid-span separation in a high-speed compressor cascade at low Reynolds numbers",
+    "abstract": "Under low-Reynolds-number ( Re ) conditions, compressor performance deteriorates markedly due to complex boundary layer separation phenomena. While both corner separation and mid-span separation bubble are known sources of loss, their interaction, particularly how they compete or merge under low- Re flows, remains poorly characterized. To unravel their unsteady interaction, this study employs Large Eddy Simulation (LES) to investigate the influence of low- Re on mid-span separation and corner separation in a high-speed compressor cascade. LES predictions, validated against experimental data, accurately capture the complex three-dimensional flow within the corner region. The analysis reveals two critical Reynolds numbers governing distinct flow regimes. Below Critical Re 1 (1.5 × 10 5 -1.8 × 10 5 ), the mid-span laminar separation bubble bursts into open separation, triggering rapid boundary-layer thickening and wake expansion, resulting in a surge in loss, while corner separation is suppressed and merges with mid-span separation. Above Critical Re 2 (around 2.0 × 10 5 -2.5 × 10 5 ), the mid-span outlet flow angle exhibits a negligible increase as Re decreases. However, between Critical Re 1 and Critical Re 2 , the rate of increase sharpens significantly. In contrast, the corner region shows an opposing flow angle response. Moreover, as Re decreases to below Critical Re 2 , the dominant loss shifts from corner separation to profile loss. A competitive mechanism between mid-span separation and corner separation, driven by the corner cross-flow, is also uncovered. Below Critical Re 2 , this crossflow intensifies mid-span transition, promotes spanwise redistribution of disturbance energy, and alters the total pressure loss distribution. The revealed competitive mechanism and the critical Reynolds numbers identified in this study form a crucial foundation for designing compressor aerodynamics that can control separation and minimize losses under challenging low- Re conditions.",
+    "authors": [
+      "Qiang Liu",
+      "Peiqiang LU",
+      "Chongshan Liu",
+      "Dingxi Wang"
+    ],
+    "affiliations": [
+      "Northwestern Polytechnical University",
+      "School of Power and Energy, Northwestern Polytechnical University, Xi’an 710129, China",
+      "Science and Technology on Altitude Simulation Laboratory, Mianyang 621000, China"
+    ],
+    "date": "2026-06-22",
+    "year": 2026,
+    "url": "https://doi.org/10.1016/j.cja.2026.104296",
+    "venue": "Chinese Journal of Aeronautics",
+    "source": "OpenAlex",
+    "pdf_url": "",
+    "summary_zh": "该研究采用大涡模拟（LES）研究低雷诺数下高速压气机叶栅中角区分离与中展向分离泡的非定常相互作用，识别出两个临界雷诺数（1.5×10^5-1.8×10^5和2.0×10^5-2.5×10^5），揭示了中展向分离与角区分离的竞争机制及角区横流的关键驱动作用。",
+    "method": "基于LES的数值模拟，针对高速压气机叶栅，在低雷诺数（约10^5量级）工况下开展，并与实验数据对比验证。",
+    "innovation": "首次系统揭示低雷诺数下中展向分离与角区分离的竞争机制，识别出两个临界雷诺数并阐明角区横流在分离模式转换中的驱动作用。",
+    "conclusions": "低于临界Re1（1.5×10^5-1.8×10^5）时中展向分离泡破裂为开分离，损失激增；低于临界Re2（约2.0×10^5-2.5×10^5）时主导损失由角区分离转向型面损失。",
+    "limitations": "研究基于叶栅模型，未考虑真实转子旋转效应和叶尖间隙，且仅针对低雷诺数条件。",
+    "tags": [
+      "数值仿真",
+      "失速/喘振机理",
+      "其他"
+    ],
+    "relevance": 2,
+    "relevance_reason": "论文研究低雷诺数下压气机叶栅分离竞争机制，未直接涉及旋转不稳定性或非同步振动，但为理解压气机内部非定常流动分离提供参考。",
+    "has_fulltext": false,
+    "fetched_at": "2026-11-30",
+    "groups": []
+  },
+  {
     "id": "fc4872ec998c",
     "title": "Acoustic resistance of can-annular combustor–turbine gaps",
     "abstract": "We quantify acoustic resistance of the gap between a can-annular combustor and high-pressure turbine, using an experimentally validated time-marching computational approach. Adjacent cans oscillating in antiphase drive an unsteady flow through the combustor--turbine gap, creating a vortex sheet, dissipating acoustic energy, and affecting thermoacoustic stability. We use unsteady Reynolds-averaged Navier--Stokes simulations of two-can sectors to excite the antiphase mode and study two cases: a laboratory-scale experiment, and a realistic industrial gas turbine. Predictions of resistance for the validation case agree with measurements to a root-mean-square error of 8\\%, allowing for asymmetry of the real apparatus. Further results show linear dependence of quasi-steady resistance on through-gap bias and streamwise Mach numbers, with slope varying from 1.04 to 1.65 across gap lengths due to two-dimensional mean flow effects. In the industrial case, parametric studies of gap length and trailing edge thickness show resistance scales with a trailing-edge Strouhal number, and that vortex shedding is the dominant mechanism driving frequency trends. Approaching the characteristic Strouhal number of 0.2, vortex shedding acts as a source of acoustic energy and resistance falls to zero. By inhibiting vortex shedding, short gaps, vane clocking and coolant flow are shown to increase resistance at high frequencies by up to a factor of 5. Our findings demonstrate quantitative prediction of gap resistance, where existing analytical models fail, and provide design guidance on sensitivities to geometry and the underlying fluid dynamics in can-annular combustors.",
@@ -3144,6 +3299,48 @@
     "has_fulltext": false,
     "fetched_at": "2026-05-25",
     "groups": []
+  },
+  {
+    "id": "aa0c8f2ec1a4",
+    "title": "Impacts of blade loading on axial compressor flow instability and desensitization to tip clearance",
+    "abstract": "Tip Clearance (TC) significantly impacts compressor steady characteristics and Stall Margin (SM). Due to inevitable TC variation during operation, ensuring flow instability improvement and performance desensitization to TC is crucial. This study investigated a low-speed compressor with different blade loading rotors under varying TC. The Stall Point (SP) evolution reveals that both after-loaded rotors exhibit SM improvement within entire TC range. Specifically, the hybrid rotor (UAL) delivers the greatest ability to improve flow instability, achieving a SM enhancement of at least 11.3% relative to the fore-loaded rotor (Origin). The stability prediction model confirms that stall perturbations are localized near the rotor tip region, with UAL exhibiting the narrowest spatial extent and the lowest peak magnitude, which are validated by numerical and experimental Tip Leakage Flow (TLF) analyses. By unloading the tip leading edge, after-loaded rotors weaken the tip leakage vortex intensity and confine its extent. Additionally, UAL achieves radial redistribution of rotor loading toward the hub, substantially reducing tip loading. Notably, the fully After-Loaded rotor (AL) demonstrates minimal variation of performance within (0.6%-0.9%) c , indicating desensitization to TC. With the TLF features exhibiting minimal sensitivity to TC, AL’s SP mass flow rate change to TC is only 64.4% of Origin.",
+    "authors": [
+      "Dengke Xu",
+      "周泽宇",
+      "Jiahao Hu",
+      "Lujia Liu",
+      "Ming ZHANG",
+      "Dakun Sun",
+      "Xiaofeng Sun"
+    ],
+    "affiliations": [
+      "Beihang University",
+      "Research Institute of Aeroengine, Beihang University, Beijing 100191, China",
+      "School of Energy and Power Engineering, Beihang University, Beijing 100191, China"
+    ],
+    "date": "2026-05-21",
+    "year": 2026,
+    "url": "https://doi.org/10.1016/j.cja.2026.104261",
+    "venue": "Chinese Journal of Aeronautics",
+    "source": "OpenAlex",
+    "pdf_url": "",
+    "summary_zh": "本研究针对低速压气机在不同叶尖间隙下，考察了三种叶片载荷分布转子（前加载Origin、混合加载UAL、全后加载AL）的失速点演化与性能敏感性。通过稳定性预测模型结合数值与实验叶尖泄漏流分析发现，后加载转子削弱叶尖泄漏涡强度并缩小其空间范围，其中UAL失速裕度提升至少11.3%，AL对叶尖间隙变化呈去敏感化，失速点流量变化仅为Origin的64.4%。",
+    "method": "低速压气机多转子变叶尖间隙实验测量，结合稳定性预测模型与数值模拟分析叶尖泄漏流特征及失速扰动空间分布。",
+    "innovation": "从叶片载荷径向再分配角度提出后加载改型以削弱叶尖泄漏涡并实现性能对叶尖间隙的去敏感化，量化了不同载荷分布对失速扰动空间范围与幅值的影响。",
+    "conclusions": "后加载转子在全叶尖间隙范围内提升失速裕度，UAL相对Origin提升至少11.3%；AL性能变化仅0.6%-0.9%叶尖间隙，失速点流量对间隙变化仅为Origin的64.4%。",
+    "limitations": "研究限于低速压气机与特定转子改型，未涉及高速可压缩效应、非同步振动响应及实际运行工况验证。",
+    "tags": [
+      "叶尖间隙",
+      "失速/喘振机理",
+      "稳定性建模"
+    ],
+    "relevance": 3,
+    "relevance_reason": "论文研究叶尖泄漏流与近失速扰动空间特征及载荷改型对失速裕度的控制，涉及RI相关叶尖扰动机制但未直接关联非同步振动。",
+    "has_fulltext": false,
+    "fetched_at": "2026-11-30",
+    "groups": [
+      "Beihang BUAA"
+    ]
   },
   {
     "id": "0911e940c85e",
@@ -5123,6 +5320,41 @@
     "groups": []
   },
   {
+    "id": "4a4814f71384",
+    "title": "Shape optimisation to enhance flow-induced vibration of a cylinder using Bayesian optimisation",
+    "abstract": "Bayesian optimisation with Gaussian process regression was performed to optimise the shape of an elastically mounted cylinder undergoing transverse flow-induced vibration. The vibration amplitude and mean power coefficient were obtained from two-dimensional numerical simulations, with Reynolds number $Re = 100$. First, shape optimisation was performed to maximise the amplitude of undamped vibrations. The optimised shape was found to be a thin crescent cylinder aligned perpendicular to the oncoming flow. The optimised shapes exhibited simultaneous vortex-induced vibration and galloping, a response which was not observed for other cylinder geometries at the same Reynolds number. Shape optimisation was also performed to maximise the power coefficient, where the power generation device was modelled as a linear damper. The power-optimised cylinders were also thin crescents, but with greater curvature compared with the amplitude-optimised cylinders. Compared with a circular cylinder, improvements in the power coefficient and efficiency of up to $523\\,\\%$ and $152\\,\\%$, respectively, were obtained.",
+    "authors": [
+      "S.J. Terrington",
+      "Mark Christopher Thompson",
+      "Kerry Hourigan"
+    ],
+    "affiliations": [
+      "Monash University",
+      "Fluids Laboratory for Aeronautical and Industrial Research (FLAIR), Department of Mechanical and Aerospace Engineering, Monash University , Melbourne, VIC 3800, Australia"
+    ],
+    "date": "2025-12-10",
+    "year": 2025,
+    "url": "https://doi.org/10.1017/jfm.2025.10901",
+    "venue": "Journal of Fluid Mechanics",
+    "source": "OpenAlex",
+    "pdf_url": "",
+    "summary_zh": "本文采用高斯过程回归贝叶斯优化方法，对弹性安装圆柱在横向流致振动中的截面形状进行优化。基于Re=100二维数值模拟，以振动幅值和平均功率系数为目标，发现最优形状为垂直于来流的薄月牙形，可同时激发涡激振动与驰振，功率系数与效率较圆圆柱分别提升523%和152%。",
+    "method": "二维数值模拟（Re=100）结合高斯过程回归贝叶斯优化，弹性安装圆柱横向流致振动，线性阻尼器建模发电装置。",
+    "innovation": "将贝叶斯优化与高斯过程回归引入流致振动圆柱形状优化，发现薄月牙形可同时激发VIV与驰振，并分别以振幅和功率为目标获得不同曲率的最优形状。",
+    "conclusions": "振幅最优形状为垂直于来流的薄月牙形，可同时出现VIV与驰振；功率最优形状曲率更大，功率系数和效率较圆圆柱最高提升523%和152%。",
+    "limitations": "仅限Re=100二维层流模拟与单圆柱横向振动，未考虑三维效应、高雷诺数及叶轮机械旋转环境。",
+    "tags": [
+      "叶片流致振动抑制/控制",
+      "数值仿真",
+      "其他"
+    ],
+    "relevance": 2,
+    "relevance_reason": "论文研究圆柱流致振动的形状优化与VIV/驰振控制，属泛化流致振动控制，未涉及风扇/压气机RI-NSV机理、预测或控制，但对叶片流致振动抑制有方法参考价值。",
+    "has_fulltext": false,
+    "fetched_at": "2026-11-30",
+    "groups": []
+  },
+  {
     "id": "a0b855c96c80",
     "title": "Predictions of Flow Distortions Inside a Serpentine Diffuser from Large-Eddy Simulations",
     "abstract": "This study examines the flow separation and the resulting pressure distortions at the exit plane of a serpentine diffuser operating at both subsonic and transonic conditions. Wall-modeled large-eddy simulations (WMLESs) using the charLES flow solver are performed at three exit-plane Mach numbers, [Formula: see text]. First, it is shown that the onset of flow separation inside a serpentine diffuser may experience strong, nonlocal history effects. A grid refinement study consisting of five grids (from 30 million to 3 billion cells) is conducted. The computations with the recently proposed dynamic tensor-coefficient Smagorinsky subgrid-scale and sensor-aided nonequilibrium wall models compare favorably with experimental measurements for the pressure recovery and azimuthal flow distortion at all Mach numbers. The predicted pressure recovery and azimuthal flow distortion are shown to be within 0.3 and 7%, respectively, of the experimental data. However, the simulations underpredict the maximum azimuthal distortion in comparison to the experiments for all conditions. Statistical comparisons of the dynamic azimuthal flow distortions suggest that the present LES reasonably captures the ring-averaged mean distortions and the statistical distributions of the distortion around the mean. Extreme events are underestimated by the present simulations, potentially highlighting that significantly longer integration times may be necessary.",
@@ -7068,6 +7300,44 @@
       "Imperial Aeroelasticity",
       "ITP Aero / UPM"
     ]
+  },
+  {
+    "id": "f270e7e94782",
+    "title": "Goal-Oriented Feature Extraction: A Novel Approach to Enhance Data-Driven Surrogate Models",
+    "abstract": "Surrogate models can replace the parametric full-order model (FOM) with an approximation model, which can significantly improve the efficiency of optimization and reduce the complexity of engineering systems. However, due to limitations in efficiency and accuracy, the applications of high-dimensional surrogate models remain challenging. In the present study, we propose a method to extract hidden features to simplify high-dimensional problems and improve the accuracy and robustness of surrogate models. We establish a goal-oriented feature extraction neural network using indirect supervised learning. Then, we constrain the distance between hidden features based on differences in the target output. The proposed hidden-feature learning method can significantly reduce the dimensionality and nonlinearity of the surrogate model to improve the modeling accuracy and generalization capability. To demonstrate the efficiency of our proposed ideas, we conduct numerical experiments on three popular surrogate models. The modeling results of typical high-dimensional mathematical cases and aerodynamic performance cases of RAE2822 airfoils and ONERA M6 wings show that goal-oriented feature extraction significantly improves the modeling accuracy. Goal-oriented feature extraction can also effectively reduce the error distribution of prediction cases and the differences in convergence and robustness caused by different data-driven surrogate models.",
+    "authors": [
+      "Xu Wang",
+      "Ruiqi Huang",
+      "Jiaqing Kou",
+      "Hui Tang",
+      "Weiwei Zhang"
+    ],
+    "affiliations": [
+      "Hong Kong Polytechnic University",
+      "The Hong Kong Polytechnic University",
+      "Northwestern Polytechnical University"
+    ],
+    "date": "2025-09-25",
+    "year": 2025,
+    "url": "https://doi.org/10.2514/1.j065638",
+    "venue": "AIAA Journal",
+    "source": "OpenAlex",
+    "pdf_url": "",
+    "summary_zh": "本文提出一种面向目标特征提取的神经网络方法，通过间接监督学习提取高维问题的隐藏特征，并依据目标输出差异约束隐藏特征间距离，从而降低代理模型维度与非线性。在RAE2822翼型和ONERA M6机翼气动性能算例上验证，显著提升建模精度与鲁棒性。",
+    "method": "数值方法：构建面向目标特征提取神经网络，采用间接监督学习与特征距离约束，在三种常用代理模型上开展高维数学算例及RAE2822翼型、ONERA M6机翼气动性能数值实验。",
+    "innovation": "提出面向目标特征提取的间接监督学习策略，利用目标输出差异约束隐藏特征距离，降低高维代理模型维度与非线性，提升精度与泛化能力。",
+    "conclusions": "面向目标特征提取显著提高高维数学与气动算例的建模精度，有效降低预测误差分布，并减小不同数据驱动代理模型在收敛性与鲁棒性上的差异。",
+    "limitations": "仅基于摘要，方法在风扇/压气机非定常流致振动问题上的适用性未验证，且依赖目标输出标签质量。",
+    "tags": [
+      "解析/降阶模型",
+      "数值仿真",
+      "其他"
+    ],
+    "relevance": 2,
+    "relevance_reason": "论文提出通用数据驱动代理模型特征提取方法，未涉及RI-NSV机理、预测或控制，仅对风扇/压气机流致振动降阶建模有间接参考价值。",
+    "has_fulltext": false,
+    "fetched_at": "2026-11-30",
+    "groups": []
   },
   {
     "id": "988f48dbfb90",
@@ -10713,6 +10983,41 @@
     "relevance_reason": "研究柔性环流致振动，与风扇/压气机叶片流致振动有参考价值，但未涉及旋转不稳定性或非同步振动。",
     "has_fulltext": false,
     "fetched_at": "2026-05-25",
+    "groups": []
+  },
+  {
+    "id": "7cbe273beed2",
+    "title": "Numerical and Experimental Investigation of Friction Damping in Shrouded Blades",
+    "abstract": "The blade is a critical turbine engine component with a high risk of high-cycle fatigue (HCF). Shrouded blades are often employed to reduce this vibration. However, the nonlinearity of contact surfaces makes it challenging to accurately predict its amplitude–frequency curves as a function of the loading magnitude. In this study, an economical experimental setup was designed, which requires only two blades to investigate the dynamic characteristics of shrouded blades. A novel method was adapted to measure the contact force and friction coefficient of the shrouds. Sinusoidal excitations were executed, and amplitude–frequency curves were recorded. Subsequently, the study established a relationship between resonant frequency to vibrational stress using these amplitude–frequency curves. Additionally, the experiment was simulated by the harmonic balance method (HBM). A hysteresis spring contact model was adapted to simulate the contact of the shrouds. Vibrational stress, resonant frequency, and damping ratio were computed based on the displacement outcomes from the HBM simulation. The consistency between the obtained simulation outcomes and experimental results was found to be satisfactory, indicating that the proposed approach effectively captured the complex behavior of the shrouded blades.",
+    "authors": [
+      "Chenhong Du",
+      "Yanrong Wang",
+      "Xianghua Jiang"
+    ],
+    "affiliations": [
+      "Beihang University",
+      "School of Energy and Power Engineering, Beihang University, Beijing 100191, China"
+    ],
+    "date": "2025-06-12",
+    "year": 2025,
+    "url": "https://doi.org/10.1115/1.4068653",
+    "venue": "Journal of Engineering for Gas Turbines and Power",
+    "source": "OpenAlex",
+    "pdf_url": "",
+    "summary_zh": "本文针对冠连叶片（shrouded blades）的摩擦阻尼减振问题，设计仅需两片叶片的低成本实验台，测量冠连接触面接触力与摩擦系数，记录正弦激励下的幅频曲线，并建立共振频率与振动应力的关系；同时采用谐波平衡法（HBM）结合滞回弹簧接触模型进行数值模拟，计算的振动应力、共振频率与阻尼比与实验结果吻合良好。",
+    "method": "实验与数值相结合：两叶片简化实验台施加正弦激励，测量接触力、摩擦系数与幅频曲线；数值上采用谐波平衡法（HBM）与滞回弹簧接触模型模拟冠连接触非线性。",
+    "innovation": "提出仅用两片叶片的经济型实验装置研究冠连叶片动力学，并发展冠连接触力与摩擦系数的新型测量方法，将幅频曲线与振动应力关联。",
+    "conclusions": "HBM结合滞回弹簧接触模型能较好复现实验幅频曲线；仿真得到的振动应力、共振频率与阻尼比与实验吻合良好，验证了该方法可有效刻画冠连叶片的非线性摩擦阻尼行为。",
+    "limitations": "仅两叶片简化模型，未考虑整圈叶片耦合、失谐与气动激励；接触模型参数依赖实验标定，向真实发动机工况外推需进一步验证。",
+    "tags": [
+      "叶片流致振动抑制/控制",
+      "实验测量",
+      "数值仿真"
+    ],
+    "relevance": 2,
+    "relevance_reason": "论文研究冠连叶片干摩擦阻尼对振动的抑制，属叶片振动控制与流固耦合范畴，但未涉及旋转不稳定性RI或非同步振动NSV机理与预测。",
+    "has_fulltext": false,
+    "fetched_at": "2026-11-30",
     "groups": []
   },
   {
@@ -17160,6 +17465,40 @@
     ]
   },
   {
+    "id": "f47d129fbd99",
+    "title": "Nonlinear dynamics of an acoustically compact orifice",
+    "abstract": "This work presents a three dimensional, reduced order model of the dynamics of an acoustically compact aperture, subject to an arbitrary pressure forcing. It provides the time evolution of the velocity profile across the orifice section as function of the dynamical pressure excitation. The volume flow can be deduced therefrom, and can thus provide predictions of the fundamental frequency based orifice impedance. The representation of the nonlinear aperture flow proposed here establishes a direct mathematical relation to the fundamental equations of fluid mechanics. This offers a better understanding of the dominant physical mechanisms governing the system‘s dynamics and allows for good a priori estimates without supporting experiments. The model assumes that the viscosity induced rotational component of the fluid motion can be reduced to a discontinuity at the in-flow plane of the thin orifice, without significantly influencing the velocity profile. This seemingly counter intuitive assumption is motivated by previous studies from the literature and validated here with direct numerical simulations (DNS) of the aperture flow, using a compressible solver of the Navier–Stokes equations. Apart from the DNS performed for the occasion, the model predictions are also validated against well established experimental results from the literature.",
+    "authors": [
+      "Alexander K. Stoychev",
+      "Nicolas Noiray"
+    ],
+    "affiliations": [
+      "ETH Zurich",
+      "CAPS Laboratory, Department of Mechanical and Process Engineering, ETH Zurich, 8092, Zurich, Switzerland"
+    ],
+    "date": "2024-08-06",
+    "year": 2024,
+    "url": "https://doi.org/10.1016/j.jsv.2024.118660",
+    "venue": "Journal of Sound and Vibration",
+    "source": "OpenAlex",
+    "pdf_url": "",
+    "summary_zh": "本文针对声学紧凑薄孔口在任意压力激励下的非定常流动，建立了三维降阶模型，可给出孔口截面速度剖面的时间演化并据此推算体积流量与基频孔口阻抗。模型将黏性旋转分量简化为入流面间断，经可压缩Navier-Stokes直接数值模拟与文献实验验证。",
+    "method": "理论降阶建模结合可压缩Navier-Stokes直接数值模拟（DNS）验证，并与文献孔口阻抗实验数据对比，激励为任意压力强迫。",
+    "innovation": "将孔口黏性旋转效应简化为入流平面速度间断，建立与流体力学基本方程直接对应的非线性孔口降阶模型，无需支撑实验即可先验预测阻抗。",
+    "conclusions": "速度间断假设经DNS验证成立，对速度剖面影响可忽略；模型能预测基频孔口阻抗，与文献实验结果吻合良好。",
+    "limitations": "模型限于声学紧凑薄孔口与单孔几何，未考虑厚壁、多孔耦合及高声强下的流动分离与涡脱落细节。",
+    "tags": [
+      "解析/降阶模型",
+      "数值仿真",
+      "其他"
+    ],
+    "relevance": 2,
+    "relevance_reason": "论文研究孔口非线性声学阻抗降阶建模，可为机匣处理孔腔声学阻抗调控提供参考，但未涉及RI-NSV机理、预测或控制。",
+    "has_fulltext": false,
+    "fetched_at": "2026-11-30",
+    "groups": []
+  },
+  {
     "id": "1abad47343a9",
     "title": "Optimal impedance of a lined plane surface with inviscid sheared grazing flow",
     "abstract": "The presence of sheared grazing flow changes the acoustic absorption of a lined surface. Since acoustic waves are refracted through the boundary layer between the lined surface and the mean flow, the reflection and absorption coefficients are modified by the presence of the boundary layer, and therefore so too is the optimal impedance of the surface. A common simplification is to assume a uniform flow and take into account the refraction in the impedance boundary condition. However, there is still debate in the academic community about what is the appropriate boundary condition. We investigate the optimal impedance of a lined plane surface with an inviscid sheared flow. Optimal impedances are found both using numerical solutions to the Pridmore-Brown equation, which is the exact solution for a sheared parallel flow, and using the convected Helmholtz equation, that assumes a uniform flow, together with different boundary conditions that attempt to model the boundary layer. Results suggest that, for frequencies and Mach number typically found in turbofan aero-engines, boundary layer effects are of great importance at particular angles of incidence. We find the first order asymptotic boundary condition of Brambley (2011) reproduces the same optimal impedance as the Pridmore-Brown equation in most cases. The impact of the velocity profile shape is also investigated, and results suggest the same optimal impedance is expected irrespective of the velocity profile provided the boundary layer displacement thickness is the same.",
@@ -20130,6 +20469,46 @@
     ]
   },
   {
+    "id": "23f3e899b278",
+    "title": "Effect of fore/aft-loaded rotor on compressor stability under inlet circumferential distortion",
+    "abstract": "A modified small perturbation stability prediction model for axial compressors with circumferential inlet distortions is established and applied to investigate the effect of fore/aft-loaded rotor on compressor stability under circumferentially distorted inlet conditions. The inlet total pressure distribution downstream of the distortion screen is measured in experiments and employed for simulations which are implemented via time-space spectral method. The stall inception prediction results via the stability model indicate that the compressor with aft-loaded rotor not only performs better in terms of stability under uniform inlet, but also maintains a larger stability margin under circumferentially distorted inlet. The experiments for compressors with fore-loaded and aft-loaded rotor are respectively carried out. The results validate the reliability of numerical simulations and the predicted conclusion that the aft-loaded rotor is beneficial for compressor stability. Besides, the ability of the developed theoretical model for compressor stability prediction under circumferential distortions is confirmed. In addition, dynamic pressure signals at rotor tip measured in experiments illustrate that the circumferential distortion has little effect on the compressor stall pattern.",
+    "authors": [
+      "Dakun Sun",
+      "Benhao Gu",
+      "Fangfei Ning",
+      "Dengke Xu",
+      "Xiaofeng Sun"
+    ],
+    "affiliations": [
+      "Beihang University",
+      "School of Energy and Power Engineering, Beihang University, Beijing 102206, China",
+      "Research Institute of Aero-engine, Beihang University, Beijing 102206, China"
+    ],
+    "date": "2024-02-02",
+    "year": 2024,
+    "url": "https://doi.org/10.1016/j.cja.2024.01.036",
+    "venue": "Chinese Journal of Aeronautics",
+    "source": "OpenAlex",
+    "pdf_url": "",
+    "summary_zh": "本文建立了考虑周向进气畸变的轴流压气机小扰动稳定性预测模型，结合畸变网后总压实验测量与时-空谱数值模拟，研究前/后加载转子对畸变来流下压气机稳定性的影响。结果表明后加载转子在均匀与畸变进气下均具更大稳定裕度，实验验证了模型可靠性，且周向畸变对失速模式影响甚微。",
+    "method": "建立改进小扰动稳定性预测模型，测量畸变网后总压分布作为时-空谱法数值模拟输入，并开展前/后加载转子压气机实验对比验证。",
+    "innovation": "将周向进气畸变实测总压分布耦合进改进小扰动稳定性模型，系统对比前/后加载转子在畸变条件下的稳定裕度差异。",
+    "conclusions": "后加载转子在均匀进气下稳定性更优，且在周向畸变进气下仍保持更大稳定裕度；周向畸变对压气机失速模式影响很小。",
+    "limitations": "摘要未涉及旋转不稳定性与非同步振动，模型为小扰动线性化框架，未考虑非定常叶片振动与流固耦合效应。",
+    "tags": [
+      "稳定性建模",
+      "畸变进气",
+      "实验测量"
+    ],
+    "relevance": 2,
+    "relevance_reason": "论文聚焦周向畸变下压气机失速稳定性预测与转子加载分布影响，未直接涉及RI-NSV机理、预测或控制，仅对近失速扰动与稳定性建模有参考价值。",
+    "has_fulltext": false,
+    "fetched_at": "2026-11-30",
+    "groups": [
+      "Beihang BUAA"
+    ]
+  },
+  {
     "id": "22bca13e628c",
     "title": "Analytical vibration modelling and solution of bars with frictional clamps",
     "abstract": "The present study introduces a novel analytical solution to predict the nonlinear dynamic behaviour of bars under frictional clamping in axial and torsional motions. It investigates the vibration characteristics of straight bars with imperfect supports, which introduce dry friction at their contact interfaces. The bars are tightly clamped between rigid fixtures, with the tightening load acting as a normal load that induces friction, thus adding nonlinearity to the system. The model simplifies contact forces to point loads and utilises both the Jenkins and velocity-dependent friction models for simulating contact friction. These frictional forces are represented as solution-dependent external forces in the governing differential equation for bar vibration, which also includes appropriate boundary conditions. The equation is solved both analytically and through the numerical method of alternating frequency-time harmonic balance, to explore the influence of contact parameters on the bar’s support system behaviour. Comparisons between the numerical and analytical results demonstrate strong agreement, confirming the model’s accuracy and validity.",
@@ -22693,6 +23072,47 @@
     "groups": []
   },
   {
+    "id": "9f3c9195b655",
+    "title": "Application of Compressed Sensing Method With ℓ 1/2-Norm in Fan/Compressor Mode Detection",
+    "abstract": "In this paper, ℓ1/2-norm method is used to replace the traditional ℓ1-norm to improve the compressed sensing technique. Numerical experiments and fan/compressor tests were performed to validate the applicability and robustness of the CS method based on ℓ1/2-norm. Numerical experiments show that ℓ1/2-norm method can effectually eliminate the spurious mode peaks generated by failed recovery of ℓ1-norm method. Further study with random sensor failure shows the stronger robustness and applicability of ℓ1/2-norm method. In the low-order acoustic mode detection experiment on cooling fan, 24 sensors were used to conduct mode decomposition at blade passing frequency (BPF). The recovered signal using ℓ1/2-norm method was sparser than that using ℓ1-norm method. In the case two sensors were randomly removed as failed sensors, the deviation between results of ℓ1/2-norm method and original signal was also found smaller. In the condition that more sensors failed and ℓ1-norm method did not work properly, ℓ1/2-norm method could still detect the main mode. For further validation, the data from a high-order aerodynamic pressure mode detection experiment on axial compressor with two sensors damaged was processed through ℓ1/2-norm method. The mode decomposition results at both BPF and the rotating instability frequency (RIF) agreed with the conclusion of the first experiment. Numerical experiments and fan/compressor tests show that using ℓ1/2-norm can significantly improve the application and robustness of compressed sensing in mode detection.",
+    "authors": [
+      "Zhaoyin Li",
+      "Zeyuan Yang",
+      "Pengfei Chai",
+      "Zonghan Sun",
+      "Jie Tian",
+      "Hua Ouyang"
+    ],
+    "affiliations": [
+      "Shanghai Jiao Tong University",
+      "School of Mechanical Engineering, Shanghai Jiao Tong University , Dongchuan Road, Shanghai 200240, China",
+      "Engineering Research Center of Gas Turbine and Civil Aero Engine, Ministry of Education , Dongchuan Road, Shanghai 200240, China ; , Cenglin Road, Shanghai 201306, China",
+      "School of Mechanical Engineering, Shanghai Jiao Tong University , Dongchuan Road, Shanghai 200240, China ; , Cenglin Road, Shanghai 201306, China",
+      "Engineering Research Center of Gas Turbine and Civil Aero Engine, Ministry of Education , Dongchuan Road, Shanghai 200240, China ; , Cenglin Road, Shanghai 201306, China; School of Mechanical Engineering, Shanghai Jiao Tong University , Dongchuan Road, Shanghai 200240, China ; , Cenglin Road, Shanghai 201306, China"
+    ],
+    "date": "2023-09-29",
+    "year": 2023,
+    "url": "https://doi.org/10.1115/1.4063306",
+    "venue": "Journal of Engineering for Gas Turbines and Power",
+    "source": "OpenAlex",
+    "pdf_url": "",
+    "summary_zh": "本文针对风扇/压气机声学模态检测中压缩感知恢复失效问题，提出用ℓ1/2范数替代传统ℓ1范数。通过数值实验和冷却风扇、轴流压气机实验验证，ℓ1/2范数能消除虚假模态峰，在传感器随机失效时仍能检测主模态，且恢复信号更稀疏、偏差更小。",
+    "method": "数值实验与风扇/压气机实验相结合，在冷却风扇上使用24个传感器进行BPF模态分解，在轴流压气机上处理高阶气动压力模态数据，并模拟传感器随机失效。",
+    "innovation": "将ℓ1/2范数压缩感知方法引入风扇/压气机模态检测，相比ℓ1范数能消除虚假模态峰，并在传感器失效时具有更强鲁棒性。",
+    "conclusions": "ℓ1/2范数方法能有效消除ℓ1范数恢复失败产生的虚假模态峰；在2个传感器随机失效时，ℓ1/2范数结果与原信号偏差更小，且当更多传感器失效时仍能检测主模态。",
+    "limitations": "摘要未涉及RI-NSV机理或控制，仅聚焦模态检测算法；实验工况和传感器布置细节有限，未讨论计算成本与实时性。",
+    "tags": [
+      "实验测量",
+      "旋转不稳定性 RI",
+      "其他"
+    ],
+    "relevance": 3,
+    "relevance_reason": "论文虽未直接研究RI-NSV机理或控制，但所发展的压缩感知模态检测方法可用于识别RI频率下的模态，为RI-NSV预测提供测量手段。",
+    "has_fulltext": false,
+    "fetched_at": "2026-11-30",
+    "groups": []
+  },
+  {
     "id": "6664157f1585",
     "title": "Effect of Air-Liquid Homogeneous Mixture on the Linear Dynamic Characteristics of a Hydrostatic Journal Bearing",
     "abstract": "Abstract Water lubricated hydrostatic journal bearings are widely used to support radial load of pumps in nuclear power plants. In some situations, these pumps may be required to operate with a mixture of water and air. This compressible air–water mixture will alter the dynamic characteristics of the hydrostatic journal bearings and can have a significant impact on the vibration behavior of the entire pump shaft line. This work is a parametrical investigation of the rotordynamic characteristics of these bearings relative to the volume fraction of the ingested air. The compressibility, the density, and the viscosity of the air–water mixture depend on this volume fraction. In order to evaluate this influence, a homogeneous air-liquid mixture model were developed. Moreover, for low viscosity lubricants, inertia effects can also have an important impact on bearing rotordynamic coefficients. Therefore, the flow is modeled first with the Reynolds equation and then with the bulk flow system of equations to evaluate this impact. The results show the variation of the direct and cross-coupling stiffness and of the direct damping with the evolution of inertial effects and of the level of air contamination.",
@@ -25238,6 +25658,41 @@
     "relevance_reason": "论文研究喘振噪声与检测，未涉及旋转不稳定性或非同步振动，但与叶轮机械流动失稳相关，对RI-NSV研究有间接参考价值。",
     "has_fulltext": false,
     "fetched_at": "2026-05-11",
+    "groups": []
+  },
+  {
+    "id": "7547ba60409e",
+    "title": "Perturbation-based active flow control in overexpanded to underexpanded supersonic rectangular twin jets",
+    "abstract": "The effects of perturbation-based active flow control on supersonic rectangular twin jets (SRTJ) over a wide range of nozzle pressure ratios (NPR = 2.77 to 6.7, corresponding to fully expanded Mach numbers Mj = 1.3 to 1.9) were investigated. The aspect ratio and design Mach number for the bi-conic, converging-diverging nozzles were 2 and 1.5, respectively. The flow and acoustic fields of SRTJ are known to couple, often generating high near-field (NF) pressure fluctuations and elevated far-field (FF) noise levels. Large-scale structures (LSS), or equivalently instability waves or wave packets, are responsible for mixing noise, broadband shock-associated noise, screech and coupling. The primary objective of this research was to manipulate the development of LSS in this complex flow to better understand and mitigate their effects. The organization and passage frequency of the LSS were altered by excitation of instabilities over a wide range of frequencies and modes. Key findings include: (1) the screech mode of each jet was flapping along its minor axis; (2) the jets coupled, out-of-phase primarily in overexpanded cases and in-phase primarily in underexpanded cases, along the minor axis of the SRTJ; (3) coupling has significant effects on the NF pressure fluctuations, but only minor effect on the FF noise; (4) standing waves were observed only on the minor axis plane of the SRTJ; (5) altering or suppressing coupling can significantly reduce NF pressure fluctuations; (6) two high-frequency excitation methods proved effective in reducing the FF noise; and (7) nonlinear interactions between the screech tones and excitation input were observed in controlled cases in which screech was only partially suppressed.",
+    "authors": [
+      "Mo Samimy",
+      "Nathan J. Webb",
+      "Ata Esfahani",
+      "Ryan P. Leahy"
+    ],
+    "affiliations": [
+      "The Ohio State University",
+      "Gas Dynamics and Turbulence Laboratory, Aerospace Research Center, The Ohio State University Columbus, OH 43235, USA"
+    ],
+    "date": "2023-03-16",
+    "year": 2023,
+    "url": "https://doi.org/10.1017/jfm.2023.139",
+    "venue": "Journal of Fluid Mechanics",
+    "source": "OpenAlex",
+    "pdf_url": "",
+    "summary_zh": "本文实验研究了基于扰动的主动流动控制对超音速矩形双射流（SRTJ）在过膨胀至欠膨胀工况（NPR=2.77~6.7，Mj=1.3~1.9）下大尺度结构（LSS）的调控作用。通过宽频、多模态激励改变LSS的组织与通过频率，发现双射流沿短轴存在反相或同相耦合，抑制耦合可显著降低近场压力脉动，两种高频激励方法可降低远场噪声。",
+    "method": "实验研究，采用双锥收扩喷管（展弦比2、设计马赫数1.5），在NPR=2.77~6.7范围内施加宽频多模态扰动激励，测量近场压力与远场噪声。",
+    "innovation": "针对超音速矩形双射流在宽NPR范围内的LSS开展多模态扰动主动控制，系统揭示双射流耦合相位随膨胀状态的转变及其对近场/远场噪声的差异化影响。",
+    "conclusions": "双射流沿短轴在过膨胀时主要反相耦合、欠膨胀时主要同相耦合；改变或抑制耦合可显著降低近场压力脉动，两种高频激励方法能有效降低远场噪声。",
+    "limitations": "研究限于矩形双射流简化构型与特定喷管参数，未涉及叶轮机械旋转环境，结论向风扇/压气机RI-NSV的推广需进一步验证。",
+    "tags": [
+      "实验测量",
+      "其他"
+    ],
+    "relevance": 2,
+    "relevance_reason": "论文研究超音速双射流大尺度结构耦合与扰动主动控制，属射流气动声学与流动控制，未直接涉及RI-NSV，但对非定常流动激励与耦合调控有方法参考价值。",
+    "has_fulltext": false,
+    "fetched_at": "2026-11-30",
     "groups": []
   },
   {
@@ -33383,6 +33838,47 @@
     "groups": []
   },
   {
+    "id": "9b98e711d50b",
+    "title": "Effects of Surface Waviness on Fan Blade Boundary Layer Transition and Profile Loss—Part II: Experimental Assessments and Applications",
+    "abstract": "Part II describes the experimental assessment and the application of the ideas in Part I concerning the mechanisms that determine the role of blade surface waviness on laminar-turbulent transition and their consequent effect on civil aircraft fan performance. A natural transition wind tunnel was designed and constructed to characterize the impact of surface waviness on transition, using both hotwire anemometry and infrared thermography. The experimental results support the new hypothesis presented in Part I, concerning the way in which blade surface waviness affects fan performance through motion of the transition onset location due to interaction between surface waviness and Tollmien–Schlichting (TS) boundary layer instability. In particular, the theoretical amplification of the TS waves, and the corresponding transition onset location movement due to surface waviness, was borne out over a range of variations in Reynolds number, nondimensional surface wavelength, nondimensional surface wave height, and location of surface wave initiation, relevant to composite fan blade parameters. Further, the increase of receptivity coefficient, and thus, the initial amplitude of disturbances due to geometric resonance between surface wavelength and TS wavelength was also confirmed by the experiments. Surface waviness was estimated, in some cases, to result in a nearly 1% decrease in fan efficiency compared to a nonwavy blade. Suggestions are given for mitigation of the effects of waviness, including the idea of blade curvature rescheduling as a method to delay transition and thus decrease loss.",
+    "authors": [
+      "Jin-Wook Lee",
+      "Vaishnavi Ramaswamy",
+      "Zoltan S. Spakovszky",
+      "E. M. Greitzer",
+      "Mark Drela",
+      "Jérôme Talbotec"
+    ],
+    "affiliations": [
+      "Massachusetts Institute of Technology",
+      "Gas Turbine Laboratory, Department of Aeronautics and Astronautics, Massachusetts Institute of Technology, Cambridge, MA 02139",
+      "Safran Aircraft Engines (France)",
+      "Safran Aircraft Engines Etablissement de Villaroche sud Rond-point René Ravaud - Réau, 77550 Moissy-Cramayel CEDEX, France"
+    ],
+    "date": "2021-09-22",
+    "year": 2021,
+    "url": "https://doi.org/10.1115/1.4052236",
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "pdf_url": "",
+    "summary_zh": "本文通过自然转捩风洞实验，采用热丝风速仪与红外热像技术，研究风扇叶片表面波纹度对边界层转捩及型面损失的影响。实验证实了波纹度与Tollmien-Schlichting波相互作用导致转捩起始位置移动的假设，并发现几何共振提高感受性系数。波纹度可使风扇效率降低近1%，提出叶片曲率重调度作为缓解措施。",
+    "method": "实验研究：设计自然转捩风洞，采用热丝风速仪和红外热像仪测量，变雷诺数、无量纲表面波长/波高及波起始位置。",
+    "innovation": "首次通过风洞实验系统验证表面波纹度与TS波几何共振机制，量化波纹度对风扇效率的影响并提出曲率重调度缓解方法。",
+    "conclusions": "实验证实波纹度通过TS波放大移动转捩起始位置，几何共振提高感受性系数；某些情况下波纹度使风扇效率降低近1%。",
+    "limitations": "实验在简化风洞条件下进行，未涉及旋转效应和真实风扇三维流动，工程适用性需进一步验证。",
+    "tags": [
+      "实验测量",
+      "其他"
+    ],
+    "relevance": 2,
+    "relevance_reason": "论文研究表面波纹度对边界层转捩和型面损失的影响，与RI-NSV机理无直接关联，但对风扇叶片流动控制和非同步振动背景下的边界层稳定性有参考价值。",
+    "has_fulltext": false,
+    "fetched_at": "2026-11-30",
+    "groups": [
+      "MIT GTL"
+    ]
+  },
+  {
     "id": "7be3a005daca",
     "title": "Unsteady Lattice Boltzmann Simulations of Corner Separation in a Compressor Cascade",
     "abstract": "Lattice Boltzmann simulations of corner separation flow in a compressor cascade are presented. The lattice Boltzmann approach is rather new in the context of turbomachinery, and the configuration is known to be particularly challenging for turbulence modeling. The present methodology is characterized by a quasi-autonomous meshing strategy and a limited computational cost (a net ratio of 5 compared to a previous finite-volume compressible Navier–Stokes simulation). The simulation of the reference case (4 deg incidence) shows a good agreement with the experimental data concerning the wall pressure distribution or the distribution of losses. A good description is also obtained when incidence angle is increased to 7 deg, with a span-wise development of the separation. Subsequently, the methodology is used to investigate the sensitivity of the flow to the end-wall boundary-layer thickness. A thinner boundary-layer results in a smaller corner separation, but not a complete elimination. Finally, the ingredients of the wall modeling are analyzed in details. On the one hand, the curvature correction term promotes transition to turbulence on the blade suction side and avoids a spurious separation. On the other hand, the addition of the pressure-gradient correction term allows a wider and more realistic corner separation.",
@@ -36442,6 +36938,44 @@
     ]
   },
   {
+    "id": "f8f0d33f5087",
+    "title": "Separation drag reduction through a spanwise oscillating pressure gradient",
+    "abstract": "An oscillating spanwise pressure gradient is imposed numerically to control the flow separation and reduce the drag of a turbulent flow in a channel with square bars. The transverse flow produces a maximum drag reduction of 25 %, due to lower pressure and skin-friction drag forces. The pressure drag reduction reaches a maximum of 22 % and is due to a decrease of the positive high pressure in front of the bars and an increase of the low negative pressure behind the bars. The skin-friction drag reduction is caused by a lower wall-shear stress along the cavity between the bars where the flow is fully attached, while the wall-shear stress on the crest of the bars and in the separated region behind the bars is unaffected. The spanwise laminar flow obtained by neglecting the nonlinear terms involving the turbulent velocity fluctuations is used to compute the power spent for oscillating the fluid along the spanwise direction and an excellent agreement is found with the power spent obtained by the averaged turbulent flow. A marginal or negative net power saved is found by subtracting the power employed for controlling the flow from the power saved thanks to the transverse flow. The control reduces the total drag as the integral of the Reynolds stresses along the horizontal line connecting the corners of two consecutive bars is decreased, which in turn impacts the pressure and wall-shear stress reductions.",
+    "authors": [
+      "Vinh-Tan Nguyen",
+      "Pierre Riccó",
+      "Gianluca Pironti"
+    ],
+    "affiliations": [
+      "Agency for Science, Technology and Research",
+      "Institute of High Performance Computing",
+      "Institute of High Performance Computing, Agency for Science Technology and Research, 1 Fusionopolis Way, 16-16 Connexis North, Republic of Singapore, 570213",
+      "University of Sheffield",
+      "Department of Mechanical Engineering, The University of Sheffield, Mappin Street, S1 3JD Sheffield, United Kingdom"
+    ],
+    "date": "2021-02-10",
+    "year": 2021,
+    "url": "https://doi.org/10.1017/jfm.2020.1124",
+    "venue": "Journal of Fluid Mechanics",
+    "source": "OpenAlex",
+    "pdf_url": "",
+    "summary_zh": "本文通过数值模拟在带方形肋条的槽道湍流中施加展向振荡压力梯度以控制流动分离并减阻，最大减阻达25%，其中压差阻力降低22%、摩阻阻力降低源于肋间空腔壁面剪应力下降；展向层流近似可准确估算控制功耗，但净功率收益边际甚至为负。",
+    "method": "数值模拟（CFD），对象为带方形肋条的槽道湍流，施加展向振荡压力梯度，分析阻力分解、壁面剪应力与雷诺应力积分及控制功耗。",
+    "innovation": "采用展向振荡压力梯度（而非稳态吹吸或壁面运动）控制分离流，并系统分解压差阻力与摩阻阻力来源，结合层流近似估算控制功耗与净功率收支。",
+    "conclusions": "最大总阻力降低25%，压差阻力降低22%，源于肋前高压降低与肋后负压升高；摩阻降低来自肋间完全附着区壁面剪应力下降；净功率收益边际或为负。",
+    "limitations": "槽道-肋条简化几何与低雷诺数数值工况，未涉及叶轮机械旋转效应与三维叶片分离流，控制功耗净收益有限。",
+    "tags": [
+      "机匣处理与流动控制",
+      "数值仿真",
+      "其他"
+    ],
+    "relevance": 2,
+    "relevance_reason": "论文研究展向振荡压力梯度控制分离与减阻，属流动控制方法，可为风扇/压气机分离流控制提供参考，但未涉及RI-NSV机理、预测或控制。",
+    "has_fulltext": false,
+    "fetched_at": "2026-11-30",
+    "groups": []
+  },
+  {
     "id": "7a270a991b7a",
     "title": "Impact of Turbine-Strut Clocking on the Performance of a Turbine Center Frame",
     "abstract": "Abstract Previous studies have indicated a potential for improving the performance of a turbine center frame (TCF) duct by optimizing the clocking position between the high-pressure turbine (HPT) vanes and TCF struts. To assess the impact of clocking on the performance, a new test vehicle with a clockable ratio of HPT vanes to TCF struts, consisting of an HPT stage (aerodynamically representative of the second-stage HPT engine), a TCF duct with nonturning struts, and a first-stage low-pressure turbine vane, was designed and tested in the transonic test turbine facility (TTTF) at Graz University of Technology. This article quantifies the performance impact of clocking and describes the mechanisms causing TCF flow field changes, leveraging both experimental and numerical data. Other areas in the TCF duct impacted by the choice of the HPT vane circumferential position including the strength of unsteady HPT-TCF interaction modes, TCF strut incidence changes, and carryover effects to the first low-pressure turbine (LPT) vane are additionally highlighted. Five-hole-probe (5HP) area traverses and kielhead-rake traverses were used to assess the flow field at the TCF exit and to calculate the pressure loss. The flow field at the TCF exit shows significant differences depending on the circumferential position of the HPT vane. A relative performance benefit of 5% was achieved. A series of unsteady RANS simulations were performed to support the measured results, understand, and characterize the relevant loss mechanisms. The observed performance improvement was related to interaction between the HPT secondary-flow structures and the TCF struts. The impact of the HPT vane clocking on the unsteady flow field downstream of the TCF was investigated using fast-response aerodynamic pressure probe (FRAPP) area traverses and analyzed by means of modal decomposition. In this way, the individual azimuthal modes were ranked by their amplitude, and a dependency of the clocking position was observed and quantified.",
@@ -36756,6 +37290,43 @@
     "has_fulltext": false,
     "fetched_at": "2026-08-03",
     "groups": []
+  },
+  {
+    "id": "5328ecb14fd9",
+    "title": "Coupled Mode Flutter Analysis of Turbomachinery Blades Using an Adaptation of the p – k Method",
+    "abstract": "Current trends in turbomachinery design significantly reduce the mass ratio of structure to air, making them prone to flutter by aerodynamic coupling between mode shapes, also called coupled-mode flutter. The p–k method, which solves an aeroelastic eigenvalue problem for frequency and damping, respectively, excitation of the aerodynamically coupled system, was adapted for turbomachinery application using aerodynamic responses computed in the frequency domain (FD). A two-dimensional (2D) test case is validated against time-marching fluid–structure coupled simulations for subsonic and transonic conditions. A span of mass ratios is investigated showing that the adapted p–k method is able to predict the transition between aeroelastically stable and unstable cascades depending on the mass ratio. Finally, the p–k method is applied to a low mass ratio fan showing that the flutter-free operating range is significantly reduced when aerodynamic coupling effects are taken into account.",
+    "authors": [
+      "Matthias Schuff",
+      "Virginie Anne Chenaux"
+    ],
+    "affiliations": [
+      "Deutsches Zentrum für Luft- und Raumfahrt e. V. (DLR)",
+      "German Aerospace Center (DLR), Institute of Aeroelasticity, Göttingen 37073, Germany",
+      "German Aerospace Center (DLR)"
+    ],
+    "date": "2021-01-28",
+    "year": 2021,
+    "url": "https://doi.org/10.1115/1.4048986",
+    "venue": "Journal of Engineering for Gas Turbines and Power",
+    "source": "OpenAlex",
+    "pdf_url": "",
+    "summary_zh": "针对低质量比叶轮机械叶片气动耦合颤振问题，将p–k法适配频域气动响应求解，建立耦合模态颤振特征值分析方法。以二维叶栅算例在亚声速与跨声速条件下与时间推进流固耦合仿真对比验证，并考察质量比影响。应用于低质量比风扇表明，计入气动耦合后无颤振运行范围显著缩小。",
+    "method": "数值方法：将经典p–k特征值法适配于频域气动响应，求解气动弹性耦合系统的频率与阻尼；二维叶栅算例在亚声速、跨声速工况下与时间推进流固耦合仿真对比验证，并扫描质量比参数，最后应用于低质量比风扇。",
+    "innovation": "将p–k法拓展至叶轮机械频域气动耦合颤振分析，可预测不同质量比下气动弹性稳定与不稳定叶栅之间的转变，并量化耦合模态效应对颤振边界的影响。",
+    "conclusions": "适配的p–k法能准确预测质量比驱动的稳定/不稳定转变；对低质量比风扇，计入气动耦合效应后无颤振运行范围显著缩小。",
+    "limitations": "验证仅限二维叶栅算例，频域气动响应可能忽略强非线性与非定常分离效应，三维与真实黏性流动适用性有待验证。",
+    "tags": [
+      "风扇/压气机叶片气动弹性",
+      "稳定性建模",
+      "数值仿真"
+    ],
+    "relevance": 4,
+    "relevance_reason": "论文研究风扇/压气机叶片耦合模态颤振的预测方法，属于气动弹性与流致振动预测范畴，但未直接涉及旋转不稳定性RI导致的非同步振动NSV。",
+    "has_fulltext": false,
+    "fetched_at": "2026-11-30",
+    "groups": [
+      "DLR"
+    ]
   },
   {
     "id": "f08564ee390e",
@@ -40344,6 +40915,51 @@
     "groups": []
   },
   {
+    "id": "3e997504ab98",
+    "title": "Reduced Order Models for Nonlinear Dynamic Analysis With Application to a Fan Blade",
+    "abstract": "In this work, reduced order models (ROM) that are independent from the full order finite element models (FOM) considering geometrical nonlinearities are developed and applied to the dynamic study of a fan. The structure is considered to present nonlinear vibrations around the prestressed equilibrium induced by rotation enhancing the classical linearized approach. The reduced nonlinear forces are represented by a polynomial expansion obtained by the stiffness evaluation procedure (STEP) and then corrected by means of a proper orthogonal decomposition (POD) that filters the full order nonlinear forces (StepC ROM). The linear normal modes (LNM) and Craig-Bampton (C-B) type reduced basis are considered here. The latter are parameterized with respect to the rotating velocity. The periodic solutions obtained with the StepC ROM are in good agreement with the solutions of the FOM and are more accurate than the linearized ROM solutions and the STEP ROM. The proposed StepC ROM provides the best compromise between accuracy and time consumption of the ROM.",
+    "authors": [
+      "Mikel Balmaseda",
+      "Georges Jacquet‐Richardet",
+      "Antoine Placzek",
+      "Duc Minh Tran"
+    ],
+    "affiliations": [
+      "Centre National de la Recherche Scientifique",
+      "Université de Lyon",
+      "Université Paris-Saclay",
+      "Laboratoire de Mécanique des Contacts et des Structures",
+      "Département Matériaux et structures",
+      "Institut National des Sciences Appliquées de Lyon",
+      "DMAS, ONERA, Université Paris-Saclay, Châtillon F-92322, France; Université de Lyon, CNRS INSA Lyon LaMCoS UMR 5259, Villeurbanne F-69621, France",
+      "Université de Lyon, CNRS INSA Lyon LaMCoS UMR 5259, Villeurbanne F-69621, France",
+      "Office National d'Études et de Recherches Aérospatiales",
+      "DAAA, ONERA, Université Paris-Saclay, Châtillon F-92322, France",
+      "DMAS, ONERA, Université Paris-Saclay, Châtillon F-92322, France"
+    ],
+    "date": "2020-01-29",
+    "year": 2020,
+    "url": "https://doi.org/10.1115/1.4044805",
+    "venue": "Journal of Engineering for Gas Turbines and Power",
+    "source": "OpenAlex",
+    "pdf_url": "",
+    "summary_zh": "本文针对风扇叶片在旋转预应力平衡位置附近的非线性振动，开发了独立于全阶有限元模型的降阶模型。采用刚度评估流程（STEP）多项式展开非线性力，并用本征正交分解（POD）修正，提出StepC ROM。基于线性模态和参数化Craig-Bampton基，周期解与全阶模型吻合良好，且精度优于线性化ROM和STEP ROM，在精度与耗时间取得最佳平衡。",
+    "method": "数值研究：基于全阶有限元模型，采用STEP多项式展开和POD修正构建降阶模型，考虑几何非线性与旋转预应力，使用线性模态和参数化Craig-Bampton基，计算周期解并与全阶模型对比。",
+    "innovation": "提出StepC ROM，将STEP多项式展开与POD修正结合，并采用参数化Craig-Bampton基处理旋转效应，在保持精度的同时显著降低非线性动态分析的计算成本。",
+    "conclusions": "StepC ROM的周期解与全阶有限元模型吻合良好，精度高于线性化ROM和STEP ROM；在精度与计算时间之间取得最佳折衷。",
+    "limitations": "摘要未涉及实验验证，且仅针对单个风扇叶片，未考虑多叶片耦合与失谐效应；模型依赖于全阶模型数据生成。",
+    "tags": [
+      "解析/降阶模型",
+      "风扇/压气机叶片气动弹性",
+      "数值仿真"
+    ],
+    "relevance": 2,
+    "relevance_reason": "论文研究风扇叶片非线性振动的降阶建模方法，虽未直接涉及RI-NSV机理，但为风扇/压气机流致振动预测提供了可借鉴的降阶模型工具。",
+    "has_fulltext": false,
+    "fetched_at": "2026-11-30",
+    "groups": []
+  },
+  {
     "id": "210786b35b64",
     "title": "Guide to Spectral Proper Orthogonal Decomposition",
     "abstract": "This paper discusses the spectral proper orthogonal decomposition and its use in identifying modes, or structures, in flow data. A specific algorithm based on estimating the cross-spectral density tensor with Welch’s method is presented, and guidance is provided on selecting data sampling parameters and understanding tradeoffs among them in terms of bias, variability, aliasing, and leakage. Practical implementation issues, including dealing with large datasets, are discussed and illustrated with examples involving experimental and computational turbulent flow data.",
@@ -40412,6 +41028,39 @@
     "relevance_reason": "论文研究机匣处理对压气机稳定性的影响，与RI-NSV的流动控制手段相关，但未直接涉及旋转不稳定性或非同步振动。",
     "has_fulltext": false,
     "fetched_at": "2026-05-11",
+    "groups": []
+  },
+  {
+    "id": "1ce90440e600",
+    "title": "Global instability of wing shock-buffet onset",
+    "abstract": "Shock buffet on wings encountered in edge-of-the-envelope transonic flight remains an unresolved and disputed flow phenomenon, challenging both fundamental fluid mechanics and applied aircraft aerodynamics. Its dynamics is revealed through the interaction of spanwise shock-wave oscillations and intermittent turbulent boundary-layer separation. Resulting unsteady aerodynamic loads, and their mutual working with the flexible aircraft structure, need to be accounted for in establishing the safe flight envelope. The question of global instability leading to this flow unsteadiness is addressed herein. It is shown for the first time on an industrially relevant configuration that the dynamics of a single unstable oscillatory eigenmode plays a prominent role in near-onset shock buffet on a quasi-rigid wing. Its three-dimensional spatial structure, previously inferred both from experiment and time-marching simulation, describes a spanwise-localised pocket of shear-layer pulsation synchronised with an outboard-propagating shock oscillation. The results also suggest that the concept of a critical global shock-buffet mode commonly reported for two-dimensional aerofoils also applies to three-dimensional finite and swept wings, albeit different modes at play. Specifically, the modern wing design, NASA Common Research Model, with publicly available geometry and experimental data for code validation is studied at a free-stream Mach number of 0.85 with Reynolds number per reference chord of and varying angle of attack between 3. 5° and 4. 0° targeting the instability onset. Strouhal number at instability onset just above 3. 7° is approximately 0.39. At the same time, a band of eigenmodes shows reduced decay rate in the Strouhal-number range of 0.3 to 0.7, with additional unstable oscillatory modes appearing beyond onset. Importantly, those emerging modes seem to discretise the continuous band of medium-wavelength modes, as recently reported for infinite swept wings using stability analysis, hence generalising those findings to finite wings. Through conventional time-marching unsteady simulation it is explored how the critical linear eigenmode feeds into the nonlinearly saturated limit-cycle oscillation near instability onset. The established numerical strategy, using an iterative inner–outer Krylov approach with shift-and-invert spectral transformation and sparse iterative linear solver, to solve the arising large-scale eigenvalue problem with an industrial Reynolds-averaged Navier–Stokes flow solver means that such a practical non-canonical test case at a high-Reynolds-number condition can be investigated. The numerical findings can potentially be exploited for more effective unsteady flow analysis in future wing design and inform routes to flow control and model reduction.",
+    "authors": [
+      "Sebastian Timme"
+    ],
+    "affiliations": [
+      "University of Liverpool",
+      "School of Engineering, The University of Liverpool, LiverpoolL69 3GH, UK"
+    ],
+    "date": "2020-01-07",
+    "year": 2020,
+    "url": "https://doi.org/10.1017/jfm.2019.1001",
+    "venue": "Journal of Fluid Mechanics",
+    "source": "OpenAlex",
+    "pdf_url": "",
+    "summary_zh": "本文以NASA通用研究模型机翼为对象，采用全局稳定性分析与时间推进非定常RANS仿真，研究跨声速抖振起始的全局不稳定性。发现单一不稳定振荡特征模态主导近起始抖振，其三维结构为展向局部剪切层脉动与外传激波振荡同步，起始Strouhal数约0.39。",
+    "method": "基于RANS求解器的大规模特征值问题全局稳定性分析（Krylov-Shift-and-Invert），结合时间推进非定常仿真；马赫数0.85，攻角3.5°~4.0°。",
+    "innovation": "首次在工业相关有限后掠机翼上证实单一全局不稳定模态主导抖振起始，并将无限后掠翼中中波长模态离散化结论推广至有限翼。",
+    "conclusions": "抖振起始攻角略高于3.7°，Strouhal数约0.39；0.3~0.7范围内特征模态衰减率降低，起始后出现额外不稳定振荡模态并离散化连续中波长模态带。",
+    "limitations": "仅针对机翼抖振，未涉及叶轮机械旋转不稳定性；准刚性假设忽略结构耦合；攻角范围窄。",
+    "tags": [
+      "稳定性建模",
+      "数值仿真",
+      "其他"
+    ],
+    "relevance": 2,
+    "relevance_reason": "论文研究机翼抖振的全局稳定性模态，虽非叶轮机械RI-NSV，但其全局特征模态分析方法对风扇/压气机非同步振动机理预测有方法学参考价值。",
+    "has_fulltext": false,
+    "fetched_at": "2026-11-30",
     "groups": []
   },
   {
@@ -40683,6 +41332,42 @@
     "groups": [
       "Oxford Thermofluids"
     ]
+  },
+  {
+    "id": "c51a61ca9638",
+    "title": "The influence of edge undulation on vortex formation for low-aspect-ratio propulsors",
+    "abstract": "Experiments to study the effect of edge undulation on vortex formation have been conducted on impulsively accelerated plates. Abstractions of propulsors found in nature are produced by imprinting undulatory features with varying wavelengths onto the circumferential vortex-forming edge of circular plates. The effects of the small-scale disturbances introduced by these modifications are accessed by means of force measurements and time-resolved particle image velocimetry. Investigations of four different geometries at two different Reynolds numbers reveal an insensitivity of the flow towards length scales smaller than or similar to the thickness of the feeding shear layer. However, the instabilities in the shear layer and the coherence of the vortex wake are influenced when the wavelength of the undulation exceeds the shear-layer thickness by a significant margin. This results in a force augmentation due to enhanced entrainment into the turbulent vortex core, and thus an associated faster vortex growth rate. Yet, contrary to prior expectations, the time of vortex pinch-off remains constant for all edge modifications. The cause–effect relationship behind the stability of the vortex wake is further investigated. While for small edge undulations a turbulent transition of the vortex core results in vortex pinch-off, for larger edge undulations the turbulent vortex core is found to be fed constantly with additional circulation from the shear layer.",
+    "authors": [
+      "Frieder Kaiser",
+      "Jochen Kriegseis",
+      "David E. Rival"
+    ],
+    "affiliations": [
+      "Karlsruhe Institute of Technology",
+      "Queen's University",
+      "Department of Mechanical and Materials Engineering, Queen’s University, Kingston, Ontario, K7L 3N6, Canada",
+      "Institute of Fluid Mechanics (ISTM), Karlsruhe Institute of Technology (KIT), Karlsruhe, 76131, Germany"
+    ],
+    "date": "2019-11-29",
+    "year": 2019,
+    "url": "https://doi.org/10.1017/jfm.2019.908",
+    "venue": "Journal of Fluid Mechanics",
+    "source": "OpenAlex",
+    "pdf_url": "",
+    "summary_zh": "本文通过脉冲加速圆板实验，研究周向边缘波纹对涡形成的影响。采用力测量与时间分辨PIV，考察四种几何、两个雷诺数。发现当波纹波长显著超过剪切层厚度时，剪切层不稳定性与涡尾迹相干性改变，涡核卷吸增强使力增大、涡增长加快，但涡脱时间保持不变。",
+    "method": "实验研究：对脉冲加速圆板进行力测量与时间分辨粒子图像测速（PIV），测试四种边缘波纹几何、两个雷诺数工况。",
+    "innovation": "将生物推进器边缘波纹抽象为圆板周向涡形成边界的受控扰动，系统揭示扰动波长与剪切层厚度之比对涡不稳定性与尾迹相干性的调控机制。",
+    "conclusions": "波纹波长小于或接近剪切层厚度时流动不敏感；波长显著超过剪切层厚度时涡核卷吸增强、力增大、涡增长加快，但涡脱时间对所有边缘改型保持不变。",
+    "limitations": "基于脉冲加速圆板的简化模型，非旋转叶轮机械真实工况，雷诺数与几何范围有限，未涉及可压缩与旋转效应。",
+    "tags": [
+      "实验测量",
+      "其他"
+    ],
+    "relevance": 2,
+    "relevance_reason": "论文研究边缘波纹对剪切层涡形成与尾迹相干性的影响，属泛化流致涡动力学，未涉及RI-NSV机理、预测或控制，但对叶轮机械非定常涡激励有参考价值。",
+    "has_fulltext": false,
+    "fetched_at": "2026-11-30",
+    "groups": []
   },
   {
     "id": "9214e86cc7e0",
@@ -41680,6 +42365,39 @@
     "groups": [
       "Imperial Aeroelasticity"
     ]
+  },
+  {
+    "id": "166d18541079",
+    "title": "Separated Flow Topology in Compressors",
+    "abstract": "When a multistage high-speed compressor is operated away from its design point, extreme incidence is caused in some blade rows. This results in large, localized separations that are three dimensional in nature. In this paper, topological reasoning is used to describe the behavior of these three-dimensional separations. It is shown that two classes of separation exist: one in which the flow progresses from attached to separate in a smooth way and another where there is a discontinuity in the response of the flow topology. It is shown that the global structure of the flow depends on the type of topological response that occurs. When the response is discontinuous, nonaxisymmetric cells of separated blades are formed. When the response is smooth, the resultant separated flow is axisymmetric. The paper is split into two broad sections: The first section presents examples of the two different classes of topological response that can occur in a single blade row, and it also shows how an engineer can achieve a different response by altering the blade design. The second section covers the analysis of a multistage high-speed compressor. The compressor initially presents the discontinuous behavior with rotating cells of separations. It is then redesigned to reduce the severity of the cell behavior or remove it entirely.",
+    "authors": [
+      "James V. Taylor"
+    ],
+    "affiliations": [
+      "University of Cambridge",
+      "University of Cambridge Whittle Laboratory, , Cambridge CB3 0DY , UK"
+    ],
+    "date": "2019-09-01",
+    "year": 2019,
+    "url": "https://doi.org/10.1115/1.4044132",
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "pdf_url": "",
+    "summary_zh": "本文以多级高速压气机非设计工况下的大尺度三维分离为对象，采用拓扑推理方法描述分离流结构，区分出两类拓扑响应：平滑过渡型与不连续型。不连续响应会形成非轴对称的分离叶片胞，平滑响应则保持轴对称。文中还展示了通过改型叶片设计改变响应类型，并在多级压气机上重新设计以削弱或消除旋转分离胞。",
+    "method": "基于拓扑推理的理论分析，结合单叶排与多级高速压气机的流动结构观察，属于半解析/理论建模与设计改型分析。",
+    "innovation": "首次用拓扑响应类型（平滑与不连续）统一解释压气机三维分离的轴对称性与非轴对称旋转胞形成机制，并给出通过叶片设计改变响应类型的工程途径。",
+    "conclusions": "1）分离流拓扑存在平滑与不连续两类响应；2）不连续响应导致非轴对称分离叶片胞形成，平滑响应则产生轴对称分离流；3）通过重新设计可削弱或完全消除旋转分离胞。",
+    "limitations": "摘要未给出具体压气机参数、拓扑判据的定量表达及实验验证细节，方法主要基于拓扑推理，定量预测能力有限。",
+    "tags": [
+      "旋转不稳定性 RI",
+      "失速/喘振机理",
+      "解析/降阶模型"
+    ],
+    "relevance": 4,
+    "relevance_reason": "论文研究的非轴对称旋转分离胞与旋转不稳定性RI的胞状结构及非同步扰动传播直接相关，为RI-NSV机理中旋转分离胞的形成与抑制提供了拓扑解释和设计控制思路。",
+    "has_fulltext": false,
+    "fetched_at": "2026-11-30",
+    "groups": []
   },
   {
     "id": "7773d635b5e4",
@@ -44293,6 +45011,41 @@
     "groups": [
       "Polytechnique Montreal"
     ]
+  },
+  {
+    "id": "f52dda253d2a",
+    "title": "Effect of Clocking on Compressor Noise Generation",
+    "abstract": "The effect of stator clocking on the acoustic noise-generation characteristics in an axial high-pressure compressor is analyzed. A realistic geometry with 1.5 stages is assessed using high-fidelity and low-order numerical methods for different clocking positions at approach operating conditions. The compressor efficiency and the acoustic noise emission are found to vary insignificantly between the simulated clocking configurations. Nonetheless, the pressure distribution is altered significantly, right upstream of the inlet guide vanes. Although the cut-on modes exhibit at least 10-dB-higher amplitudes, the cutoff modes contribute decisively to the wave pattern in the near field. An optimal acoustic liner design can expand on the differently evolving interference pattern of acoustic waves at discrete frequencies. The low-order model is found to predict the directionality of the acoustic waves, and the cut-on criteria for the individual modes is in excellent agreement with the high-fidelity simulations. However, the phase cannot be estimated due to the simplicity of the low-order formulation.",
+    "authors": [
+      "Kypros F. Milidonis",
+      "Bernhard Semlitsch",
+      "Tom P. Hynes"
+    ],
+    "affiliations": [
+      "University of Cambridge",
+      "University of Cambridge, Cambridge, England CB3 0DY, United Kingdom"
+    ],
+    "date": "2018-09-21",
+    "year": 2018,
+    "url": "https://doi.org/10.2514/1.j057256",
+    "venue": "AIAA Journal",
+    "source": "OpenAlex",
+    "pdf_url": "",
+    "summary_zh": "本文以1.5级轴流高压压气机为对象，采用高保真数值模拟与低阶模型，分析静叶时序（clocking）对接近工况下气动效率与声学噪声的影响。发现不同时序配置下效率与噪声辐射变化不显著，但进口导叶上游压力分布显著改变；截止模态虽幅值低至少10 dB，却主导近场波型，低阶模型可准确预测声波方向性与各模态截止判据，但无法估计相位。",
+    "method": "高保真CFD与低阶声学模型联合仿真，针对1.5级高压压气机真实几何、接近工况下多种静叶时序位置进行对比分析。",
+    "innovation": "将静叶时序效应与压气机声学模态结构（cut-on/cut-off）及声衬设计关联，并验证低阶模型对声波方向性和截止判据的预测能力。",
+    "conclusions": "不同时序配置下效率与噪声辐射变化不显著；截止模态虽比传播模态低至少10 dB，却决定近场波型；低阶模型对截止判据与高保真结果高度一致，但无法预测相位。",
+    "limitations": "仅针对接近工况与1.5级简化几何，未涉及非同步振动、旋转不稳定性等非定常流致振动机制，低阶模型缺失相位信息。",
+    "tags": [
+      "数值仿真",
+      "解析/降阶模型",
+      "其他"
+    ],
+    "relevance": 2,
+    "relevance_reason": "论文研究压气机时序对噪声模态的影响，涉及声学与低阶建模，但未直接关联RI-NSV机理、预测或控制，仅对声学调控有间接参考价值。",
+    "has_fulltext": false,
+    "fetched_at": "2026-11-30",
+    "groups": []
   },
   {
     "id": "b399dd6cceba",
@@ -47449,6 +48202,40 @@
     "groups": []
   },
   {
+    "id": "3ff3daaa64a6",
+    "title": "Mesh Generation for Turbomachinery Blade Passages with Three-Dimensional Endwall Features",
+    "abstract": "Turbomachinery blade passages are conventionally meshed by sweeping a mesh from a reference stream surface to other stream surfaces along the blade span. This approach is widely used in the gas-turbine industry, but it becomes problematic for simulations where the flow close to the endwall region is important. This is due to the fact that this approach has to make geometrical approximations for endwall features. This paper presents a method that overcomes this difficulty and generates optimal meshes for blade passages without geometrical approximations. The robustness of the method is demonstrated by meshing a multistage compressor with shroud cavities. Simulations of the compressor show the penalty of using meshes with approximated endwall features and the benefit of using meshes generated by the current method. These demonstrate that the proposed method contributes to the improvement of computational fluid dynamics as a reliable design tool for turbomachines.",
+    "authors": [
+      "Feng Wang",
+      "Luca di Mare"
+    ],
+    "affiliations": [
+      "University of Oxford",
+      "University of Oxford, Oxford, United Kingdom"
+    ],
+    "date": "2017-09-06",
+    "year": 2017,
+    "url": "https://doi.org/10.2514/1.b36356",
+    "venue": "Journal of Propulsion and Power",
+    "source": "OpenAlex",
+    "pdf_url": "",
+    "summary_zh": "本文针对叶轮机械叶片通道网格生成中端壁三维特征（如篦齿封严腔）难以精确表达的问题，提出一种无需几何近似的端壁贴体网格生成方法，并以带篦齿封严腔的多级压气机为对象进行验证。仿真表明，传统扫掠网格对端壁特征的近似会带来明显计算偏差，而新方法能提升CFD作为叶轮机械设计工具的可靠性。",
+    "method": "数值方法研究：提出沿叶展扫掠之外的端壁贴体网格生成策略，对带篦齿封严腔的多级压气机进行CFD仿真，并与端壁近似网格结果对比。",
+    "innovation": "突破传统参考流面扫掠网格对端壁几何的近似限制，实现含三维端壁特征（如封严腔）叶片通道的无几何近似高质量网格生成。",
+    "conclusions": "端壁特征近似网格会引入不可忽略的仿真偏差；采用本文方法生成的精确端壁网格可显著改善多级压气机CFD预测精度，提升其作为设计工具的可靠性。",
+    "limitations": "摘要未给出网格质量与计算精度的定量指标，验证仅限带篦齿封严腔的多级压气机算例，方法通用性与计算成本尚待评估。",
+    "tags": [
+      "数值仿真",
+      "叶尖间隙",
+      "其他"
+    ],
+    "relevance": 2,
+    "relevance_reason": "论文聚焦含端壁/封严腔特征的网格生成方法，可提升近端壁非定常流动模拟精度，为RI-NSV机理研究提供数值基础，但未直接涉及RI或NSV。",
+    "has_fulltext": false,
+    "fetched_at": "2026-11-30",
+    "groups": []
+  },
+  {
     "id": "890424af17a6",
     "title": "Effects of Tip Clearance on Stall Inception in a Multistage Compressor",
     "abstract": "Rotor tip clearance height and the associated tip leakage flow have a significant effect on the performance and stability of compressors. Existing studies considering tip clearance effects on stability have been primarily limited to low-speed compressors, and many of these evaluated single-stage machines, which may not adequately represent stall trends for engine-scale compressors. Furthermore, test campaigns for engine-scale compressors cannot provide instrumentation accessibility required for detailed stage performance and stall investigations. Using results collected from a three-stage intermediate-speed axial compressor with appreciable density rise, this study addresses these needs. In this paper, three rotor tip clearances are tested, ranging from 1.5 to 4% span (1 to 3% chord). Previous studies have primarily shown a transition from short-length-scale spikes to long-length-scale modes as the clearance is increased, whereas the present study shows the opposite: a transition from modes to spikes with increased tip clearance. As a result, these data emphasize that a definitive trend does not exist between the stall inception mechanism and increasing tip clearance. Instead, the clearance effects alter stage matching with speed and change the stall inception mechanism. These results also elicit future research by preliminarily suggesting that stall inception mechanisms may be predictable from steady performance measurements collected in the stalling stage.",
@@ -49845,6 +50632,40 @@
     "groups": [
       "Ferrara / Parma"
     ]
+  },
+  {
+    "id": "7ea68ee30421",
+    "title": "Competing Three-Dimensional Mechanisms in Compressor Flows",
+    "abstract": "Three-dimensional design is central to all modern compressor design systems, but many of these methods still rely on a two-dimensional and sectional view of aerodynamics at their core. This paper argues that this view fundamentally limits design by not considering the effect, on separation and loss, of the pressure gradient on the surface of the blade perpendicular to the meridional direction, here known as the transverse pressure gradient. The first part of the paper details how altering the transverse pressure gradient, by changing a blade's 3D stacking, switches the way in which the blade aerodynamically “fails,” from a open corner separation to a trailing edge separation. It also shows how the transverse pressure gradient significantly changes the blade profile loss. In the second part, the effect of the transverse pressure gradient on the uncertainty inherent in the compressor design space is investigated. It is shown that as blade pitch–chord ratio is raised and the amount of 3D stacking is lowered, the uncertainty of predicting a compressor's operating range is significantly raised. By increasing 3D stacking and the strength of the transverse pressure gradient, it is shown that this uncertainty can be significantly reduced.",
+    "authors": [
+      "James V. Taylor",
+      "Robert J. Miller"
+    ],
+    "affiliations": [
+      "University of Cambridge",
+      "Whittle Laboratory, University of Cambridge, Cambridge CB3 0DY, UK e-mail:"
+    ],
+    "date": "2016-10-04",
+    "year": 2016,
+    "url": "https://doi.org/10.1115/1.4034685",
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "pdf_url": "",
+    "summary_zh": "本文针对压气机三维设计中仍以二维叶素视角为核心的问题，提出横向压力梯度（垂直于子午面的叶片表面压力梯度）是决定分离形态与损失的关键因素。通过改变叶片三维积叠来调控该梯度，可使气动失效模式在角区分离与尾缘分离之间切换，并显著改变型面损失；同时发现节距弦长比增大、三维积叠减弱会显著提高工作范围预测的不确定性，而增强横向压力梯度可降低该不确定性。",
+    "method": "以压气机叶栅/叶片为对象，基于三维数值模拟（RANS类）开展参数化研究，变量为叶片三维积叠与节距弦长比，分析分离形态、型面损失与工作范围预测散布。",
+    "innovation": "突破传统二维叶素/截面气动视角，明确提出横向压力梯度作为三维设计的独立控制参数，并将其与分离模式切换、损失变化及设计空间不确定性定量关联。",
+    "conclusions": "横向压力梯度可切换失效模式：由开式角区分离转为尾缘分离，并显著改变型面损失；节距弦长比升高且三维积叠降低时工作范围预测不确定性显著增大，增强积叠与横向压力梯度可显著降低该不确定性。",
+    "limitations": "摘要未给出具体数值与实验验证，工况限于压气机设计/近设计点，未涉及非定常流动与振动响应。",
+    "tags": [
+      "数值仿真",
+      "失速/喘振机理",
+      "其他"
+    ],
+    "relevance": 2,
+    "relevance_reason": "论文研究三维积叠与横向压力梯度对压气机分离、损失及工作范围预测不确定性的影响，属近失速气动与稳定性范畴，但未涉及旋转不稳定性或非同步振动，仅对RI-NSV背景流场机理有间接参考价值。",
+    "has_fulltext": false,
+    "fetched_at": "2026-11-30",
+    "groups": []
   },
   {
     "id": "3bcb704447eb",

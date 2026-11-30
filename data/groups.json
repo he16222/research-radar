@@ -26,8 +26,8 @@
       "Paduano"
     ],
     "aliases": [],
-    "total": 71,
-    "avg_relevance": 2.6,
+    "total": 72,
+    "avg_relevance": 2.5,
     "preset": true,
     "custom": false
   },
@@ -55,7 +55,7 @@
       "Institute of Aeroelasticity",
       "Fan and Compressor"
     ],
-    "total": 49,
+    "total": 50,
     "avg_relevance": 2.5,
     "preset": true,
     "custom": false
@@ -110,7 +110,7 @@
       "Xu Dong"
     ],
     "aliases": [],
-    "total": 44,
+    "total": 46,
     "avg_relevance": 3.0,
     "preset": true,
     "custom": false
@@ -378,6 +378,13 @@
     "avg_relevance": 2.2,
     "preset": true,
     "custom": false
+  },
+  {
+    "name": "★ Luca di Mare",
+    "institution": "（自动识别）",
+    "total": 15,
+    "avg_relevance": 2.2,
+    "preset": false
   },
   {
     "name": "GE Aviation",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T10:37:09Z",
+  "generated_at": "2026-11-30T11:23:40Z",
   "periods": [
     1960,
     1965,
@@ -617,7 +617,7 @@
           "summary": "2020-2024年间，叶尖间隙领域的研究主要聚焦于揭示间隙泄漏流与旋转不稳定性的耦合机制，例如通过实验与数值方法（如混合RANS-LES）明确了局部叶尖间隙对非同步振动及预失稳扰动的影响。关键进展包括：提出了基于子午流线的轴流压气机稳定性灵敏度分析方法，并验证了可控转速机匣处理对跨声速转子稳定性的提升效果；同时，针对涡轮叶片，研究了高速相对运动下叶尖冷却射流与间隙泄漏损失的相互作用，并优化了转子叶尖空腔形状以降低气动损失。此外，通过叶尖定时技术实现了无键相的行波分析，为工程监测提供了新手段。"
         },
         "2025": {
-          "count": 75,
+          "count": 76,
           "paper_ids": [
             "ec9068507c9a",
             "77e4e1f43ebf",
@@ -633,6 +633,7 @@
             "6a34acdc1072",
             "26d0ebeb9476",
             "b16ed678e0a1",
+            "aa0c8f2ec1a4",
             "7ba1ad9cc640",
             "d28c9c1a5494",
             "24783b4fa0cd",
@@ -1003,7 +1004,7 @@
           "summary": "2015-2019年间，该领域在失速/喘振机理研究上取得了显著进展，主要体现在对失速起始机制的深入理解与控制方法的创新。关键工作包括：揭示了叶尖泄漏流在尖峰型旋转失速起始中的核心作用（如《The Role of Tip Leakage Flow in Spike-Type Rotating Stall Inception》），并发展了基于声学分析（如《Surge and Stall Detection Using Acoustic Analysis》）和等离子体激励（如《Rotating Stall Control in an Axial Fan with Pulsed-Direct-Current Plasma Actuation》）等新型失速检测与控制技术。此外，针对离心压气机，研究者系统阐明了扩压器回流技术（如《An Investigation of Centrifugal Compressor Stability Enhancement Using a Novel Vaned Diffuser Recirculation Technique》）及蜗壳耦合效应（如《Investigation on the Stall Inception Circumferential Position and Stall Process Behavior in a Centrifugal Compressor With Volute》）对失稳行为的影响，为工程稳定性设计提供了关键依据。"
         },
         "2020": {
-          "count": 157,
+          "count": 158,
           "paper_ids": [
             "e19d39ff7de4",
             "d9af602f8ede",
@@ -1045,6 +1046,7 @@
             "2144329b8cde",
             "598ccc8adf12",
             "0f8a0caa716a",
+            "23f3e899b278",
             "60da56dc0d44",
             "05673211b8e9",
             "e29b8cb9debf",
@@ -1166,13 +1168,15 @@
           "summary": "2020-2024年间，该领域在失速/喘振机理研究上取得了显著进展，主要体现在：通过高保真CFD与实验结合，深入揭示了非轴对称机匣处理（如回流通道）对跨声速压气机失速裕度的提升机制，并发展了基于阻抗边界条件的机匣处理控制方法；同时，利用混合RANS-LES模拟和机器学习工具（如旋转失速预警模型）实现了对离心与轴流压气机失速起始过程的精准预测与自适应控制。此外，研究还系统阐明了进口畸变、导叶角度及端壁造型对失速类型（如旋转失速与喘振过渡）的影响规律，并提出了基于肋条等被动控制手段增强超临界CO2离心压气机稳定性的新方案。"
         },
         "2025": {
-          "count": 62,
+          "count": 67,
           "paper_ids": [
+            "a78c23392954",
             "37a5a1bcece4",
             "08b3f7375d8d",
             "3108ff3c898c",
             "7a3a01e446f8",
             "6acc2bfde353",
+            "96eefad18acd",
             "5bd3f6d3efbe",
             "464eddac0641",
             "0380c4809eca",
@@ -1185,11 +1189,13 @@
             "f80916aeb8e6",
             "c7dcda91ceb9",
             "90f8764a7173",
+            "449cd36db128",
             "6a34acdc1072",
             "ccc53381a59d",
             "b7703780d52d",
             "82670378333e",
             "9d09bb2d50d8",
+            "aa0c8f2ec1a4",
             "0911e940c85e",
             "7ba1ad9cc640",
             "d28c9c1a5494",
@@ -1225,6 +1231,7 @@
             "c0b24909f0df",
             "54c84a6c4e80",
             "77cb9a04cc90",
+            "7cbe273beed2",
             "897b01e28c64",
             "b1d77b6b080a",
             "3c1d47c6fe43",
@@ -1346,11 +1353,12 @@
           "summary": "2015-2019年间，稳定性建模领域在压气机失速与喘振的预测与控制方面取得了显著进展，例如通过脉冲直流等离子体激励实现轴流风扇旋转失速的有效控制，以及基于特征值方法建立离心压气机流动稳定性模型。此外，研究者发展了多种降阶模型，如用于叶片气动弹性控制的等离子体模型和考虑摩擦接触的失谐叶盘非线性动力学模型，显著提升了复杂流动与结构耦合问题的计算效率。同时，针对航空发动机进气畸变与低压压气机喘振压力波动的研究，揭示了失速迟滞行为与入口导叶对多级离心鼓风机喘振特性的影响，为工程稳定性设计提供了关键理论依据。"
         },
         "2020": {
-          "count": 31,
+          "count": 33,
           "paper_ids": [
             "b0431cee87ab",
             "a5ecc8140be6",
             "1136e01ffaf3",
+            "f47d129fbd99",
             "da72fed20397",
             "37761e28900a",
             "2d89e2e036a2",
@@ -1378,7 +1386,8 @@
             "2740d95807d5",
             "91da1e3d1a78",
             "674ad05da40e",
-            "8f6dbe2b42df"
+            "8f6dbe2b42df",
+            "3e997504ab98"
           ],
           "summary": "2020-2024年间，稳定性建模领域在涡轮机械气动弹性与流固耦合方面取得了显著进展，主要体现在：发展了多种改进的体力和偏差模型（如针对跨音速级和畸变入流的修正模型），能够更精确地模拟叶片载荷变化与轴系耦合效应；同时，基于范德波尔方程和递归径向基函数的降阶模型被成功应用于非同步振动与多级压气机失谐响应分析，显著提升了复杂非线性结构（如带摩擦阻尼的涡轮转子）的颤振与强迫响应预测能力。此外，全耦合体力和发动机性能方法（如边界层吸入建模）以及等离子体/脉冲射流主动控制技术的数值研究，为稳定性建模提供了新的分析工具与验证手段。"
         },
@@ -1605,7 +1614,7 @@
           "summary": "2015-2019年间，进气畸变领域的研究主要聚焦于畸变对风扇/压气机稳定性与气动响应的影响机制，例如通过实验与数值方法揭示了周向压力畸变、边界层吸入及S形进气道引发的旋流畸变对失速起始和叶片气弹响应的作用（如《Stall Inception in a Boundary Layer Ingesting Fan》《Effects of Inlet Disturbances on Fan Stability》）。同时，研究者发展了多种畸变模拟与测量技术，如StreamVane旋流畸变发生器、立体粒子图像测速（SPIV）及基于速度数据的畸变重构方法（《StreamVane Turbofan Inlet Swirl Distortion Generator》《Pressure Flowfield and Inlet Flow Distortion Metrics Reconstruction from Velocity Data》），并探索了吹吸控制、机匣处理等主动/被动控制手段以抑制畸变影响（如《Blowing–Suction Control in S-Shaped Inlet》《Influence of SPS casing treatment on axial flow compressor subjected to radial pressure distortion》）。此外，针对短舱集成与嵌入式进气道等未来构型，研究揭示了进气道-风扇耦合效应及畸变对噪声、性能的交互影响（如《Toward Future Installations: Mutual Interactions of Short Intakes With Modern High Bypass Fans》《Parametric Analysis and Design for Embedded Engine Inlets》）。"
         },
         "2020": {
-          "count": 95,
+          "count": 96,
           "paper_ids": [
             "e274173a47b4",
             "c569e940dd36",
@@ -1641,6 +1650,7 @@
             "f5948ff37c9b",
             "6fab14d2714d",
             "0f8a0caa716a",
+            "23f3e899b278",
             "6aaac1190189",
             "486d1e4218c4",
             "56499eb325c1",
@@ -1802,7 +1812,7 @@
           "summary": "2015-2019年间，旋转不稳定性（RI）研究在跨声速压气机中通过实验揭示了其与叶片自激振动（颤振）的关联，如《Self-Excited Blade Vibration Experimentally Investigated in Transonic Compressors》一文直接验证了RI作为失速前兆与叶片振动耦合的机制。同时，该领域对失速、喘振等经典不稳定现象进行了长达75年的系统性回顾（《Stall, Surge, and 75 Years of Research》），明确了RI在从局部流动分离到全局失稳过渡中的关键角色，为压气机稳定性边界预测提供了新的实验依据和理论框架。"
         },
         "2020": {
-          "count": 25,
+          "count": 26,
           "paper_ids": [
             "8ee1ed66f509",
             "5a177ffa293d",
@@ -1812,6 +1822,7 @@
             "dcb6d493f48f",
             "74a76cc7a5c2",
             "0e2063069dc3",
+            "9f3c9195b655",
             "3900a67216be",
             "47ec2c780496",
             "958e7081e251",
@@ -2249,13 +2260,14 @@
           "summary": "2020-2024年间，叶片流致振动预测模型领域在高效数值方法上取得显著进展，尤其是基于谐波平衡法（HBM）的多种改进策略被广泛用于叶尖/机匣接触非线性问题（如孤立周期解计算、分岔跟踪）和颤振分析（如低马赫数预处理求解器、全黏性离散伴随优化）。关键贡献包括：发展了立方B样条时间配点法实现快速颤振与强迫响应分析，提出了多维时间谐波平衡法及时间矢量推进法以处理复杂周期性非定常流动，并揭示了叶片-轴耦合、声反馈及失谐/气动耦合对多级压气机强迫响应的影响机制。这些工作显著提升了对航空发动机叶片非线性振动与流固耦合失稳的预测能力。"
         },
         "2025": {
-          "count": 5,
+          "count": 6,
           "paper_ids": [
             "08b3f7375d8d",
             "3108ff3c898c",
             "7a3a01e446f8",
             "a5b70e55ff40",
-            "d109072447f7"
+            "d109072447f7",
+            "7cbe273beed2"
           ],
           "summary": "在2025-2029年间，叶片流致振动预测模型的研究主要聚焦于高精度数值方法的开发与稳定性分析。一方面，伪谱时间推进法被成功应用于模拟叶片在上游扰动下的响应，显著提升了非定常流动与结构耦合问题的计算效率；另一方面，针对谐波平衡方程的隐式求解方法开展了系统的数值稳定性分析，揭示了时间步长与非线性项对收敛性的影响机制，为工程中高效预测叶片振动提供了理论依据。"
         }
@@ -2751,11 +2763,12 @@
           "summary": "2010-2014年间，该领域在叶尖泄漏流动与传热机理方面取得显著进展，例如通过实验与数值方法揭示了不同叶尖间隙对跨声速涡轮叶片气热性能的影响（如《Transonic Turbine Blade Tip Aerothermal Performance With Different Tip Gaps》），并深入研究了旋转效应下叶尖泄漏流与传热的耦合机制（如《Investigation of Leakage Flow and Heat Transfer in a Gas Turbine Blade Tip With Emphasis on the Effect of Rotation》）。同时，针对进口畸变与温度非均匀性对多级压气机及涡轮性能的影响开展了系统研究，例如通过高保真数值模拟分析了周向进口畸变在多级风扇中的传递规律（如《High-Fidelity Numerical Analysis of Per-Rev-Type Inlet Distortion Transfer in Multistage Fans》），并实验验证了非均匀进口温度分布对叶尖泄漏流与换热特性的调控作用（如《Effects of Inlet Temperature Uniformity and Nonuniformity on the Tip Leakage Flow and Rotor Blade Tip and Casing Heat Transfer Characteristics》）。此外，机匣处理与叶片尖端构型对压气机稳定性的影响得到深入探索，如通过实验揭示了机匣处理激励频率对跨声速压气机性能的作用机制（如《Experimental Investigation on the Effects of Unsteady Excitation Frequency of Casing Treatment on Transonic Compressor Performance》）。"
         },
         "2015": {
-          "count": 201,
+          "count": 202,
           "paper_ids": [
             "333df29af814",
             "dfa53f90da66",
             "cfcce0872c78",
+            "c51a61ca9638",
             "9214e86cc7e0",
             "73f63f7a724c",
             "987624e1c877",
@@ -2958,7 +2971,7 @@
           "summary": "2015-2019年间，实验测量在压气机领域的研究重点集中于失速与喘振的机理探索及主动控制，例如通过脉冲直流等离子体激励实现轴流风扇旋转失速控制，以及利用快速响应压力测量非侵入式监测叶片振动。在气动弹性与稳定性方面，研究揭示了叶尖间隙、雷诺数效应及湿压缩对流动结构的影响，并发展了基于延迟微分方程的叶片/机匣碰摩稳定性分析方法。此外，针对多级压气机中的转子-定子相互作用，实验解析了Tyler-Sofrin模态的传播特性，并对比了气动建模对强迫响应预测的精度差异。这些工作为压气机设计优化、失速预警及颤振抑制提供了关键实验依据。"
         },
         "2020": {
-          "count": 389,
+          "count": 394,
           "paper_ids": [
             "b00c4e55885d",
             "a2e455dba63b",
@@ -3027,6 +3040,7 @@
             "903d0d937dab",
             "c36d879f0c24",
             "d1787b00d489",
+            "f47d129fbd99",
             "f6d265b606e3",
             "6cbd8bb732e2",
             "f962140b3b0e",
@@ -3072,6 +3086,7 @@
             "8afcba0b7e8d",
             "af73fb9cd6fd",
             "0f8a0caa716a",
+            "23f3e899b278",
             "6aaac1190189",
             "60da56dc0d44",
             "05673211b8e9",
@@ -3106,6 +3121,7 @@
             "8c56d2305810",
             "246e10df9df9",
             "7f9e53ead84e",
+            "9f3c9195b655",
             "505c0b0ea498",
             "a984633e1d92",
             "894d599d400e",
@@ -3257,6 +3273,7 @@
             "1cebf5e0f3c7",
             "5f2f93ebc930",
             "115c1956783b",
+            "9b98e711d50b",
             "7be3a005daca",
             "ede1c7027c08",
             "0b2dd9b34c86",
@@ -3348,13 +3365,15 @@
             "a30a00f3585a",
             "b0ed0fc1d15c",
             "9147fc11f139",
-            "210786b35b64"
+            "210786b35b64",
+            "1ce90440e600"
           ],
           "summary": "2020-2024年间，“实验测量”领域在叶轮机械流动稳定性与结构动力学方面取得显著进展：通过高时间分辨率粒子图像测速（如Part I中的非定常激波-边界层相互作用测量）和三维扫描激光多普勒测振技术，实现了对压缩机失速边界、喘振瞬态响应及叶片非同步振动的精细化表征；同时，针对涡轮机械中的泄漏流控制（如轴端密封处理）和进口畸变效应（如短进气道横风条件下的旋流畸变）开展了系统性实验研究，为模型验证与主动控制策略提供了关键数据支撑。"
         },
         "2025": {
-          "count": 156,
+          "count": 162,
           "paper_ids": [
+            "a78c23392954",
             "597fc2e836e0",
             "fde9b948dfb0",
             "c054ce5520ff",
@@ -3369,6 +3388,7 @@
             "b795d02d8b05",
             "3228b6e1784d",
             "6acc2bfde353",
+            "96eefad18acd",
             "7c6bbfceb68c",
             "1eb385415ab5",
             "464eddac0641",
@@ -3387,6 +3407,7 @@
             "f80916aeb8e6",
             "90f8764a7173",
             "644d9a6de0cd",
+            "449cd36db128",
             "fc4872ec998c",
             "6a34acdc1072",
             "ccc53381a59d",
@@ -3399,6 +3420,7 @@
             "c7334619fa2e",
             "84ddf8bd47f6",
             "9d09bb2d50d8",
+            "aa0c8f2ec1a4",
             "0911e940c85e",
             "7ba1ad9cc640",
             "d28c9c1a5494",
@@ -3448,6 +3470,7 @@
             "458eb7c09d75",
             "a6ca331f38f8",
             "ce9b175a22c7",
+            "f270e7e94782",
             "988f48dbfb90",
             "12a97c6118e5",
             "9e53b754d631",
@@ -3495,6 +3518,7 @@
             "1af8987f8bb3",
             "8d4ec733779d",
             "77cb9a04cc90",
+            "7cbe273beed2",
             "318298618dd0",
             "cec6d147c931",
             "c900d2674046",
@@ -3775,7 +3799,7 @@
           "summary": "2015-2019年间，数值仿真在航空发动机压气机领域的研究重点集中于非定常流动与气弹稳定性问题，例如通过全环非定常仿真揭示了非同步叶片振动激励（如《Full-Annulus Simulation of Nonsynchronous Blade Vibration Excitation of an Axial Compressor》）以及旋转失速与机匣处理耦合机制（如《Transonic Compressor Blade Optimization Integrated With Circumferential Groove Casing Treatment》）。同时，研究者发展了基于降阶模型（如《A Reduced Order Model for Nonlinear Dynamics of Mistuned Bladed Disks With Shroud Friction Contacts》）和流固耦合方法（如《Numerical and Experimental Fluid–Structure Interaction-Study to Determine Mechanical Stresses Induced by Rotating Stall》）来预测叶片强迫响应与失速诱导应力，并针对进气道畸变（如《Fan Similarity Model for the Fan–Intake Interaction Problem》）和离心压气机蜗壳非均匀流动（如《Performance Analysis of a Centrifugal Compressor Based on Circumferential Flow Distortion Induced by Volute》）的影响开展了系统性数值验证。"
         },
         "2020": {
-          "count": 166,
+          "count": 168,
           "paper_ids": [
             "e19d39ff7de4",
             "d9af602f8ede",
@@ -3804,6 +3828,7 @@
             "41ff298e0452",
             "40402a26e3ca",
             "599727e00d34",
+            "f47d129fbd99",
             "dc13b9f3dc93",
             "5fdf23bccb19",
             "550317bade80",
@@ -3820,6 +3845,7 @@
             "6104738db4c6",
             "74a76cc7a5c2",
             "f5948ff37c9b",
+            "23f3e899b278",
             "6aaac1190189",
             "60da56dc0d44",
             "bc0270a2347e",
@@ -3947,11 +3973,12 @@
           "summary": "2020-2024年间，数值仿真在叶轮机械领域的研究进展主要体现在对复杂流动现象的高保真建模与稳定性预测上。例如，通过混合RANS-LES及网格自适应方法实现了对压气机级转子-静子相互作用的精细模拟，并发展了基于高保真CFD的离心压气机失稳预测模型（如新型叶轮扩散因子）。此外，研究深入揭示了非轴对称机匣处理、端壁造型及肋条等被动控制手段对跨声速压气机气动性能与稳定性的影响机制，同时建立了考虑叶片-轴耦合效应的气弹分析方法，并验证了低周疲劳颤振极限环振荡幅值的预测方法。"
         },
         "2025": {
-          "count": 78,
+          "count": 81,
           "paper_ids": [
             "c4282184fdcc",
             "597fc2e836e0",
             "ec9068507c9a",
+            "39b94b00689b",
             "ee9b766aaf0c",
             "6d4fc5a0e909",
             "b0749ee4ff9d",
@@ -3963,6 +3990,7 @@
             "7db54fc6f332",
             "2ed3feaebca3",
             "a8474fd93d87",
+            "449cd36db128",
             "26d0ebeb9476",
             "af7e37aceb19",
             "82670378333e",
@@ -3980,6 +4008,7 @@
             "ab41d96a41af",
             "15098f273de5",
             "de30f43514df",
+            "4a4814f71384",
             "cbfbafb43386",
             "07be7971e6d2",
             "0d25ae75df3e",
@@ -4102,7 +4131,7 @@
           "summary": "2015-2019年间，该领域在降阶模型（ROM）的物理一致性构建与工程应用上取得显著进展：例如提出了适用于等离子体气动弹性控制的物理一致降阶模型（第2篇），以及针对带叶冠摩擦接触的失谐叶盘非线性动力学降阶模型（第6篇），显著提升了复杂耦合问题的计算效率。同时，ROM被成功用于叶尖定时数据的高效生成（第7篇）和压气机叶盘失谐强迫响应分析（第4篇），实现了从机理建模到工程诊断的跨越。此外，研究还揭示了低湍流雷诺数下叶尖泄漏流与雷诺数效应对压气机几何缩放的影响（第1篇），为降阶模型在尺度效应模拟中的适用性提供了关键验证。"
         },
         "2020": {
-          "count": 48,
+          "count": 50,
           "paper_ids": [
             "e63f31b7e48a",
             "166f5ebd5ba7",
@@ -4113,6 +4142,7 @@
             "a5ecc8140be6",
             "1136e01ffaf3",
             "3359d78daaa1",
+            "f47d129fbd99",
             "0510c3b15423",
             "77ff58b2b521",
             "224be9be6d4a",
@@ -4151,7 +4181,8 @@
             "eb359a52a255",
             "de7408d393e3",
             "674ad05da40e",
-            "8f6dbe2b42df"
+            "8f6dbe2b42df",
+            "3e997504ab98"
           ],
           "summary": "2020-2024年间，解析/降阶模型在叶轮机械气弹与振动领域取得了显著进展，主要体现在：发展了基于Van der Pol振子的流固耦合降阶模型，成功用于捕捉非同步振动与抖振现象（如第18、27篇）；提出了针对失谐叶片盘的非线性降阶模型，能够有效模拟内部共振与几何非线性效应（如第30篇）；此外，通过降阶模型实现了对多级压气机失谐与气动耦合下的强迫响应预测（第19篇），并验证了其在评估低压涡轮叶片颤振极限环振荡幅值中的有效性（第3、4篇）。这些工作显著提升了复杂气弹问题的计算效率与预测精度。"
         },
