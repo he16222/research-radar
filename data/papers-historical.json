@@ -201,6 +201,63 @@
     "topics_matched": []
   },
   {
+    "id": "W1969847733",
+    "title": "Predictive Surge Control and Optimization for a Centrifugal Compressor",
+    "date": "1986-07-01",
+    "year": 1986,
+    "authors": [
+      "D. Patlovany",
+      "A. B. Focke"
+    ],
+    "affiliations": [
+      "ROHM",
+      "Rohm and Haas Texas, Inc., Houston, TX",
+      "Boyce Engineering International, Inc., Houston, TX"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.3262028",
+    "abstract": "This paper details the installation of a retrofit supervisory control system on a large air compressor for the purpose of minimizing energy costs and protecting the compressor from surge. The paper discusses how an accurate prediction of the compressor’s stable operating region can be calculated to develop a compressor performance “map” and how this map can then be used to cut energy consumption by the compressor driver. The compressor is protected from surging by a “predictive” control method. Instead of waiting for the compressor to surge, and then reacting, the system calculates when surge is about to occur and takes action to avoid a surge event before it occurs. The installation of a control system of this type can result in a substantial dollar savings in energy costs, while guaranteeing that a compressor will be protected from any damage from a severe surge event. This system has been installed in our plant and proven in practice. The paper details the installation of this system and its results.",
+    "keywords": [
+      "centrifugal compressor",
+      "compressor surge",
+      "predictive control",
+      "surge prevention",
+      "compressor map",
+      "energy cost reduction",
+      "supervisory control system",
+      "compressor protection"
+    ],
+    "topics_matched": [
+      "失速/喘振机理"
+    ]
+  },
+  {
+    "id": "W2018290986",
+    "title": "The Development of a Second Generation of Controlled Diffusion Airfoils for Multistage Compressors",
+    "date": "1986-07-01",
+    "year": 1986,
+    "authors": [
+      "R. F. Behlke"
+    ],
+    "affiliations": [
+      "Pratt & Whitney (United States)",
+      "Commercial Engineering, Pratt & Whitney, United Technologies Corporation, East Hartford, CT 06108"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.3262020",
+    "abstract": "The evolution of Controlled Diffusion Airfoils is traced from inception of the theoretical design model to demonstration of significant performance gains at engine operating conditions in a multistage compressor rig. The proven aerodynamic benefits and versatility of first-generation Controlled Diffusion Airfoil blade elements are extended to the endwall flow region using an Integrated Core/Endwall Vortex design model to produce a new full-span optimized second-generation Controlled Diffusion design. Highlighted are the essential roles of extensive cascade, low-speed, large-scale, and high Mach number compressor rig testing in developing and substantiating the second-generation Controlled Diffusion technology resulting in a 1.5 percent increase in efficiency and 30 percent increase in surge-free operation relative to first-generation Controlled Diffusion Airfoils.",
+    "keywords": [
+      "controlled diffusion airfoil",
+      "multistage compressor",
+      "compressor efficiency"
+    ],
+    "topics_matched": [
+      "失速/喘振机理"
+    ]
+  },
+  {
     "id": "W2077764381",
     "title": "Axisymmetrically Stalled Flow Performance for Multistage Axial Compressors",
     "date": "1986-10-01",
@@ -1208,6 +1265,35 @@
     ],
     "topics_matched": [
       "叶尖间隙",
+      "实验测量"
+    ]
+  },
+  {
+    "id": "W2014956005",
+    "title": "Application of Advanced Computational Codes in the Design of an Experiment for a Supersonic Throughflow Fan Rotor",
+    "date": "1988-04-01",
+    "year": 1988,
+    "authors": [
+      "J. R. Wood",
+      "James F. Schmidt",
+      "R. J. Steinke",
+      "Rodrick V. Chima",
+      "William G. Kunik"
+    ],
+    "affiliations": [
+      "Glenn Research Center",
+      "NASA Lewis Research Center, Cleveland, OH 44135"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.3262191",
+    "abstract": "Increased emphasis on sustained supersonic or hypersonic cruise has revived interest in the supersonic throughflow fan as a possible component in advanced propulsion systems. Use of a fan that can operate with a supersonic inlet axial Mach number is attractive from the standpoint of reducing the inlet losses incurred in diffusing the flow from a supersonic flight Mach number to a subsonic one at the fan face. The data base for components of this type is practically nonexistent; therefore, in order to furnish the required information for assessment of this type fan, a program has been initiated at the NASA Lewis Research Center to design, build, and test a fan rotor that operates with supersonic axial velocities from inlet to exit. This paper describes the design of the experiment using advanced computational codes to calculate the unique components required. The fan rotor has constant hub and tip radii and was designed for a pressure ratio of 2.7 with a tip speed of 457 m/s. The rotor was designed using existing turbomachinery design and analysis codes modified to handle fully supersonic axial flow through the rotor. A two-dimensional axisymmetric throughflow design code plus a blade element code were used to generate fan rotor velocity diagrams and blade shapes. A quasi-three-dimensional, thin shear layer Navier–Stokes code was used to assess the performance of the fan rotor blade shapes. The final design was stacked and checked for three-dimensional effects using a three-dimensional Euler code interactively coupled with a two-dimensional boundary layer code. A translating nozzle was designed to produce a uniform flow parallel to the fan up to the design axial Mach number of 2.0. The nozzle was designed with the three-dimensional Euler/interactive boundary layer code. The nozzle design in the expansion region was analyzed with a three-dimensional parabolized viscous code, which corroborated the results from the Euler code. A translating supersonic diffuser was designed using these same codes.",
+    "keywords": [
+      "supersonic diffuser",
+      "velocity diagrams",
+      "three-dimensional effects"
+    ],
+    "topics_matched": [
       "实验测量"
     ]
   },
@@ -2540,6 +2626,37 @@
     ]
   },
   {
+    "id": "W2146167920",
+    "title": "Experimental Investigation of Rotor-Stator Interaction in a Centrifugal Pump With Several Vaned Diffusers",
+    "date": "1990-01-01",
+    "year": 1990,
+    "authors": [
+      "Norbert Arndt",
+      "A. J. Acosta",
+      "Christopher Earls Brennen",
+      "T. K. Caughey"
+    ],
+    "affiliations": [
+      "California Institute of Technology",
+      "California Institute of Technology, Pasadena, CA 91125"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.2927428",
+    "abstract": "This paper describes an experimental investigation of rotor-stator interaction in a centrifugal pump with several vaned diffusers. Steady and unsteady diffuser vane pressure measurements were made for a two-dimensional test impeller. Unsteady impeller blade pressure measurements were made for a second two-dimensional impeller with blade number and blade geometry identical to the two-dimensional impeller used for the diffuser vane pressure measurements. The experiments were conducted for different flow coefficients and different radial gaps between the impeller blade trailing edge and the diffuser vane leading edge (5 and 8 percent of the impeller discharge radius). The largest pressure fluctuations on the diffuser vanes and the impeller blades were found to be of the same order of magnitude as the total pressure rise across the pump. The largest pressure fluctuations on the diffuser vanes were observed to occur on the suction side of the vane near the vane leading edge, whereas on the impeller blades the largest fluctuations were observed to occur at the blade trailing edge. However, the dependence of the fluctuations on the flow coefficient was found to be different for the diffuser vanes and the impeller blades; on the vane suction side, the fluctuations were largest for the maximum flow coefficient and decreased with decreasing flow coefficient, whereas at the blade trailing edge, the fluctuations were smallest for the maximum flow coefficient and increased with decreasing flow coefficient. Increasing the number of the diffuser vanes resulted in a significant decrease of the impeller blade pressure fluctuations. The resulting lift on the diffuser vanes was computed from the vane pressure measurements; the magnitude of the fluctuating lift was found to be larger than the steady lift.",
+    "keywords": [
+      "rotor-stator interaction",
+      "centrifugal pump",
+      "vaned diffuser",
+      "flow coefficient",
+      "radial gap",
+      "unsteady pressure measurement"
+    ],
+    "topics_matched": [
+      "实验测量"
+    ]
+  },
+  {
     "id": "W1976268289",
     "title": "Design and Testing of the FT8 Gas Turbine Low-Pressure Compressor",
     "date": "1990-04-01",
@@ -2954,6 +3071,40 @@
     ],
     "topics_matched": [
       "风扇/压气机叶片气动弹性",
+      "实验测量"
+    ]
+  },
+  {
+    "id": "W2035134782",
+    "title": "On the Mechanism of Dangerous Blade Vibration Due to Blade Flow Interactions on Centrifugal Compressors",
+    "date": "1990-10-01",
+    "year": 1990,
+    "authors": [
+      "U. Haupt",
+      "D. F. Jin",
+      "M. Rautenberg"
+    ],
+    "affiliations": [
+      "Leibniz University Hannover",
+      "Institute for Turbomachinery, University of Hannover, Hannover 1, Federal Republic of Germany"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.2927713",
+    "abstract": "Severe blade flow interactions at part-load operation conditions were investigated on a centrifugal compressor with a vaned diffuser leading to material stresses beyond the allowable values. By means of a number of measurement and analysis techniques it could be found, that a stationary periodic pressure field is produced on the circumference by the vibrating blade itself, which is induced at resonance conditions by the peripheral pressure nonuniformity due to the outlet tube. This peripheral pressure field of an integer wave number intensifies the blade resonance excitation from downstream leading to an additivity effect between wave amplitude and blade displacement. The significant role in this mechanism plays the reverse flow near the corner shroud/suction side in the impeller, occurring at part-load operation, which is controlled by the interaction of the tip angle of the vibrating blade and the flow angle at that location. It could be demonstrated that this dangerous blade vibration, in addition, is the source of a shift of the surge line toward higher mass flow, reducing the compressor operating range considerably in this operating zone.",
+    "keywords": [
+      "centrifugal compressor",
+      "blade vibration",
+      "off-design operation",
+      "vaned diffuser",
+      "blade resonance",
+      "flow reversal",
+      "tip angle",
+      "operating range",
+      "material stress"
+    ],
+    "topics_matched": [
+      "失速/喘振机理",
       "实验测量"
     ]
   },
@@ -3721,6 +3872,38 @@
     ]
   },
   {
+    "id": "W1971722734",
+    "title": "Closure to “Discussion of ‘Three-Dimensional Flowfields Inside a Transonic Compressor With Swept Blades’” (1991, ASME J. Turbomach., 113, pp. 250–251)",
+    "date": "1991-04-01",
+    "year": 1991,
+    "authors": [
+      "Chunill Hah",
+      "Arthur J. Wennerstrom"
+    ],
+    "affiliations": [
+      "General Electric (United States)",
+      "GE Corporate Research and Development, Schenectady, NY 12301",
+      "Wright-Patterson Air Force Base",
+      "Aeropropulsion Laboratory, Wright Patterson AFB, OH 45433"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.2929094",
+    "abstract": "layer to define the loss due to shear work at all accurately. Where good agreement with measurement occurs using current grid sizes it should often be regarded as fortuitous. The methods are often better at predicting loss in flows where the loss generation is dominated by features with a relatively large scale-tip clearance flow and separated regions, for examplethan in flows with fully attached flow and thin boundary layers. Recently Freeman and Cumpsty (1989) described a method for estimating the profile loss from the forward region of supersonic blades where this loss is the result of shocks and shock boundary layer interactions. Although very simple (simple enough to be carried out by hand) the predictions of level and trends agreed well with measured values of loss for two conventional fan rotors, one a fan of the early 1970s, the other a recent one. It is asserted that this agreement is not coincidental, but is the consequence of conservation requirements for mass, enthalpy, and momentum; only if there are large spanwise flows should the approach be expected to be inaccurate. Would the authors care to show the comparison of their measured losses with the predictions of Freeman and Cumpsty?",
+    "keywords": [
+      "transonic compressor",
+      "swept blades",
+      "three-dimensional flow field",
+      "profile loss",
+      "tip leakage flow",
+      "shock-boundary layer interaction"
+    ],
+    "topics_matched": [
+      "叶尖间隙",
+      "实验测量"
+    ]
+  },
+  {
     "id": "W4234466578",
     "title": "Turbine Tip and Shroud Heat Transfer",
     "date": "1991-07-01",
@@ -3922,6 +4105,67 @@
     "topics_matched": []
   },
   {
+    "id": "W2055902526",
+    "title": "Dynamic Control of Centrifugal Compressor Surge Using Tailored Structures",
+    "date": "1991-10-01",
+    "year": 1991,
+    "authors": [
+      "Daniel L. Gysling",
+      "John Dugundji",
+      "E. M. Greitzer",
+      "Alan H. Epstein"
+    ],
+    "affiliations": [
+      "Massachusetts Institute of Technology",
+      "Gas Turbine Laboratory, Department of Aeronautics and Astronautics, Massachusetts Institute of Technology, Cambridge, MA 02139"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.2929138",
+    "abstract": "A new method for dynamic control of centrifugal compressor surge is presented. The approach taken is to suppress surge by modifying the compression system dynamic behavior using structural feedback. More specifically, one wall of a downstream volume, or plenum, is constructed so as to move in response to small perturbations in pressure. This structural motion provides a means for absorbing the unsteady energy perturbations produced by the compressor, thus extending the stable operating range of the compression system. In the paper, a lumped parameter analysis is carried out to define the coupled aerodynamic and structural system behavior and the potential for stabilization. First-of-a-kind experiments are then conducted to examine the conclusions of the analysis. As predicted by the model and demonstrated by experiment, a movable plenum wall lowered the mass flow at which surge occurred in a centrifugal compression system by roughly 25 percent for a range of operating conditions. In addition, because the tailored dynamics of the structure acts to suppress instabilities in their initial stages, this control was achievable with relatively little power being dissipated by the movable wall system, and with no noticeable decrease in steady-state performance. Although designed on the basis of linear system considerations, the structural control is shown to be capable of suppressing existing large-amplitude limit cycle surge oscillations.",
+    "keywords": [
+      "centrifugal compressor surge",
+      "surge suppression",
+      "lumped parameter model",
+      "limit cycle oscillations",
+      "active structural control"
+    ],
+    "topics_matched": [
+      "失速/喘振机理",
+      "实验测量"
+    ]
+  },
+  {
+    "id": "W2155177002",
+    "title": "Active Stabilization of Centrifugal Compressor Surge",
+    "date": "1991-10-01",
+    "year": 1991,
+    "authors": [
+      "Judith Ellen Pinsley",
+      "Gerald R. Guenette",
+      "Alan H. Epstein",
+      "E. M. Greitzer"
+    ],
+    "affiliations": [
+      "Massachusetts Institute of Technology",
+      "Gas Turbine Laboratory, Department of Aeronautics and Astronautics, Massachusetts Institute of Technology, Cambridge, MA 02139"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.2929139",
+    "abstract": "Active suppression of centrifugal compressor surge has been demonstrated on a centrifugal compressor equipped with a servo-actuated plenum exit throttle controller. The control scheme is fundamentally different from conventional surge control techniques in that it addresses directly the dynamic behavior of the compression system to displace the surge line to lower mass flows. The method used is to feed back perturbations in plenum pressure rise, in real time, to a fast-acting control valve. The increased aerodynamic damping of incipient oscillations due to the resulting valve motion allows stable operation past the normal surge line. For the compressor used, a 25 percent reduction in the surge point mass flow was achieved over a range of speeds and pressure ratios. Time-resolved measurements during controlled operation revealed that the throttle required relatively little power to suppress the surge oscillations, because the disturbances are attacked in their initial stages. Although designed for operation with small disturbances, the controller was also able to eliminate existing, large-amplitude, surge oscillations. Comparison of experimental results with theoretical predictions showed that a lumped parameter model appeared adequate to represent the behavior of the compression system with the throttle controller and, perhaps more importantly, to be used in the design of more sophisticated control strategies.",
+    "keywords": [
+      "centrifugal compressor",
+      "compressor surge",
+      "aerodynamic damping",
+      "lumped parameter model"
+    ],
+    "topics_matched": [
+      "失速/喘振机理",
+      "实验测量"
+    ]
+  },
+  {
     "id": "W2029448050",
     "title": "The Development of Axial Turbine Leakage Loss for Two Profiled Tip Geometries Using Linear Cascade Data",
     "date": "1992-01-01",
@@ -4032,6 +4276,37 @@
     ],
     "topics_matched": [
       "叶尖间隙",
+      "失速/喘振机理",
+      "实验测量"
+    ]
+  },
+  {
+    "id": "W2029005134",
+    "title": "The Calculation of Three-Dimensional Viscous Flow Through Multistage Turbomachines",
+    "date": "1992-01-01",
+    "year": 1992,
+    "authors": [
+      "J. D. Denton"
+    ],
+    "affiliations": [
+      "University of Cambridge",
+      "Whittle Laboratory, Cambridge, United Kingdom"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.2927983",
+    "abstract": "The extension of a well-established three-dimensional flow calculation method to calculate the flow through multiple turbomachinery blade rows is described in this paper. To avoid calculating the unsteady flow, which is inherent in any machine containing both rotating and stationary blade rows, a mixing process is modeled at a calculating station between adjacent blade rows. The effects of this mixing on the flow within the blade rows may be minimized by using extrapolated boundary conditions at the mixing plane. Inviscid calculations are not realistic for multistage machines and so the method includes a range of options for the inclusion of viscous effects. At the simplest level such effects may be included by prescribing the spanwise variation of polytropic efficiency for each blade row. At the most sophisticated level viscous effects and machine performance can be predicted by using a thin shear layer approximation to the Navier–Stokes equations and an eddy viscosity turbulence model. For high-pressure-ratio compressors there is a strong tendency for the calculation to surge during the transient part of the flow. This is overcome by the use of a new technique, which enables the calculation to be run to a prescribed mass flow. Use of the method is illustrated by applying it to a multistage turbine of simple geometry, a two-stage low-speed experimental turbine, and two multistage axial compressors.",
+    "keywords": [
+      "three-dimensional viscous flow",
+      "mixing plane",
+      "polytropic efficiency",
+      "eddy viscosity models",
+      "compressor surge",
+      "multistage axial compressor",
+      "multistage turbine",
+      "unsteady flow modeling"
+    ],
+    "topics_matched": [
       "失速/喘振机理",
       "实验测量"
     ]
@@ -4240,6 +4515,112 @@
     ],
     "topics_matched": [
       "稳定性建模",
+      "实验测量"
+    ]
+  },
+  {
+    "id": "W2035859961",
+    "title": "NASA Low-Speed Centrifugal Compressor for Three-Dimensional Viscous Code Assessment and Fundamental Flow Physics Research",
+    "date": "1992-04-01",
+    "year": 1992,
+    "authors": [
+      "Michael D. Hathaway",
+      "J. R. Wood",
+      "C. A. Wasserbauer"
+    ],
+    "affiliations": [
+      "United States Army",
+      "U.S. Army Aviation Systems Command, Cleveland, OH 44135",
+      "Glenn Research Center",
+      "NASA Lewis Research Center, Cleveland, OH 44135",
+      "Sverdrup Technology, Inc., Lewis Research Center Group, Cleveland, OH 44135"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.2929143",
+    "abstract": "A low-speed centrifugal compressor facility recently built by the NASA Lewis Research Center is described. The purpose of this facility is to obtain detailed flow field measurements for computational fluid dynamic code assessment and flow physics modeling in support of Army and NASA efforts to advance small gas turbine engine technology. The facility is heavily instrumented with pressure and temperature probes, in both the stationary and rotating frames of reference, and has provisions for flow visualization and laser velocimetry. The facility will accommodate rotational speeds to 2400 rpm and is rated at pressures to 1.25 atm. The initial compressor stage being tested is geometrically and dynamically representative of modern high-performance centrifugal compressor stages with the exception of Mach number levels. Preliminary experimental investigations of inlet and exit flow uniformity and measurement repeatability are presented. These results demonstrate the high quality of the data that may be expected from this facility. The significance of synergism between computational fluid dynamic analyses and experimentation throughout the development of the low-speed centrifugal compressor facility is demonstrated.",
+    "keywords": [
+      "three-dimensional viscous flow",
+      "small gas turbines",
+      "flow uniformity",
+      "repeatability",
+      "rotating frame",
+      "laser velocimetry",
+      "flow visualization"
+    ],
+    "topics_matched": [
+      "实验测量"
+    ]
+  },
+  {
+    "id": "W1997590370",
+    "title": "Unsteady Viscous Flow in a High-Speed Core Compressor",
+    "date": "1992-04-01",
+    "year": 1992,
+    "authors": [
+      "M. A. Cherrett",
+      "J. D. Bryce"
+    ],
+    "affiliations": [
+      "Government of the United Kingdom",
+      "Propulsion Department, Royal Aerospace Establishment, Pyestock, Farnborough, Hants, United Kingdom"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.2929142",
+    "abstract": "A probe incorporating a miniature high-frequency response pressure transducer has been traversed behind the first three stages of a high-speed multistage compressor operating at throttle settings corresponding to near choke, peak efficiency, and near surge. A novel method of compensating for transducer temperature sensitivity was employed. Consequently, time-averaged pressures derived from the transducer were found to be in good agreement with pneumatic pressure measurements. Analysis of the unsteady pressure measurements revealed both the periodic and random fluctuations in the flow field. This provided information on rotor-rotor interaction effects and the nature of viscous blade wake and secondary flows in each stage.",
+    "keywords": [
+      "unsteady flow",
+      "high-speed compressor",
+      "multistage compressor",
+      "pressure transducers",
+      "temperature compensation",
+      "rotor-rotor interaction",
+      "blade wake",
+      "secondary flow",
+      "flow fluctuations",
+      "surge",
+      "chokes",
+      "pressure measurement"
+    ],
+    "topics_matched": [
+      "失速/喘振机理",
+      "实验测量"
+    ]
+  },
+  {
+    "id": "W2048580032",
+    "title": "Surge Dynamics in a Free-Spool Centrifugal Compressor System",
+    "date": "1992-04-01",
+    "year": 1992,
+    "authors": [
+      "David Allan Fink",
+      "Nicholas A. Cumpsty",
+      "E. M. Greitzer"
+    ],
+    "affiliations": [
+      "General Electric (United States)",
+      "Fan and Compressor Aerodynamics, General Electric Aircraft Engine Business Group, Lynn, MA 01910",
+      "University of Cambridge",
+      "Whittle Laboratory, Department of Engineering, Cambridge University, Cambridge CB3 ODY, United Kingdom",
+      "Massachusetts Institute of Technology",
+      "Gas Turbine Laboratory, Massachusetts Institute of Technology, Cambridge, MA 02139"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.2929146",
+    "abstract": "Turbocharger surge has been investigated in a radial impeller-vaneless diffuser free-spool system. Several different aspects are addressed. First, two very different compression systems, one with a large downstream volume and one with the smallest possible downstream volume, are employed to examine stall initiation phenomena as well as the behavior of the compressor characteristics when operating in surge. The measurements show impeller stall at the inducer tips to be a key phenomena in initiating surge. The inducer stall is stationary and asymmetric, due to the presence of the volute, and is most severe near the volute tongue angular position. The compressor characteristic in the large volume system (which gave surge) is observed to be flatter and to lag that in the stabilized small volume system. The difference arises because of the slow development time and differing circumferential extent of the inducer stall present at a given mass flow. A nonlinear simulation of the system is also presented. The model deviates from previous treatments of unsteady flow in compressor systems in that the assumption of constant rotor speed is relaxed. Including a time lag on the order of the compressor throughflow time, together with proper treatment of speed variations, is shown to improve agreement with the observed surge behavior dramatically.",
+    "keywords": [
+      "compressor surge",
+      "turbocharger",
+      "radial impeller",
+      "vaneless diffuser",
+      "volute",
+      "compressor characteristics",
+      "rotor speed variation"
+    ],
+    "topics_matched": [
+      "失速/喘振机理",
       "实验测量"
     ]
   },
@@ -5200,6 +5581,36 @@
     ]
   },
   {
+    "id": "W1968729257",
+    "title": "Evaluation of Approaches to Active Compressor Surge Stabilization",
+    "date": "1993-01-01",
+    "year": 1993,
+    "authors": [
+      "J. S. Simon",
+      "Lena S. Valavani",
+      "Alan H. Epstein",
+      "E. M. Greitzer"
+    ],
+    "affiliations": [
+      "Massachusetts Institute of Technology",
+      "Gas Turbine Laboratory, Massachusetts Institute of Technology, Cambridge, MA 02139"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.2929218",
+    "abstract": "Recent work has shown that compression systems can be actively stabilized against the instability known as surge, thereby realizing a significant gain in system mass flow range. Ideally, this surge stabilization requires only a single sensor and a single actuator connected by a suitable control law. Almost all research to date has been aimed at proof of concept studies of this technique, using various actuators and sensor combinations. In contrast, the work reported here can be regarded as a step toward developing active control into a practical technique. In this context, the paper presents the first systematic definition of the influence of sensor and actuator selection on increasing the range of stabilized compressor performance. The results show that proper choice of sensor as well as actuator crucially affects the ability to stabilize these systems, and that, overall, those actuators most closely coupled to the compressor (as opposed to the plenum or throttle) appear most effective. In addition, the source of the disturbances driving the system (for example, unsteady compressor pressure rise or unsteady combustor heat release) has a strong influence on control effectiveness, as would be expected for a controls problem of this type. This paper both delineates general methodologies for the evaluation of active compressor stabilization strategies and quantifies the performance of several approaches that might be implemented in gas turbine engines.",
+    "keywords": [
+      "compressor surge",
+      "gas turbines",
+      "sensor selection",
+      "actuator selection",
+      "control laws"
+    ],
+    "topics_matched": [
+      "失速/喘振机理"
+    ]
+  },
+  {
     "id": "W2059548623",
     "title": "Low Aspect Ratio Transonic Rotors: Part 2—Influence of Location of Maximum Thickness on Transonic Compressor Performance",
     "date": "1993-04-01",
@@ -5793,6 +6204,162 @@
     ],
     "topics_matched": [
       "叶尖间隙",
+      "实验测量"
+    ]
+  },
+  {
+    "id": "W1987881453",
+    "title": "Discussion: “Experimental and Computational Investigation of the NASA Low-Speed Centrifugal Compressor Flow Field” (Hathaway, M. D., Chriss, R. M., Wood, J. R., and Strazisar, A. J., 1993, ASME J. Turbomach., 115, pp. 527–541)",
+    "date": "1993-07-01",
+    "year": 1993,
+    "authors": [
+      "Joan G. Moore",
+      "Joan G. Moore"
+    ],
+    "affiliations": [
+      "Virginia Tech",
+      "Mechanical Engineering Department Virginia Polytechnic Institute and State University, Blacksburg, VA 24061-0238"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.2929286",
+    "abstract": "",
+    "keywords": [
+      "centrifugal compressor",
+      "low-speed compressor",
+      "compressor flow field",
+      "computational fluid dynamics",
+      "experimental flow measurement"
+    ],
+    "topics_matched": [
+      "实验测量"
+    ]
+  },
+  {
+    "id": "W2030145704",
+    "title": "Discussion: “Measurement of the Three-Dimensional Tip Region Flow Field in an Axial Compressor” (Stauter, R. C., 1993, ASME J. Turbomach., 115, pp. 468–476)",
+    "date": "1993-07-01",
+    "year": 1993,
+    "authors": [
+      "Nicholas A. Cumpsty"
+    ],
+    "affiliations": [
+      "University of Cambridge",
+      "Whittle Laboratory, Cambridge University, Cambridge, United Kingdom"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.2929276",
+    "abstract": "",
+    "keywords": [
+      "axial compressor",
+      "three-dimensional flow",
+      "tip clearance",
+      "flow measurement"
+    ],
+    "topics_matched": [
+      "叶尖间隙",
+      "实验测量"
+    ]
+  },
+  {
+    "id": "W2146509354",
+    "title": "Closure to “Discussion of ‘Measurement of the Three-Dimensional Tip Region Flow Field in an Axial Compressor’” (1993, ASME J. Turbomach., 115, p. 476)",
+    "date": "1993-07-01",
+    "year": 1993,
+    "authors": [
+      "R. Charles Stauter"
+    ],
+    "affiliations": [
+      "United Technologies Research Center, East Hartford, CT 06108"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.2929277",
+    "abstract": "",
+    "keywords": [
+      "axial compressor",
+      "three-dimensional flow",
+      "tip clearance",
+      "flow measurement"
+    ],
+    "topics_matched": [
+      "叶尖间隙",
+      "实验测量"
+    ]
+  },
+  {
+    "id": "W2028732277",
+    "title": "Design and Rotor Performance of a 5:1 Mixed-Flow Supersonic Compressor",
+    "date": "1993-07-01",
+    "year": 1993,
+    "authors": [
+      "Reinhard Mönig",
+      "Wolfgang Elmendorf",
+      "Heinz Eckhard Gallus"
+    ],
+    "affiliations": [
+      "Siemens (Germany)",
+      "Siemens AG, KWU Group, Gas Turbine Technology, Mu¨lheim a.d. Ruhr, Federal Republic of Germany",
+      "RWTH Aachen University",
+      "Institut fu¨r Strahlantriebe und Turboarbeitsmaschinen, Rheinisch-Westfa¨lische Technische Hochschule, Aachen, Federal Republic of Germany"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.2929291",
+    "abstract": "In consideration of further jet-engine developments required by applications for supersonic travel aircraft, airbreathing propulsion of space vehicles, or only the improvement of conventional high-performance turbo-engines, highly loaded supersonic compressors seem to meet the future demands. Particularly mixed-flow compressor stages with moderate supersonic rotor and stator inlet flow reveal the potential of high pressure rise and mass flow as well as favorable performance characteristics and efficiency. The first part of this paper presents analytical considerations for mixed-flow supersonic compressors with strong shock waves. This theoretical approach proves to be essential besides established design tools in order to ensure safe rotor and stage operation in accordance with the design objectives. In this context, the conditions for shock wave stabilization within a diagonal rotor passage are discussed in detail for design and off-design rotational speeds. The main part of this paper, however, presents the results and flow analysis obtained by extensive experimental investigations of the designed mixed-flow compressor rotor. The investigations were restricted to operation without stator in order to strictly separate rotor performance from rotor-stator interactions. The results reveal the design goals to be met in general. Mass flow, total pressure rise, and efficiency in particular show a good agreement with the design properties for near-surge operation at design and off-design conditions.",
+    "keywords": [
+      "mixed-flow compressor",
+      "supersonic compressor",
+      "rotor design",
+      "off-design operation",
+      "total pressure rise",
+      "compressor efficiency",
+      "rotor-stator interaction",
+      "high pressure ratio"
+    ],
+    "topics_matched": [
+      "失速/喘振机理",
+      "实验测量"
+    ]
+  },
+  {
+    "id": "W2060909388",
+    "title": "Blade Loading and Shock Wave in a Transonic Circular Cascade Diffuser",
+    "date": "1993-07-01",
+    "year": 1993,
+    "authors": [
+      "Hiroshi Hayami",
+      "M. Sawae",
+      "Takanori Nakamura",
+      "Nobumasa KAWAGUCHI"
+    ],
+    "affiliations": [
+      "Kyushu University",
+      "Institute of Advanced Material Study, Kyushu University 86, Kasuga 816, Japan",
+      "Nikko Kyodo Co., Ltd., Chita 478, Japan",
+      "Toshiba (Japan)",
+      "Toshiba Co., Yokohama 230, Japan"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.2929290",
+    "abstract": "A low-solidity circular cascade, conformally transformed from a high-stagger linear cascade of double-circular-arc vanes with solidity 0.69, was tested as a part of diffuser systems of a transonic centrifugal compressor and the static pressures were measured around a vane of the cascade and on the side wall between cascade vanes in detail. The blade loading of cascade vane was discussed by integrating the pressure distribution around the vane. The experimental data for lift-coefficient of vane were almost on a single straight line with positive gradient against angle-of-attack over a wide range of inflow Mach number and inflow angle. The maximum lift coefficient reached about 1.5 and the vane worked well to the surge condition of the compressor. The structure of shock wave was also discussed by drawing a contour map of the flow Mach number between cascade vanes. The normal shock wave was observed on the suction surface of vane and it moved upstream along the suction surface with the decrease in inflow angle. The vane did not fall in stall even though the Mach number upstream of the shock wave was over 1.4.",
+    "keywords": [
+      "blade loading",
+      "shock waves",
+      "normal shock",
+      "centrifugal compressor",
+      "lift coefficient",
+      "angle of attack",
+      "inflow Mach number",
+      "inflow angle",
+      "surge",
+      "stall",
+      "static pressure distribution"
+    ],
+    "topics_matched": [
+      "失速/喘振机理",
       "实验测量"
     ]
   },
@@ -6504,6 +7071,37 @@
     ]
   },
   {
+    "id": "W1967010893",
+    "title": "Developments in Centrifugal Compressor Surge Control—A Technology Assessment",
+    "date": "1994-04-01",
+    "year": 1994,
+    "authors": [
+      "K. K. Botros",
+      "J. F. Henderson"
+    ],
+    "affiliations": [
+      "NOVACOR Research & Technology Corp., Calgary, Alberta, Canada"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.2928358",
+    "abstract": "There are a number of surge control schemes in current use for centrifugal compressors employed in natural gas transmission systems. Basically, these schemes consist of a set of detection devices that either anticipate surge or detect it at its inception, and a set of control devices that act to prevent surge from occurring. A patent search was conducted in an attempt to assess the level and direction of technology development over the last 20 years and to define the focus for future R&D activities. In addition, the paper presents the current state of technology in three areas: surge control, surge detection, and surge suppression. Patent data obtained from on-line databases showed that most of the emphasis has been on surge control rather than on detection and control and that the current trend in surge control will likely continue toward incremental improvement of a basic or conventional surge control strategy. Various surge suppression techniques can be grouped in two categories: (i) those that are focused on better compressor interior design, and (ii) others that attempt to suppress surge by external and operational means.",
+    "keywords": [
+      "centrifugal compressor",
+      "compressor surge",
+      "surge control",
+      "surge detection",
+      "surge suppression",
+      "natural gas transmission",
+      "patent analysis",
+      "compressor design",
+      "surge prevention"
+    ],
+    "topics_matched": [
+      "失速/喘振机理"
+    ]
+  },
+  {
     "id": "W2000900178",
     "title": "Discussion: “Detailed Flow Measurements in a Centrifugal Compressor Vaneless Diffuser” (Pinarbasi, A., and Johnson, M. W., 1994, ASME J. Turbomach., 116, pp. 453–460)",
     "date": "1994-07-01",
@@ -6642,6 +7240,40 @@
       "unsteady pressure measurement",
       "acoustic treatment",
       "reduced frequency"
+    ],
+    "topics_matched": [
+      "实验测量"
+    ]
+  },
+  {
+    "id": "W2156669560",
+    "title": "Detailed Flow Measurements in a Centrifugal Compressor Vaneless Diffuser",
+    "date": "1994-07-01",
+    "year": 1994,
+    "authors": [
+      "A. Pinarbasi",
+      "M. W. Johnson"
+    ],
+    "affiliations": [
+      "Sivas Cumhuriyet Üniversitesi",
+      "Department of Mechanical Engineering, University of Cumhuriyet, Sivas, Turkey",
+      "University of Liverpool",
+      "Department of Mechanical Engineering, University of Liverpool, Liverpool, United Kingdom"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.2929432",
+    "abstract": "Hot-wire anemometer measurements have been made in the vaneless diffuser of a 1-m-dia low-speed backswept centrifugal compressor using a phase lock loop technique. Radial, tangential, and axial velocity measurements have been made on eight measurement planes through the diffuser. The flow field at the diffuser entry clearly shows the impeller jet-wake flow pattern and the blade wakes. The passage wake is located on the shroud side of the diffuser and mixes out slowly as the flow moves through the diffuser. The blade wakes, on the other hand, distort and mix out rapidly in the diffuser. Contours of turbulent kinetic energy are also presented on each of the measurement stations, from which the regions of turbulent mixing can be deduced.",
+    "keywords": [
+      "centrifugal compressor",
+      "vaneless diffuser",
+      "flow measurement",
+      "hot-wire anemometry",
+      "phase-locked loop",
+      "blade wake",
+      "turbulent kinetic energy",
+      "turbulent mixing",
+      "low-speed compressor"
     ],
     "topics_matched": [
       "实验测量"
@@ -8026,6 +8658,40 @@
     ]
   },
   {
+    "id": "W1969704921",
+    "title": "Off-Design Flow Measurements in a Centrifugal Compressor Vaneless Diffuser",
+    "date": "1995-10-01",
+    "year": 1995,
+    "authors": [
+      "A. Pinarbasi",
+      "M. W. Johnson"
+    ],
+    "affiliations": [
+      "Sivas Cumhuriyet Üniversitesi",
+      "Department of Mechanical Engineering, University of Cumhuriyet, Sivas, Turkey",
+      "University of Liverpool",
+      "Department of Mechanical Engineering, University of Liverpool, Liverpool, United Kingdom"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.2836574",
+    "abstract": "Detailed measurements have been taken of the three-dimensional velocity field within the vaneless diffuser of a backswept low speed centrifugal compressor using hot-wire anemometry. A 16 percent below and an 11 percent above design flow rate were used in the present study. Results at both flow rates show how the blade wake mixes out more rapidly than the passage wake. Strong secondary flows inherited from the impeller at the higher flow rate delay the mixing out of the circumferential velocity variations, but at both flow rates these circumferential variations are negligible at the last measurement station. The measured tangential/radial flow angle is used to recommend optimum values for the vaneless space and vane angle for design of a vaned diffuser.",
+    "keywords": [
+      "centrifugal compressor",
+      "vaneless diffuser",
+      "off-design flow",
+      "three-dimensional velocity field",
+      "secondary flow",
+      "vaneless space",
+      "vane angle",
+      "low-speed compressor",
+      "hot-wire anemometry"
+    ],
+    "topics_matched": [
+      "实验测量"
+    ]
+  },
+  {
     "id": "W2059788978",
     "title": "Experimental and Computational Results From the NASA Lewis Low-Speed Centrifugal Impeller at Design and Part-Flow Conditions",
     "date": "1996-01-01",
@@ -8435,6 +9101,30 @@
       "实验测量",
       "数值仿真"
     ]
+  },
+  {
+    "id": "W1988881285",
+    "title": "Discussion: “Flow Analyses in a Single-stage Propulsion Pump” (Lee, Y. T., Hah, C., and Loellbach, J., 1996, ASME J. Turbomach., 118, pp. 240–248)",
+    "date": "1996-04-01",
+    "year": 1996,
+    "authors": [
+      "William C. Zierke"
+    ],
+    "affiliations": [
+      "Pennsylvania State University",
+      "Applied Research Laboratory at Penn State",
+      "Applied Research Laboratory, The Pennsylvania State University, State College, PA 16804"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.2836632",
+    "abstract": "",
+    "keywords": [
+      "flow analysis",
+      "centrifugal pump",
+      "pump flow"
+    ],
+    "topics_matched": []
   },
   {
     "id": "W2043836890",
@@ -9161,6 +9851,38 @@
     ]
   },
   {
+    "id": "W2124587671",
+    "title": "Effect of Velocity and Temperature Distribution at the Hole Exit on Film Cooling of Turbine Blades",
+    "date": "1997-04-01",
+    "year": 1997,
+    "authors": [
+      "Vijay K. Garg",
+      "Raymond E. Gaugler"
+    ],
+    "affiliations": [
+      "Glenn Research Center",
+      "AYT Corporation, NASA Lewis Research Center, Mail Stop 5-11, Cleveland, OH 44135",
+      "National Aeronautics and Space Administration",
+      "Turbine Branch, Turbomachinery & Propulsion Systems Division. NASA Lewis Research Center, Mail Stop 5-11, Cleveland, OH 44135"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.2841117",
+    "abstract": "An existing three-dimensional Navier–Stokes code (Arnone et al., 1991), modified to include film cooling considerations (Garg and Gaugler, 1994), has been used to study the effect of coolant velocity and temperature distribution at the hole exit on the heat transfer coefficient on three film-cooled turbine blades, namely, the C3X vane, the VKI rotor, and the ACE rotor. Results are also compared with the experimental data for all the blades. Moreover, Mayle’s transition criterion (1991), Forest’s model for augmentation of leading edge heat transfer due to free-stream turbulence (1977), and Crawford’s model for augmentation of eddy viscosity due to film cooling (Crawford et al., 1980) are used. Use of Mayle’s and Forest’s models is relevant only for the ACE rotor due to the absence of showerhead cooling on this rotor. It is found that, in some cases, the effect of distribution of coolant velocity and temperature at the hole exit can be as much as 60 percent on the heat transfer coefficient at the blade suction surface, and 50 percent at the pressure surface. Also, different effects are observed on the pressure and suction surface depending upon the blade as well as upon the hole shape, conical or cylindrical.",
+    "keywords": [
+      "film cooling",
+      "turbine blades",
+      "coolant temperature distribution",
+      "heat transfer coefficient",
+      "three-dimensional Navier-Stokes simulation",
+      "free-stream turbulence",
+      "leading edge heat transfer"
+    ],
+    "topics_matched": [
+      "实验测量"
+    ]
+  },
+  {
     "id": "W2077911837",
     "title": "A Three-Dimensional Shock Loss Model Applied to an Aft-Swept, Transonic Compressor Rotor",
     "date": "1997-07-01",
@@ -9851,6 +10573,38 @@
     ]
   },
   {
+    "id": "W2006221614",
+    "title": "Laser-Doppler-Velocimetry Measurements in a Cascade of Compressor Blades at Stall",
+    "date": "1998-01-01",
+    "year": 1998,
+    "authors": [
+      "Garth V. Hobson",
+      "Andrew J. H. Williams",
+      "Humberto J. Ganaim Rickel"
+    ],
+    "affiliations": [
+      "Naval Postgraduate School",
+      "Department of Aeronautics and Astronautics, Turbopropulsion Laboratory, Naval Postgraduate School, Monterey, CA 93943"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.2841378",
+    "abstract": "Compressor stall was simulated in the Low-Speed Cascade Wind Tunnel at the Turbopropulsion Laboratory of the Naval Postgraduate School. The test blades were of controlled-diffusion design with a solidity of 1.67, and stalling occurred at 10 deg of incidence above the design inlet air angle. All measurements were taken at a flow Reynolds number, based on chord length, of 700,000. Laser-sheet flow visualization techniques showed that the stalling process was unsteady and occurred over the whole cascade. Detailed laser-Doppler-velocimetry measurements over the suction side of the blades showed regions of continuous and intermittent reverse flow. The measurements of the continuous reverse flow region at the leading edge were the first data of their kind in the leading edge separation bubble. The regions of intermittent reverse flow, measured with laser-Doppler velocimeter, corresponded to the flow visualization studies. Blade surface pressure measurements showed a decrease in normal force on the blade, as would be expected at stall. Data are presented in a form that characterizes the unsteady positive and negative velocities about their mean, for both the continuous reverse flow regions and the intermittent reverse flow regions.",
+    "keywords": [
+      "compressor stall",
+      "flow reversal",
+      "leading-edge separation bubble",
+      "unsteady flow",
+      "blade surface pressure",
+      "stall inception",
+      "low-speed wind tunnel testing"
+    ],
+    "topics_matched": [
+      "失速/喘振机理",
+      "实验测量"
+    ]
+  },
+  {
     "id": "W2031803776",
     "title": "Three-Dimensional Unsteady Flow for an Oscillating Turbine Blade and the Influence of Tip Leakage",
     "date": "1998-02-01",
@@ -10525,6 +11279,69 @@
     ]
   },
   {
+    "id": "W4250398046",
+    "title": "The Performance of a Centrifugal Compressor With High Inlet Prewhirl",
+    "date": "1998-07-01",
+    "year": 1998,
+    "authors": [
+      "A. Whitfield",
+      "A. H. Abdullah"
+    ],
+    "affiliations": [
+      "University of Bath",
+      "Department of Mechanical Engineering, University of Bath, Bath, United Kingdom",
+      "University of Technology Malaysia",
+      "Department of Mechanical Engineering, University Technologi Malaysia, Johore Baharu, Malaysia"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.2841744",
+    "abstract": "The performance requirements of centrifugal compressors usually include a broad operating range between surge and choke. This becomes increasingly difficult to achieve as increased pressure ratio is demanded. In order to suppress the tendency to surge and extend the operating range at low flow rates, inlet swirl is often considered through the application of inlet guide vanes. To generate high inlet swirl angles efficiently, an inlet volute has been applied as the swirl generator, and a variable geometry design developed in order to provide zero swirl. The variable geometry approach can be applied to increase the swirl progressively or to switch rapidly from zero swirl to maximum swirl. The variable geometry volute and the swirl conditions generated are described. The performance of a small centrifugal compressor is presented for a wide range of inlet swirl angles. In addition to the basic performance characteristics of the compressor, the onsets of flow reversals at impeller inlet are presented, together with the development of pressure pulsations, in the inlet and discharge ducts, through to full surge. The flow rate at which surge occurred was shown, by the shift of the peak pressure condition and by the measurement of the pressure pulsations, to be reduced by over 40 percent.",
+    "keywords": [
+      "centrifugal compressor",
+      "inlet swirl",
+      "inlet guide vanes",
+      "surge",
+      "flow reversal",
+      "pressure oscillations",
+      "compressor performance",
+      "surge suppression",
+      "pressure ratio"
+    ],
+    "topics_matched": [
+      "失速/喘振机理",
+      "实验测量"
+    ]
+  },
+  {
+    "id": "W1978671997",
+    "title": "Closure to “Discussion of ‘Comparison of Sweep and Dihedral Effects on Compressor Cascade Performance’” (1998, ASME J. Turbomach., 120, pp. 463–464)",
+    "date": "1998-07-01",
+    "year": 1998,
+    "authors": [
+      "T. Sasaki",
+      "F. A. E. Breugelmans"
+    ],
+    "affiliations": [
+      "Toshiba (Japan)",
+      "Heavy Apparatus Engineering Laboratory, Toshiba Corporation, 2-4 Suehiro-cho, Tsurumi-ku, Yokohama, Kanagawa, 230 Japan",
+      "Von Karman Institute for Fluid Dynamics",
+      "Turbomachinery Department, von Karman Institute for Fluid Dynamics, Chausse´e de Waterloo, 72, B-1640 Rhode-St-Gene`se, Belgium"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.2841740",
+    "abstract": "",
+    "keywords": [
+      "compressor cascade",
+      "sweep effects",
+      "dihedral effect",
+      "cascade performance",
+      "turbomachinery aerodynamics"
+    ],
+    "topics_matched": []
+  },
+  {
     "id": "W2010813069",
     "title": "Effects of Nonaxisymmetric Tip Clearance on Axial Compressor Performance and Stability",
     "date": "1998-10-01",
@@ -10963,6 +11780,39 @@
       "Aerospace engineering",
       "Control (management)",
       "Artificial intelligence"
+    ],
+    "topics_matched": [
+      "失速/喘振机理",
+      "实验测量"
+    ]
+  },
+  {
+    "id": "W2101848238",
+    "title": "The Experimental Study of Matching Between Centrifugal Compressor Impeller and Diffuser",
+    "date": "1999-01-01",
+    "year": 1999,
+    "authors": [
+      "Hiroyuki Tamaki",
+      "Hidefumi Nakao",
+      "Masayasu SAITO"
+    ],
+    "affiliations": [
+      "IHI Corporation (Japan)",
+      "Turbomachinery and Engine Development Department, Ishikawajima-Harima Heavy Industries Co., Ltd., Toyosu Koto-ku, Tokyo, Japan"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.2841218",
+    "abstract": "The centrifugal compressor for a marine use turbocharger with its design pressure ratio of 3.2 was tested with a vaneless diffuser and various vaned diffusers. Vaned diffusers were chosen to cover impeller operating range as broad as possible. The analysis of the static pressure ratio in the impeller and the diffusing system, consisting of the diffuser and scroll, showed that there were four possible combinations of characteristics of impeller pressure ratio and diffusing system pressure ratio, The flow rate, QP, where the impeller achieved maximum static pressure ratio, was surge flow rate of the centrifugal compressor determined by the critical flow rate. In order to operate the compressor at a rate lower than QP, the diffusing system, whose pressure recovery factor was steep negative slope near QP, was needed. When the diffuser throat area was less than a certain value, the compressor efficiency deteriorated; however, the compressor stage pressure ratio was almost constant. In this study, by reducing the diffuser throat area, the compressor could be operated at a flow rate less than 40 percent of its design flow rate. Analysis of the pressure ratio in the impeller and diffusing systems at design and off-design speeds showed that the irregularities in surge line occurred when the component that controlled the negative slope on the compressor stage pressure ratio changed.",
+    "keywords": [
+      "centrifugal compressor",
+      "vaneless diffuser",
+      "vaned diffuser",
+      "critical flow rate",
+      "compressor efficiency",
+      "off-design operation",
+      "surge line",
+      "static pressure ratio"
     ],
     "topics_matched": [
       "失速/喘振机理",
@@ -11483,6 +12333,79 @@
       "Mechanical engineering"
     ],
     "topics_matched": []
+  },
+  {
+    "id": "W2095923480",
+    "title": "Development of a Centrifugal Compressor With a Variable Geometry Split-Ring Pipe Diffuser",
+    "date": "1999-04-01",
+    "year": 1999,
+    "authors": [
+      "J. W. Salvage"
+    ],
+    "affiliations": [
+      "United Technologies, Carrier Corporation, Carrier Parkway, TR-4, P.O. Box 4808 Syracuse, NY 13221"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.2841314",
+    "abstract": "Higher noise levels resulted when a compressor was scaled to larger capacity. The machine’s sound pressure level was relieved by increasing the distance between the impeller blade tip and diffuser leading edge. However, the part-load surge line deteriorated severely as a consequence. A variable geometry pipe diffuser solved this problem, permitting operation at stringent off-design conditions. The addition of a variable diffuser permits compressor selection very near its most efficient full-load operating point, without regard for limitations normally imposed by part-load requirements. The principal lessons learned during aerodynamic design refinement include (a) how performance and surge depend upon positioning the variable inlet guide vanes and variable diffuser, and (b) how to define simultaneous variation of inlet guide vanes and diffuser for specific operational objectives. Generally, each operating point requires a unique setting of the variable components to achieve maximum efficiency. However, linked movement is shown to yield both a satisfactory surge line and improved performance for most applications when compared to a compressor without the variable geometry pipe diffuser.",
+    "keywords": [
+      "centrifugal compressor",
+      "variable inlet guide vanes",
+      "compressor surge",
+      "off-design operation",
+      "off-design performance",
+      "compressor noise",
+      "aerodynamic design",
+      "compressor efficiency"
+    ],
+    "topics_matched": [
+      "叶尖间隙",
+      "失速/喘振机理"
+    ]
+  },
+  {
+    "id": "W4254732753",
+    "title": "Multistage Centrifugal Compressor Surge Analysis: Part II—Numerical Simulation and Dynamic Control Parameters Evaluation",
+    "date": "1999-04-01",
+    "year": 1999,
+    "authors": [
+      "Gianmario L. Arnulfi",
+      "Pietro Giannattasio",
+      "Cristiana Giusto",
+      "Aristide F. Massardo",
+      "Diego Micheli",
+      "Piero Pinamonti"
+    ],
+    "affiliations": [
+      "University of Udine",
+      "University of Udine, Dipartimento di Energetica e Macchine, Udine, Italy",
+      "University of Genoa",
+      "University of Genova, Istituto di Macchine e Sistemi Energetici, Genova, Italy",
+      "University of Trieste",
+      "University of Trieste, Dipartimento di Energetica, Trieste, Italy"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.2841316",
+    "abstract": "This paper describes, from a theoretical point of view, the behavior of compression systems during surge and the effect of passive and active control devices on the instability limit of the system. A lumped parameter model is used to simulate the compression system described in Part I of this work (Arnulfi et al., 1999), based on an industrial multistage centrifugal compressor. A comparison with experimental results shows that the model is accurate enough to describe quantitatively all the features of the phenomenon. A movable wall control system is studied in order to suppress surge in the compressor. Passive and active control schemes are analyzed; they both address directly the dynamic behavior of the compression system to displace the surge line to lower flow rates. The influence of system, geometry and compressor speed is investigated: the optimum values of the control parameters and the corresponding increase in the extent of the stable operating range are presented in the paper.",
+    "keywords": [
+      "multistage centrifugal compressor",
+      "compressor surge",
+      "surge suppression",
+      "passive control",
+      "active control",
+      "lumped parameter model",
+      "surge line",
+      "stable operating range",
+      "compressor speed",
+      "controller tuning"
+    ],
+    "topics_matched": [
+      "失速/喘振机理",
+      "实验测量",
+      "数值仿真"
+    ]
   },
   {
     "id": "W2026230194",
@@ -12351,6 +13274,40 @@
     ],
     "topics_matched": [
       "稳定性建模",
+      "实验测量"
+    ]
+  },
+  {
+    "id": "W1984992193",
+    "title": "Experimental Investigation of Unsteady Flow Phenomena in a Centrifugal Compressor Vaned Diffuser of Variable Geometry",
+    "date": "1999-10-01",
+    "year": 1999,
+    "authors": [
+      "Friedrich Justen",
+      "Kai U. Ziegler",
+      "Heinz Eckhard Gallus"
+    ],
+    "affiliations": [
+      "RWTH Aachen University",
+      "Rheinisch-Westfa¨lische Technische, Hochschule Aachen, Institut fu¨r Strahlantriebe und Turboarbeitsmaschinen, D-52056 Aachen, Germany"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.2836730",
+    "abstract": "The behavior of vaned radial diffusers is generally considered to be due to the flow phenomena in the vaneless and the semi-vaned space in the diffuser inlet region. Even considering unsteady aspects, the adjacent diffuser channel is regarded as less important. The flat wedge vaned diffuser of the centrifugal compressor stage investigated allows an independent continuous adjustment of the diffuser vane angle and the radial gap between impeller outlet and diffuser vane inlet, so that information about the importance of these geometric parameters can be obtained. The time-dependent pressure distribution on the diffuser front wall and on the suction and pressure surfaces of the diffuser vanes reveal that in the semi-vaned space mainly the region near the vane suction side is influenced by the unsteady impeller-diffuser interaction. Downstream in the diffuser channel the unsteadiness does not decay. Here, pressure fluctuations are appearing that are distinctly higher than the pressure fluctuations in the vaneless space. An estimation of the influence of the unsteadiness on the operating performance of the centrifugal compressor stage is made by measurements at choke and surge limit for different diffuser geometries.",
+    "keywords": [
+      "centrifugal compressor",
+      "vaned diffuser",
+      "variable geometry",
+      "unsteady flow",
+      "impeller-diffuser interaction",
+      "pressure fluctuations",
+      "radial gap",
+      "chokes",
+      "compressor performance"
+    ],
+    "topics_matched": [
+      "失速/喘振机理",
       "实验测量"
     ]
   },
@@ -13709,6 +14666,32 @@
     ]
   },
   {
+    "id": "W4235437245",
+    "title": "Time-Averaged Heat Flux for a Recessed Tip, Lip, and Platform of a Transonic Turbine Blade",
+    "date": "2000-02-01",
+    "year": 2000,
+    "authors": [
+      "Michael G. Dunn",
+      "Charles W. Haldeman"
+    ],
+    "affiliations": [
+      "The Ohio State University",
+      "The Ohio State University Gas Turbine Laboratory, Columbus, OH 43235"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.1311285",
+    "abstract": "The results of an experimental research program determining the blade platform heat-flux level and the influence of blade tip recess on the tip region heat transfer for a full-scale rotating turbine stage at transonic vane exit conditions are described. The turbine used for these measurements was the Allison VBI stage operating in the closed vane position (vane exit Mach number≈1.1). The stage was operated at the design flow function, total to static pressure ratio, and corrected speed. Measurements were obtained at several locations on the platform and in the blade tip region. The tip region consists of the bottom of the recess, the lip region (on both the pressure and suction surface sides of the recess), and the 90 percent span location on the blade suction surface. Measurements were obtained for three vane/blade spacings; 20, 40, and 60 percent of vane axial chord and for a single value of the tip gap (the distance between the top of the lip and the stationary shroud) equal to 0.0012 m (0.046 in) or 2.27 percent of blade height. [S0889-504X(00)00604-8]",
+    "keywords": [
+      "transonic turbine blade",
+      "tip clearance"
+    ],
+    "topics_matched": [
+      "叶尖间隙",
+      "实验测量"
+    ]
+  },
+  {
     "id": "W2112012086",
     "title": "Numerical Investigation of Tandem-Impeller Designs for a Gas Turbine Compressor",
     "date": "2001-02-01",
@@ -13888,6 +14871,42 @@
     "topics_matched": [
       "叶尖间隙",
       "旋转不稳定性 RI"
+    ]
+  },
+  {
+    "id": "W4239286340",
+    "title": "Experimental Evaluation of a High-Gain Control for Compressor Surge Suppression",
+    "date": "2002-01-01",
+    "year": 2002,
+    "authors": [
+      "Franco Blanchini",
+      "Pietro Giannattasio",
+      "Diego Micheli",
+      "Piero Pinamonti"
+    ],
+    "affiliations": [
+      "University of Udine",
+      "University of Udine, Dipartimento di Matematica e Informatica, Udine, Italy",
+      "University of Udine, Dipartimento di Energetica e Macchine, Udine, Italy",
+      "University of Trieste",
+      "University of Trieste, Dipartimento di Energetica, Trieste, Italy"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.1413475",
+    "abstract": "The present paper considers the suppression of surge instability in compression systems by means of active control strategies based on a high-gain approach. A proper sensor-actuator pair and a proportional controller are selected that, in theory, guarantee system stabilization in any operating condition for a sufficiently high value of the gain. Furthermore, an adaptive control strategy is introduced that allows the system automatically to detect a suitable value of the gain needed for stabilization, without requiring any knowledge of the compressor and plant characteristics. The control device is employed to suppress surge in an industrial compression system based on a four-stage centrifugal blower. An extensive experimental investigation has been performed in order to test the control effectiveness in various operating points on the stalled branch of the compressor characteristic and at different compressor speeds. On one hand, the experimental results confirm the good performance of the proposed control strategy; on the other, they show some inherent difficulties in stabilizing the system at high compressor speeds due to the measurement disturbances and to the limited operation speed of the actuator.",
+    "keywords": [
+      "high-gain control",
+      "active control",
+      "adaptive control",
+      "centrifugal blower",
+      "proportional controller",
+      "compressor characteristics",
+      "measurement disturbance"
+    ],
+    "topics_matched": [
+      "失速/喘振机理",
+      "实验测量"
     ]
   },
   {
@@ -15875,6 +16894,37 @@
     ]
   },
   {
+    "id": "W2077275891",
+    "title": "Numerical Optimization of a Vaned Shroud Design for Increased Operability Margin in Modern Centrifugal Compressors",
+    "date": "2004-03-01",
+    "year": 2004,
+    "authors": [
+      "M. T. Barton",
+      "Mahmoud L. Mansour",
+      "J. S. Liu",
+      "D. L. Palmer"
+    ],
+    "affiliations": [
+      "Honeywell Aerospace , 111 S. 34th Street, Phoenix, AZ 85034"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.2187526",
+    "abstract": "This paper describes the computational fluid dynamics (CFD) approach coupled with an automated grid generation technique utilized for the numerical optimization of a modern centrifugal compressor with an inducer vaned shroud for increased operability margin. The grid generation process was automated to permit rapid optimization of the impeller and vaned shroud geometry. A three-dimensional, viscous, steady flow, mixing-plane approach was utilized to numerically analyze the impeller and vaned shroud in a coupled fashion to capture the interaction effects. The numerical technique verifies the ability of the vane shroud to extend compressor surge margin at the part-speed operating condition, while maintaining acceptable high-speed performance. CFD analyses confirm that the aerodynamics of the vaned shroud match expectation, and are consistent with the mass-averaged compressor speedline characteristics generated from the CFD results.",
+    "keywords": [
+      "centrifugal compressor",
+      "inducer",
+      "compressor surge margin",
+      "automated grid generation",
+      "geometry optimization",
+      "mixing plane method"
+    ],
+    "topics_matched": [
+      "失速/喘振机理",
+      "数值仿真"
+    ]
+  },
+  {
     "id": "W2064305972",
     "title": "Effect of Tip Gap and Squealer Geometry on Detailed Heat Transfer Measurements Over a High Pressure Turbine Rotor Blade Tip",
     "date": "2004-04-01",
@@ -15957,6 +17007,39 @@
       "Aerospace engineering"
     ],
     "topics_matched": []
+  },
+  {
+    "id": "W4233312516",
+    "title": "Design of Industrial Axial Compressor Blade Sections for Optimal Range and Performance",
+    "date": "2004-04-01",
+    "year": 2004,
+    "authors": [
+      "Frank Sieverding",
+      "Beat Ribi",
+      "Michael Casey",
+      "Michael Meyer"
+    ],
+    "affiliations": [
+      "Sulzer (Switzerland)",
+      "Sulzer Innotec, Sulzer Markets and Technology, CH-8401 Winterthur, Switzerland",
+      "MAN Turbomaschinen AG Schweiz, Hardstrasse 319, CH-8005 Zurich, Switzerland",
+      "University of Stuttgart",
+      "Institut fu¨r Thermische Stro¨mungsmaschinen (ITSM), Universita¨t Stuttgart, D-70569 Stuttgart, Germany"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.1737782",
+    "abstract": "Background: The blade sections of industrial axial flow compressors require a wider range from surge to choke than typical gas turbine compressors in order to meet the high volume flow range requirements of the plant in which they operate. While in the past conventional blade profiles (NACA65 or C4 profiles) at moderate Mach number have mostly been used, recent well-documented experience in axial compressor design for gas turbines suggests that peak efficiency improvements and considerable enlargement of volume flow range can be achieved by the use of so-called prescribed velocity distribution (PVD) or controlled diffusion (CD) airfoils. Method of approach: The method combines a parametric geometry definition method, a powerful blade-to-blade flow solver and an optimization technique (breeder genetic algorithm) with an appropriate fitness function. Particular effort has been devoted to the design of the fitness function for this application which includes non-dimensional terms related to the required performance at design and off-design operating points. It has been found that essential aspects of the design (such as the required flow turning, or mechanical constraints) should not be part of the fitness function, but need to be treated as so-called “killer” criteria in the genetic algorithm. Finally, it has been found worthwhile to examine the effect of the weighting factors of the fitness function to identify how these affect the performance of the sections. Results: The system has been tested on the design of a repeating stage for the middle stages of an industrial axial compressor. The resulting profiles show an increased operating range compared to an earlier design using NACA65 profiles. Conclusions: A design system for the blade sections of industrial axial compressors has been developed. Three-dimensional CFD simulations and experimental measurements demonstrate the effectiveness of the new profiles with respect to the operating range.",
+    "keywords": [
+      "controlled diffusion airfoil",
+      "genetic algorithm optimization",
+      "fitness function design"
+    ],
+    "topics_matched": [
+      "失速/喘振机理",
+      "实验测量",
+      "数值仿真"
+    ]
   },
   {
     "id": "W2054561856",
@@ -16297,6 +17380,31 @@
     ],
     "topics_matched": [
       "实验测量"
+    ]
+  },
+  {
+    "id": "W2803035284",
+    "title": "Surge Avoidance in Gas Compression Systems",
+    "date": "2004-10-01",
+    "year": 2004,
+    "authors": [
+      "Rainer Kurz",
+      "R. C. White"
+    ],
+    "affiliations": [
+      "Solar Turbines Incorporated, 9330 Skypark Court, San Diego, CA 92123"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.1777577",
+    "abstract": "The phenomenon of compressor surge and its prevention have drawn significant attention in the literature. An important aspect of surge avoidance lies in the design of the compressor station and, in particular, the piping upstream and downstream of the compressor. Most anti-surge systems are perfectly capable of avoiding surge during normal operating conditions. However, unplanned emergency shutdowns present a significant challenge, and surge avoidance in these cases depends to a large degree on the station layout. In this paper, data from a compressor that surged during an emergency shutdown are presented. The data are analyzed to determine the effects of surge and the rate of deceleration. A model to simulate shutdown events is developed and used to develop simpler rules that help with proper sizing of upstream and downstream piping systems, as well as the necessary control elements. The compression system is analyzed, thus verifying the model and the simplifications.",
+    "keywords": [
+      "compressor surge",
+      "emergency shutdown",
+      "control elements"
+    ],
+    "topics_matched": [
+      "失速/喘振机理"
     ]
   },
   {
@@ -17301,6 +18409,40 @@
     ]
   },
   {
+    "id": "W1963520074",
+    "title": "Cooling the Tip of a Turbine Blade Using Pressure Side Holes—Part I: Adiabatic Effectiveness Measurements",
+    "date": "2005-04-01",
+    "year": 2005,
+    "authors": [
+      "J. R. Christophel",
+      "Karen A. Thole",
+      "Frank J. Cunha"
+    ],
+    "affiliations": [
+      "Virginia Tech",
+      "Mechanical Engineering Department, Virginia Polytechnic Institute and State University, Blacksburg, Virginia 24061",
+      "Pratt & Whitney (United States)",
+      "Pratt & Whitney, United Technologies Corporation, East Hartford, Connecticut 06108"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.1812320",
+    "abstract": "Durability of turbine blade tips has been and continues to be challenging, particularly since increasing turbine inlet temperatures is the driver for improving turbine engine performance. As a result, cooling methods along the blade tip are crucial. Film-cooling is one typically used cooling method whereby coolant is supplied through holes placed along the pressure side of a blade. The subject of this paper is to evaluate the adiabatic effectiveness levels that occur on the blade tip through blowing coolant from holes placed near the tip of a blade along the pressure side. A range of blowing ratios was studied whereby coolant was injected from holes placed along the pressure side tip of a large-scale blade model. Also present were dirt purge holes on the blade tip, which is part of a commonly used blade design to expel any large particles present in the coolant stream. Experiments were conducted in a linear cascade with a scaled-up turbine blade whereby the Reynolds number of the engine was matched. This paper, which is Part 1 of a two part series, compares adiabatic effectiveness levels measured along a blade tip, while Part 2 combines measured heat transfer coefficients with the adiabatic effectiveness levels to assess the overall cooling benefit of pressure side blowing near a blade tip. The results show much better cooling can be achieved for a small tip gap compared with a large tip gap with different flow phenomena occurring for each tip gap setting.",
+    "keywords": [
+      "film cooling",
+      "adiabatic effectiveness",
+      "blowing ratio",
+      "tip clearance",
+      "heat transfer coefficient",
+      "linear cascade",
+      "turbine durability"
+    ],
+    "topics_matched": [
+      "叶尖间隙",
+      "实验测量"
+    ]
+  },
+  {
     "id": "W1972106184",
     "title": "Fluid Flow and Heat Transfer in Rotating Curved Duct at High Rotation and Density Ratios",
     "date": "2005-05-24",
@@ -17465,6 +18607,37 @@
     "topics_matched": [
       "叶尖间隙",
       "实验测量"
+    ]
+  },
+  {
+    "id": "W4231045365",
+    "title": "Development of a One-Dimensional Modular Dynamic Model for the Simulation of Surge in Compression Systems",
+    "date": "2006-06-26",
+    "year": 2006,
+    "authors": [
+      "Mirko Morini",
+      "Michele Pinelli",
+      "Mauro Venturini"
+    ],
+    "affiliations": [
+      "University of Ferrara",
+      "Engineering Department in Ferrara (ENDIF), University of Ferrara, Via Saragat 1, 44100 Ferrara, Italy"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.2447757",
+    "abstract": "The paper deals with the development of a nonlinear one-dimensional modular dynamic model for the simulation of transient behavior of compression systems. The model is based on balance equations of mass, momentum, and energy, which are derived through a general approach and are written by using the finite difference method. The model also takes rotating mass dynamics into account through a lumped parameter approach. Moreover, it reproduces the behavior of the system in the presence of the surge phenomenon through steady-state performance maps, which represent the compressor operation in the inverse flow region by means of a third degree polynomial curve. The model is implemented through the Matlab Simulink tool, where the system of ordinary differential equations is solved by using a fourth- and fifth-order Runge–Kutta method. A sensitivity analysis is carried out to evaluate the influence on compressor outlet pressure oscillations of the model parameters, of the supplied torque, of ambient conditions and of the shape of the compressor characteristic curves. The results show that the model proves effective in capturing the physical essence of surge phenomenon without being computationally too heavy.",
+    "keywords": [
+      "compressor surge",
+      "one-dimensional dynamic model",
+      "transient response",
+      "compressor map",
+      "compressor characteristic curves",
+      "sensitivity analysis",
+      "Simulink implementation"
+    ],
+    "topics_matched": [
+      "失速/喘振机理"
     ]
   },
   {
@@ -17907,6 +19080,32 @@
     ],
     "topics_matched": [
       "叶尖间隙",
+      "实验测量"
+    ]
+  },
+  {
+    "id": "W2142523871",
+    "title": "Online Water Wash Tests of GE J85-13",
+    "date": "2007-01-01",
+    "year": 2007,
+    "authors": [
+      "Elisabet Syverud",
+      "Lars Eirik Bakken"
+    ],
+    "affiliations": [
+      "Norwegian University of Science and Technology",
+      "Department of Energy and Process Engineering, NTNU, Norwegian University of Science and Technology, Trondheim, Norway"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.2372768",
+    "abstract": "This paper reports the results of a series of online water wash tests of a GE J85-13 jet engine at the test facilities of the Royal Norwegian Air Force. The engine performance was deteriorated by injecting atomized saltwater at the engine inlet. The engine was then online washed with water injected at three different droplet sizes (25, 75, and 200μm) and at water-to-air ratios ranging from 0.4% to 3% by mass. Engine performance was measured using standard on-engine instrumentation. Extra temperature and pressure sensors in the compressor section provided additional information of the propagation of deposits in the aft stages. The measurements were supported by visual observations. The overall engine performance improved rapidly with online wash. The buildup of deposits in the aft stages was influenced both by the droplet size and the water-to-air ratio. The water-to-air ratio was the most important parameter to achieve effective online washing.",
+    "keywords": [
+      "engine deposits",
+      "droplet size",
+      "water-to-air ratio"
+    ],
+    "topics_matched": [
       "实验测量"
     ]
   },
@@ -18488,6 +19687,36 @@
     "topics_matched": [
       "失速/喘振机理",
       "进气畸变",
+      "实验测量"
+    ]
+  },
+  {
+    "id": "W2133020385",
+    "title": "Causes of Acoustic Resonance in a High-Speed Axial Compressor",
+    "date": "2008-05-02",
+    "year": 2008,
+    "authors": [
+      "Bernd Hellmich",
+      "Joerg R. Seume"
+    ],
+    "affiliations": [
+      "Kerntech GmbH, Am Forsthaus 8, DE-30890 Barsinghausen, Germany",
+      "Leibniz University Hannover",
+      "Institute of Turbomachinery and Fluid Dynamic, University of Hannover, Appelstrasse 9, DE-30167 Hannover, Germany"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.2775487",
+    "abstract": "Nonharmonic acoustic resonance was detected in the static pressure and sound signals in a four-stage high-speed axial compressor when the compressor was operating close to the surge limit. Based on prior research reported in the literature and measurements of the resonance frequency, Mach number of the mean flow, and the axial and circumferential phase shifts of the pressure signal during resonance, it is shown that the acoustic resonance is an axial standing wave of a spinning acoustic mode with three periods around the circumference of the compressor. This phenomenon occurs only if the aerodynamic load in the compressor is high, because the mode needs a high circumferential Mach number for resonance conditions. Mathematics of existing analyses of acoustic resonances in turbomachinery complex and have therefore rarely resulted in published examples of good agreement with real engine data. The present paper provides suitable, physically based simplifications of the existing mathematical models which are applicable for modes with circumferential wavelengths of more than two blade pitches and resonance frequencies considerably higher than the rotor speed.",
+    "keywords": [
+      "acoustic resonance",
+      "compressor surge",
+      "static pressure fluctuations",
+      "aerodynamic forces",
+      "resonant frequency"
+    ],
+    "topics_matched": [
+      "失速/喘振机理",
       "实验测量"
     ]
   },
@@ -20701,6 +21930,40 @@
     ]
   },
   {
+    "id": "W2010599166",
+    "title": "Performance Improvement of a Centrifugal Compressor Stage by Increasing Degree of Reaction and Optimizing Blade Loading of a 3D Impeller",
+    "date": "2010-10-19",
+    "year": 2010,
+    "authors": [
+      "Takanori Shibata",
+      "Manabu Yagi",
+      "Hideo Nishida",
+      "Hiromi Kobayashi",
+      "Masanori Tanaka"
+    ],
+    "affiliations": [
+      "Hitachi (Japan)",
+      "Energy and Environmental Systems Laboratory, Hitachi, Ltd., 7-2-1 Omika-cho, Hitachi-shi, Ibaraki-ken 319-1221, Japan",
+      "Tsuchiura Research Laboratory, Hitachi Plant Technologies, Ltd., 603 Kandatsu-machi, Tsuchiura-shi, Ibaraki-ken 300-0013, Japan"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.4000565",
+    "abstract": "Performance improvement of 3D impellers in a high specific speed range was investigated using computational fluid dynamics analyses and experimental tests. In order to reduce the loss production within the stator passages, the backsweep angle of the impellers was increased. At the same time, the inlet-to-exit relative velocity diffusion ratio was also increased by increasing the impeller exit width to prevent the reduction in the pressure ratio. Moreover, the blade loading distribution at the impeller shroud side was optimized to suppress the surge margin reduction caused by the increased relative velocity diffusion ratio. Five types of unshrouded impellers were designed, manufactured, and tested to evaluate the effects of blade loading, backsweep angle, and relative velocity diffusion ratio on the compressor performance. The design suction flow coefficient was 0.125 and the machine Mach number was 0.87. Test results showed that the compressor stage efficiency was increased by 5% compared with the base design without reducing the pressure coefficient and surge margin. It was concluded that an increased relative velocity diffusion ratio coupled with large backsweep angle was a very effective way to improve the compressor stage efficiency. An appropriate blade loading distribution was also important in order to achieve a wide operating range as well as high efficiency.",
+    "keywords": [
+      "centrifugal compressor",
+      "degree of reaction",
+      "blade loading distribution",
+      "surge margin",
+      "high specific speed",
+      "unshrouded impeller"
+    ],
+    "topics_matched": [
+      "失速/喘振机理",
+      "实验测量"
+    ]
+  },
+  {
     "id": "W4236812707",
     "title": "Enhancing the Stability of Subsonic Compressors Using Casing Grooves",
     "date": "2010-10-20",
@@ -20981,6 +22244,42 @@
     ]
   },
   {
+    "id": "W2093600780",
+    "title": "Radial Migration of Shed Vortices in a Transonic Rotor Following a Wake Generator: A Comparison Between Time Accurate and Average Passage Approaches",
+    "date": "2010-11-18",
+    "year": 2010,
+    "authors": [
+      "Mark G. Turner",
+      "Steven E. Gorrell",
+      "David Car"
+    ],
+    "affiliations": [
+      "University of Cincinnati",
+      "University of CIncinnati, CIncinnati, OH",
+      "Brigham Young University",
+      "United States Air Force Research Laboratory",
+      "Air Force Research Laboratory Wright-Patterson AFB, OH",
+      "Air Force Research Laboratory, Wright-Patterson Air Force Base"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.4001241",
+    "abstract": "This paper shows a comparison of an unsteady simulation using turbo and an average passage simulation for a two blade row configuration consisting of a wake generator followed by a transonic rotor. Two spacings were simulated, both close and far. The unsteady results compare well with experiment especially for the profile of efficiency difference between close and far. An analysis of results helps to explain the unusual profile seen experimentally that is due to the radial migration of wake generator shed vortices with negative radial velocities near the tip. In addition, different components of the average passage body forces (deterministic stresses) are explored that shows the main terms are the axial momentum and the metal blockage.",
+    "keywords": [
+      "radial migration",
+      "wake generator",
+      "transonic rotor",
+      "unsteady simulation",
+      "tip clearance",
+      "body forces"
+    ],
+    "topics_matched": [
+      "叶尖间隙",
+      "稳定性建模",
+      "实验测量"
+    ]
+  },
+  {
     "id": "W2071205745",
     "title": "Aerothermal Study of the Unsteady Flow Field in a Transonic Gas Turbine With Inlet Temperature Distortions",
     "date": "2011-02-28",
@@ -21104,6 +22403,37 @@
     ],
     "topics_matched": [
       "失速/喘振机理"
+    ]
+  },
+  {
+    "id": "W2068944065",
+    "title": "Modeling of Surge Characteristics in Turbo Heat Pumps",
+    "date": "2011-04-21",
+    "year": 2011,
+    "authors": [
+      "Hyerim Kim",
+      "Seung Jin Song"
+    ],
+    "affiliations": [
+      "Seoul National University",
+      "Mechanical and Aerospace Engineering, Seoul National University, Seoul 151-744, Korea"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.4002993",
+    "abstract": "This paper presents a new analytical model of surge dynamics in turbo heat pumps. Turbo heat pumps use refrigerants as the working fluid and consist of a centrifugal compressor, condenser, expansion valve, and evaporator. Compared with a gas turbine engine, the turbo heat pump system introduces additional complexities. First, the turbo heat pump forms a closed-loop system. Second, the system has two plenums, condenser and evaporator, which are coupled to each other. Third, the heat pump runs on a refrigeration cycle with two phases: vapor and liquid. Fourth, heat transfer effects of evaporation and condensation have to be considered. Fifth, unlike air, a refrigerant has strong real gas effects and thus cannot be modeled as an ideal gas. The new model addresses such additional complexities on the basis of the first principles of conservation of mass, momentum, and energy. When applied to a gas turbine system, the new model’s predictions become identical to those from the Greitzer’s model. Furthermore, comparison with the available experimental data shows that the model can also accurately predict surge behavior in actual turbo heat pumps. Finally, the effects of Greitzer’s B parameter and the ratio of evaporator and condenser volume have been examined. Parameter B influences both surge shape and frequency. Finally, surge frequency is extremely sensitive to the ratio of the two plenum volumes.",
+    "keywords": [
+      "centrifugal compressor",
+      "refrigeration cycle",
+      "real gas effects",
+      "surge frequency",
+      "B parameter",
+      "gas turbines"
+    ],
+    "topics_matched": [
+      "失速/喘振机理",
+      "实验测量",
+      "解析/降阶模型"
     ]
   },
   {
@@ -21964,6 +23294,39 @@
     ]
   },
   {
+    "id": "W2146000374",
+    "title": "Effect of Impeller Blade Loading on Compressor Stage Performance in a High Specific Speed Range",
+    "date": "2011-07-21",
+    "year": 2011,
+    "authors": [
+      "Takanori SHIBATA",
+      "Manabu Yagi",
+      "Hideo Nishida",
+      "Hiromi Kobayashi",
+      "Masanori Tanaka"
+    ],
+    "affiliations": [
+      "Hitachi (Japan)",
+      "Energy and Environmental Systems Laboratory, Hitachi, Ltd., 2-1, Omika-cho, 7-chome, Hitachi-shi, Ibaraki 319-1221, Japan",
+      "Tsuchiura Research Laboratory, Hitachi Plant Technologies, Ltd., 603 Kandatsu-machi, Tsuchiura-shi, Ibaraki 300-0013, Japan"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.4003659",
+    "abstract": "The authors previously found that compressor stage efficiency in a high specific speed range was significantly improved by employing an increased relative velocity diffusion ratio coupled with a high backsweep angle (Shibata et al., “Performance Improvement of a Centrifugal Compressor Stage by Increasing Degree of Reaction Optimizing Blade Loading of a 3D-Impeller,” ASME Paper No. GT2009-59588). In spite of such a high relative velocity diffusion ratio, the same surge margin as with a conventional design was able to be achieved by using a special front loading distribution with a lightly loaded inducer. In the present study, the blade loading distribution was further optimized in order to achieve a larger surge margin than previously. Four types of fully shrouded impellers were designed, manufactured, and tested to evaluate the effects of blade loading, backsweep angle, and relative velocity diffusion ratio on compressor performance. The design suction flow coefficient was 0.125 and the machine Mach number was 0.87. Test results showed that the developed impeller achieved 3.8% higher stage efficiency and 11% larger surge margin than the conventional design without reducing the pressure coefficient and choke margin. It was concluded that aft loading coupled with a high degree of reaction was a very effective way to improve surge margin as well as stage efficiency. Stator matching was also investigated by changing the design incidence angle, which was shown to have a little influence on surge margin in the present test results.",
+    "keywords": [
+      "centrifugal compressor",
+      "high specific speed",
+      "surge margin",
+      "degree of reaction",
+      "stage efficiency",
+      "angle of incidence"
+    ],
+    "topics_matched": [
+      "失速/喘振机理"
+    ]
+  },
+  {
     "id": "W2011983890",
     "title": "Analysis of Unsteady Tip and Endwall Heat Transfer in a Highly Loaded Transonic Turbine Stage",
     "date": "2011-07-25",
@@ -22233,6 +23596,46 @@
     "topics_matched": [
       "进气畸变",
       "实验测量",
+      "数值仿真"
+    ]
+  },
+  {
+    "id": "W2013338820",
+    "title": "Large Eddy Simulation of the Unsteady Flow in a Radial Compressor Operating Near Surge",
+    "date": "2012-05-08",
+    "year": 2012,
+    "authors": [
+      "Fredrik Hellstrom",
+      "Ephraim J. Gutmark",
+      "Laszlo J. Fuchs"
+    ],
+    "affiliations": [
+      "KTH Royal Institute of Technology",
+      "Department of Mechanics, The Royal Institute of Technology, SE 100 44 Stockholm, Sweden",
+      "University of Cincinnati",
+      "Department of Aerospace Engineeringand Engineering Mechanics, University of Cincinnati, 799 Rhodes Hall, Cincinnati, OH 45221-0070",
+      "Department of Mechanics, The Royal Institute of Technology, SE-100 44 Stockholm, Sweden"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.4003816",
+    "abstract": "The flow in a centrifugal compressor has been computed using large eddy simulation (LES). The investigated geometry is that of a ported shroud compressor with a 10 blade impeller with an exducer diameter of 88 mm. The computational data compares favorably with measured data for the same compressor and operational point. For the considered operational point near surge, the flow field in the entire compressor stage is unsteady. Back-flow occurs in the diffuser, wheel, and the ported shroud channels resulting in back-flow at the walls in the inlet region of the compressor. In the diffuser and volute, the flow is highly unsteady with perturbations that are convected around the volute, affecting the flow field in most of the entire compressor. The mechanism driving this unsteadiness is assessed by flow visualizations, frequency analysis, and correlations of pressure and velocity data in order to gain a more comprehensive understanding of the mechanism leading to stall and surge.",
+    "keywords": [
+      "centrifugal compressor",
+      "surge",
+      "unsteady flow",
+      "large eddy simulation",
+      "backflow",
+      "diffuser",
+      "volute",
+      "impeller",
+      "stall",
+      "flow visualization",
+      "frequency analysis",
+      "pressure fluctuations"
+    ],
+    "topics_matched": [
+      "失速/喘振机理",
       "数值仿真"
     ]
   },
@@ -22535,6 +23938,35 @@
     ]
   },
   {
+    "id": "W2042776307",
+    "title": "Effect of Recirculation Device With Counter Swirl Vane on Performance of High Pressure Ratio Centrifugal Compressor",
+    "date": "2012-06-05",
+    "year": 2012,
+    "authors": [
+      "Hideaki Tamaki"
+    ],
+    "affiliations": [
+      "IHI Corporation (Japan)",
+      "Turbo Machinery and Engine Technology Department, IHI Corporation, 1, Shin-Nakahara-Cho, Isogo-Ku, Yokohama, 235-8501"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.4004820",
+    "abstract": "Centrifugal compressors used for turbochargers need to achieve a wide operating range. The author has developed a high pressure ratio centrifugal compressor with pressure ratio 5.7 for a marine use turbocharger. In order to enhance operating range, two different types of recirculation devices were applied. One is a conventional recirculation device. The other is a new one. The conventional recirculation device consists of an upstream slot, bleed slot and the annular cavity which connects both slots. The new recirculation device has vanes installed in the cavity. These vanes were designed to provide recirculation flow with negative preswirl at the impeller inlet, a swirl counterwise to the impeller rotational direction. The benefits of the application of both of the recirculation devices were ensured. The new device in particular, shifted surge line to a lower flow rate compared to the conventional device.",
+    "keywords": [
+      "centrifugal compressor",
+      "high pressure ratio",
+      "turbocharger",
+      "surge line",
+      "operating range",
+      "impeller inlet flow",
+      "annular cavity"
+    ],
+    "topics_matched": [
+      "失速/喘振机理"
+    ]
+  },
+  {
     "id": "W2020907495",
     "title": "Fluid–Structure Interaction Using a Modal Approach",
     "date": "2012-06-15",
@@ -22825,6 +24257,39 @@
       "Acoustics"
     ],
     "topics_matched": []
+  },
+  {
+    "id": "W1995568260",
+    "title": "Impeller-Vaned Diffuser Interaction in a Centrifugal Compressor at Off Design Conditions",
+    "date": "2012-09-12",
+    "year": 2012,
+    "authors": [
+      "Paolo Gaetani",
+      "Giacomo Persico",
+      "Alessandro Mora",
+      "Vincenzo Dossena",
+      "Carlo Osnaghi"
+    ],
+    "affiliations": [
+      "Politecnico di Milano",
+      "Laboratorio di Fluidodinamica delle Macchine, Dipartimento di Energia, Politecnico di Milano, Via Lambruschini, 4, 20158 Milano, Italy"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.4006295",
+    "abstract": "As centrifugal compressors find a huge number of applications in industry and in aero-engines, the detailed analysis and comprehension of the impeller-vaned diffuser interaction is of interest to improve the efficiency and the operating range. This paper presents the results of a wide experimental campaign devoted to the understanding of the impeller-diffuser interaction; in particular, the paper focuses on the features occurring when the compressor works in off design conditions. Data were taken at three operating points (near surge, best efficiency, and maximum flow rate point) in the impeller-vaned diffuser gap by a fast response probe; the single stage compressor runs at 12,500 RPM giving a peripheral Mach number of 0.77. At first, data are reduced to evidence the main impeller flow features, which are compared at different flow rates. Furthermore time mean diffuser effects on the impeller are commented and finally the impeller-diffuser interaction is discussed. Results evidence the effect of the diffuser on the impeller, mainly in terms of static pressure and flow velocity, which have a strong dependence on the flow rate.",
+    "keywords": [
+      "centrifugal compressor",
+      "off-design conditions",
+      "surge",
+      "static pressure",
+      "flow velocity",
+      "high-speed compressor"
+    ],
+    "topics_matched": [
+      "失速/喘振机理",
+      "实验测量"
+    ]
   },
   {
     "id": "W4237051661",
@@ -23738,6 +25203,44 @@
     ]
   },
   {
+    "id": "W4205825611",
+    "title": "Robust Analysis of Design in Vibration of Turbomachines",
+    "date": "2012-11-01",
+    "year": 2012,
+    "authors": [
+      "Moustapha Mbaye",
+      "Christian Soize",
+      "Jean-Philippe Ousty",
+      "Evangéline Capiez‐Lernout"
+    ],
+    "affiliations": [
+      "Centre National de la Recherche Scientifique",
+      "Paris-Est Sup",
+      "Laboratoire Modélisation et Simulation Multi-Echelle",
+      "Safran Helicopter Engines (France)",
+      "Pôle de recherche et d'enseignement supérieur Université Paris-Est",
+      "Laboratoire de Modélisation et Simulation Multi Echelle, Université Paris-Est, MSME UMR 8208 CNRS, 5 bd Descartes, 77454 Marne-la-Vallée, France; Turbomeca - Safran Group, 64511 Bordes, France e-mail:",
+      "Laboratoire de Modélisation et Simulation Multi Echelle, Université Paris-Est, MSME UMR 8208 CNRS, 5 bd Descartes, 77454 Marne-la-Vallée, France e-mail:",
+      "Turbomeca - Safran Group, 64511 Bordes, France e-mail:"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.4007442",
+    "abstract": "In the context of turbomachinery design, a small variation in the blade characteristics due to manufacturing tolerances can affect the structural symmetry creating mistuning which increases the forced response. However, it is possible to detune the mistuned system in order to reduce the forced response amplification. The main technological methods to introduce detuning are based on modifying either the blade material properties, either the interface between blades and disk, or the blade shapes. This paper presents a robustness analysis of mistuning for a given detuning in blade geometry. Detuning is performed by modifying blade shapes. The different types of blades, obtained by those modifications, are then distributed on the disk circumference. A new reduced-order model of the detuned disk is introduced. It is based on the use of the cyclic modes of the different sectors which can be obtained from a usual cyclic symmetry modal analysis. Finally, the robustness of the computational model responses with respect to uncertainties, is performed with a stochastic analysis using a nonparametric probabilistic approach of uncertainties which allows both the system-parameter uncertainties and the modeling errors to be taken into account.",
+    "keywords": [
+      "detuning",
+      "robustness analysis",
+      "manufacturing tolerances",
+      "model reduction",
+      "model error",
+      "stochastic analysis",
+      "aeroelasticity"
+    ],
+    "topics_matched": [
+      "解析/降阶模型"
+    ]
+  },
+  {
     "id": "W2078769503",
     "title": "Vaned Diffuser Induced Impeller Blade Vibrations in a High-Speed Centrifugal Compressor",
     "date": "2012-11-02",
@@ -23866,6 +25369,41 @@
       "叶尖间隙",
       "失速/喘振机理",
       "实验测量"
+    ]
+  },
+  {
+    "id": "W2027756149",
+    "title": "A Method to Estimate the Performance Map of a Centrifugal Compressor Stage",
+    "date": "2012-11-08",
+    "year": 2012,
+    "authors": [
+      "Michael Casey",
+      "Chris Robinson"
+    ],
+    "affiliations": [
+      "e-mail:",
+      "PCA Engineers",
+      "e-mail:  PCA Engineers Limited, Studio 2, Deepdale Enterprise Park, Deepdale Lane, Nettleham, Lincoln LN2 2LL, UK"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.4006590",
+    "abstract": "A novel approach to calculate the performance map of a centrifugal compressor stage is presented. At the design point four nondimensional parameters (the flow coefficient φ, the work coefficient λ, the tip-speed Mach number M, and the efficiency η) characterize the performance. In the new method the performance of the whole map is also based on these four parameters through physically based algebraic equations which require little prior knowledge of the detailed geometry. The variable empirical coefficients in the parameterized equations can be calibrated to match the performance maps of a wide range of stage types, including turbocharger and process compressor impellers with vaned and vaneless diffusers. The examples provided show that the efficiency and the pressure ratio performance maps of turbochargers with vaneless diffusers can be predicted to within ±2% in this way. More uncertainty is present in the prediction of the surge line, as this is very variable from stage to stage. During the preliminary design the method provides a useful reference performance map based on earlier experience for comparison with objectives at different speeds and flows.",
+    "keywords": [
+      "centrifugal compressor",
+      "performance maps",
+      "flow coefficient",
+      "isentropic efficiency",
+      "pressure ratio",
+      "surge line",
+      "turbocharger",
+      "vaneless diffuser",
+      "vaned diffuser",
+      "empirical calibration",
+      "preliminary design"
+    ],
+    "topics_matched": [
+      "失速/喘振机理"
     ]
   },
   {
@@ -24189,6 +25727,82 @@
     ]
   },
   {
+    "id": "W2027582194",
+    "title": "Performance Improvement of a Return Channel in a Multistage Centrifugal Compressor Using Multiobjective Optimization",
+    "date": "2013-03-25",
+    "year": 2013,
+    "authors": [
+      "Yoshifumi Nishida",
+      "Hiromi Kobayashi",
+      "Hideo Nishida",
+      "Kazuyuki Sugimura"
+    ],
+    "affiliations": [
+      "e-mail:",
+      "Hitachi (Japan)",
+      "e-mail:  Tsuchiura Research Laboratory, Research & Development Group, Hitachi Plant Technologies, Ltd. 603 Kandatsu-machi, Tsuchiura-shi, Ibaraki-ken, 300-0013, Japan",
+      "e-mail:  Department of Advanced Simulation Research, Mechanical Engineering Center, Hitachi Research Laboratory, Hitachi, Ltd. 832-2 Horiguchi, Hitachinaka-shi, Ibaraki-ken, 312-0034, Japan"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.4007518",
+    "abstract": "The effect of the design parameters of a return channel on the performance of a multistage centrifugal compressor was numerically investigated, and the shape of the return channel was optimized using a multiobjective optimization method based on a genetic algorithm to improve the performance of the centrifugal compressor. The results of sensitivity analysis using Latin hypercube sampling suggested that the inlet-to-outlet area ratio of the return vane affected the total pressure loss in the return channel, and that the inlet-to-outlet radius ratio of the return vane affected the outlet flow angle from the return vane. Moreover, this analysis suggested that the number of return vanes affected both the loss and the flow angle at the outlet. As a result of optimization, the number of return vane was increased from 14 to 22 and the area ratio was decreased from 0.71 to 0.66. The radius ratio was also decreased from 2.1 to 2.0. Performance tests on a centrifugal compressor with two return channels (the original design and optimized design) were carried out using two-stage test apparatus. The measured flow distribution exhibited a swirl flow in the center region and a reversed swirl flow near the hub and shroud sides. The exit flow of the optimized design was more uniform than that of the original design. For the optimized design, the overall two-stage efficiency and pressure coefficient were increased by 0.7% and 1.5%, respectively. Moreover, the second-stage efficiency and pressure coefficient were respectively increased by 1.0% and 3.2%. It is considered that the increase in the second-stage efficiency was caused by the increased uniformity of the flow, and the rise in the pressure coefficient was caused by a decrease in the residual swirl flow. It was thus concluded from the numerical and experimental results that the optimized return channel improved the performance of the multistage centrifugal compressor.",
+    "keywords": [
+      "centrifugal compressor",
+      "return channel",
+      "multistage compressor",
+      "multi-objective optimization",
+      "genetic algorithm",
+      "total pressure loss",
+      "outlet flow angle",
+      "flow uniformity",
+      "swirling flow",
+      "pressure coefficient",
+      "design parameter optimization"
+    ],
+    "topics_matched": [
+      "实验测量"
+    ]
+  },
+  {
+    "id": "W2145403132",
+    "title": "Experimental Investigation of High Pressure Ratio Centrifugal Compressor With Axisymmetric and Nonaxisymmetric Recirculation Device",
+    "date": "2013-03-25",
+    "year": 2013,
+    "authors": [
+      "Hideaki Tamaki",
+      "Xinqian Zheng",
+      "Yangjun Zhang"
+    ],
+    "affiliations": [
+      "IHI Corporation (Japan)",
+      "Turbo Machinery and Engine Technology Department, IHI Corporation, 1, Shin-Nakahara-Cho, Isogo-Ku, Yokohama 235-8501, Japan e-mail:",
+      "Tsinghua University",
+      "Tsinghua University, Beijing, China",
+      "State Key Laboratory of Automotive Safety and Energy, Tshingua University, Beijing 100084, China"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.4007579",
+    "abstract": "Centrifugal compressors used for turbochargers are required to have a wide operating range. A recirculation device, which consists of a bleed slot, an upstream slot, and an annular cavity connecting both slots, is often used with them. It improves the incidence angle of the impeller leading edge, i.e., the blade loading of the inducer, at low flow rates due to the recirculation flow supplied to the compressor inlet. However, the compressor efficiency drops when there is a recirculation flow from the bleed slot to the upstream slot. A one dimensional analysis in the first section of this paper showed that the reduction in the compressor efficiency can be lowered by decreasing the pressure drop or reducing the recirculation flow rate within the recirculation device. This study examined the possibility of improvement in the compressor efficiency by the use of a recirculation device with an asymmetric bleed slot. An impeller of a turbocharger compressor is normally contained in a volute. Since the geometry of the volute is not axisymmetric, the impeller is surrounded by an asymmetric flow field. Hence each impeller passage, which is formed by two adjacent full blades, is operated at a different operating point. This means that some of the passages need the improvement in the blade loading by the recirculation device but others do not. There is a possibility that this is realized by a recirculation device with an asymmetrically distributed bleed slot, called a nonaxisymmetric recirculation device in this paper. If the asymmetric bleed slot shortens the average distance between the bleed slot and upstream slot or reduces the area of the bleed slot, it can reduce the pressure drop or recirculation flow rate within the recirculation deviceand, hence, can improve the compressor efficiency. This study discusses the characteristics of high pressure ratio compressors for turbochargers without the recirculation device and those with the recirculation device with an axisymmetric bleed slot. Furthermore, the effects of nonaxisymmetric recirculation devices on the compressor characteristics are experimentally investigated. Two types of nonaxisymmetric recirculation devices were tested. One had the bleed slot of a sine wave pattern. The other had the bleed slot partially channeled in the circumferential direction. There were appropriate positions relative to the volute for both nonaxisymmetric recirculation devices. The compressor efficiency with nonaxisymmetric recirculation devices was higher than that with axisymmetric recirculation devices and the surge lines of the compressor with nonaxisymmetric recirculation devices were located at a flow rate lower than or equal to those with the axisymmetric recirculation devices.",
+    "keywords": [
+      "centrifugal compressor",
+      "turbocharger",
+      "compressor efficiency",
+      "compressor surge",
+      "volute geometry",
+      "high pressure ratio compressor",
+      "compressor characteristics",
+      "one-dimensional analysis",
+      "pressure drop reduction",
+      "low flow rate operation"
+    ],
+    "topics_matched": [
+      "失速/喘振机理",
+      "实验测量"
+    ]
+  },
+  {
     "id": "W2090082971",
     "title": "Dual-Solution and Choked Flow Treatment in a Streamline Curvature Throughflow Solver",
     "date": "2013-06-03",
@@ -24230,6 +25844,44 @@
     ],
     "topics_matched": [
       "稳定性建模"
+    ]
+  },
+  {
+    "id": "W2007968323",
+    "title": "An Impact of Various Shroud Bleed Slot Configurations and Cavity Vanes on Compressor Map Width and the Inducer Flow Field",
+    "date": "2013-06-03",
+    "year": 2013,
+    "authors": [
+      "Subenuka Sivagnanasundaram",
+      "Stephen W. T. Spence",
+      "Juliana M. Early",
+      "Bahram Nikpour"
+    ],
+    "affiliations": [
+      "Queen's University Belfast",
+      "e-mail:",
+      "Queen's University Belfast, Northern Ireland, UK,",
+      "School of Mechanical & Aerospace Engineering, Queen's University, University Road, Belfast BT7 1NN, UK",
+      "Cummins (United Kingdom)",
+      "Cummins Turbo Technologies, Huddersfield, UK"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.4007513",
+    "abstract": "This paper describes an investigation of map width enhancement and a detailed analysis of the inducer flow field due to various bleed slot configurations and vanes in the annular cavity of a turbocharger centrifugal compressor. The compressor under investigation is used in a turbocharger application for a heavy duty diesel engine of approximately 400 hp. This investigation has been undertaken using a computational fluid dynamics (CFD) model of the full compressor stage, which includes a manual multiblock-structured grid generation method. The influence of the bleed slot flow on the inducer flow field at a range of operating conditions has been analyzed, highlighting the improvement in surge and choked flow capability. The impact of the bleed slot geometry variations and the inclusion of cavity vanes on the inlet incidence angle have been studied in detail by considering the swirl component introduced at the leading edge by the recirculating flow through the slot. Further, the overall stage efficiency and the nonuniform flow field at the inducer inlet have been also analyzed. The analysis revealed that increasing the slot width has increased the map width by about 17%. However, it has a small impact on the efficiency, due to the frictional and mixing losses. Moreover, adding vanes in the cavity improved the pressure ratio and compressor performance noticeably. A detail analysis of the compressor with cavity vanes has also been presented.",
+    "keywords": [
+      "centrifugal compressor",
+      "turbocharger",
+      "surge margin",
+      "choked flow",
+      "swirling flow",
+      "stage efficiency",
+      "heavy-duty diesel engines",
+      "non-uniform flow"
+    ],
+    "topics_matched": [
+      "失速/喘振机理",
+      "数值仿真"
     ]
   },
   {
@@ -24308,6 +25960,42 @@
       "失速/喘振机理",
       "实验测量",
       "数值仿真"
+    ]
+  },
+  {
+    "id": "W2066824692",
+    "title": "Flow-Rate Observers in the Suppression of Compressor Surge Using Active Magnetic Bearings",
+    "date": "2013-06-05",
+    "year": 2013,
+    "authors": [
+      "Se Young Yoon",
+      "Zongli Lin",
+      "Wei Jiang",
+      "Paul E. Allaire"
+    ],
+    "affiliations": [
+      "University of Virginia",
+      "e-mail:",
+      "Univ of Virginia, Charlottesville, VA;",
+      "Charles L. Brown Department of Electrical and Computer Engineering, University of Virginia, Charlottesville, VA 22904-4743",
+      "Department of Mechanical and Aerospace Engineering, University of Virginia, Charlottesville, VA 22904-4746"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.4007600",
+    "abstract": "Surge is a dynamic flow instability that can cause extensive damage to compressors and other components. One common challenge that many surge control methods in the literature face when implemented in industrial applications is the unavailability of the high performance actuators and accurate flow rate measurements that are required to suppress surge. In this paper we present the experimental results of employing active magnetic bearings in order to suppress the surge instability in a centrifugal compressor. In addition, we compare how the selection of the flow estimation method affects the effectiveness of the implemented surge suppression controller. The experimental data demonstrates that the best combination of controller and flow estimator tested in this work allows the compressor to operate deep into the former surge region when the controller is activated, moving the minimum flow rate at the surge initiation point by 21%. This allows the compression system to operate at the highest efficiency/pressure point in the characteristic curve, while still retaining a very conservative surge margin separating the allowed compressor operating region from the surge inception point even if unexpected system changes occur.",
+    "keywords": [
+      "compressor surge",
+      "surge suppression",
+      "active magnetic bearings",
+      "flow rate estimation",
+      "centrifugal compressor",
+      "flow instability",
+      "surge margin"
+    ],
+    "topics_matched": [
+      "失速/喘振机理",
+      "实验测量"
     ]
   },
   {
@@ -25780,6 +27468,38 @@
     ]
   },
   {
+    "id": "W2076549484",
+    "title": "Using Unsteady Analysis to Improve the Steady State Computational Fluid Dynamics Assessment of Minimum Flow in a Radial Compressor Stage",
+    "date": "2013-10-24",
+    "year": 2013,
+    "authors": [
+      "Clementine Vézier",
+      "Michael Döllinger",
+      "James M. Sorokes",
+      "Jorge E. Pacheco"
+    ],
+    "affiliations": [
+      "Aero/Thermo Engineer Dresser-Rand Company, 95 Highland Avenue, Suite 205, Bethlehem, PA 18017 e-mail:",
+      "Project Engineer e-mail:",
+      "Principal Engineer e-mail:",
+      "Manager Aero/Thermo Design Engineering e-mail:  Dresser-Rand Company, 500 Paul Clark Drive, Olean, NY 14760"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.4025573",
+    "abstract": "This paper presents a computational fluid dynamics (CFD) study performed to assess the prediction of the minimum stable volume flow for a high Mach number, high head, and high volume flow compressor stage. CFD was run on a “pie slice” or sector stage model in steady-state condition and on a full 360 deg stage model under both steady and unsteady state conditions. The predictions of the minimum stable flow were compared to experimental data. Results showed the CFD performed on the “pie slice” stage model over-predicted the minimum stable flow by 9% compared to the test results, while the transient CFD predicted the minimum stable flow within 5.8%. Flow field comparisons of the impeller between unsteady and steady state CFD revealed that the steady state CFD accurately predicted the flow phenomena until the onset of surge. However, the unsteady flow features could not propagate through the diffuser because of the limitations of the impeller-diffuser interface modeling in the steady state analysis.",
+    "keywords": [
+      "surge",
+      "unsteady CFD",
+      "impeller flow"
+    ],
+    "topics_matched": [
+      "失速/喘振机理",
+      "实验测量",
+      "数值仿真"
+    ]
+  },
+  {
     "id": "W2102777690",
     "title": "Inlet Condition Effects on the Tip Clearance Flow With Zonal Detached Eddy Simulation",
     "date": "2013-10-25",
@@ -26902,6 +28622,48 @@
     ]
   },
   {
+    "id": "W1989913182",
+    "title": "Heat Transfer and Pressure Loss Measurements of Matrix Cooling Geometries for Gas Turbine Airfoils",
+    "date": "2014-08-26",
+    "year": 2014,
+    "authors": [
+      "Carlo Carcasci",
+      "Bruno Facchini",
+      "Marco Pievaroli",
+      "Lorenzo Tarchi",
+      "Alberto Ceccherini",
+      "Luca Innocenti"
+    ],
+    "affiliations": [
+      "University of Florence",
+      "Assistant Professor Department of Industrial Engineering, University of Florence, Florence 50139, Italy e-mail:",
+      "Associate Professor Department of Industrial Engineering, University of Florence, Florence 50139, Italy e-mail:",
+      "Department of Industrial Engineering, University of Florence, Florence 50139, Italy e-mail:",
+      "ERGON Research s.r.l., Florence 50127, Italy e-mail:",
+      "General Electric (Italy)",
+      "GE Oil & Gas, Florence 50127, Italy e-mail:"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.4028237",
+    "abstract": "Matrix cooling systems are relatively unknown among gas turbines manufacturers of the western world. In comparison to conventional turbulated serpentines or pin–fin geometries, a lattice–matrix structure can potentially provide higher heat transfer enhancement levels with similar overall pressure losses. This experimental investigation provides heat transfer distribution and pressure drop of four different lattice–matrix geometries with crossing angle of 45 deg between ribs. The four geometries are characterized by two different values of rib height, which span from a possible application in the midchord region up to the trailing edge region of a gas turbine airfoil. For each rib height, two different configurations have been studied: one having four entry channels and lower rib thickness (open area 84.5%), one having six entry channels and higher rib thickness (open area 53.5%). Experiments were performed varying the Reynolds number Res, based on the inlet subchannel hydraulic diameter, from 2000 to 12,000. Heat transfer coefficients (HTCs) were measured using steady state tests and applying a regional average method; test models have been divided into 20 stainless steel elements in order to have a Biot number similitude with real conditions. Elements are 10 per side, five in the main flow direction, and two in the tangential one. Metal temperature was measured with embedded thermocouples, and 20 thin-foil heaters were used to provide a constant heat flux during each test. A specific data reduction procedure has been developed so as to take into account the fin effectiveness and the increased heat transfer surface area provided by the ribs. Pressure drops were also evaluated measuring pressure along the test models. Uniform streamwise distributions of Nusselt number Nus have been obtained for each Reynolds number. Measurements show that the heat transfer enhancement level Nus/Nu0 decreases with Reynolds but is always higher than 2. Results have been compared with previous literature data on similar geometries and show a good agreement.",
+    "keywords": [
+      "gas turbine airfoils",
+      "heat transfer enhancement",
+      "pressure drop",
+      "heat transfer coefficient",
+      "Nusselt number",
+      "rib height",
+      "fin effectiveness",
+      "constant heat flux",
+      "Reynolds number effects",
+      "trailing edge cooling"
+    ],
+    "topics_matched": [
+      "实验测量"
+    ]
+  },
+  {
     "id": "W1977952480",
     "title": "Visualization and Time-Resolved Particle Image Velocimetry Measurements of the Flow in the Tip Region of a Subsonic Compressor Rotor",
     "date": "2014-08-27",
@@ -26996,6 +28758,47 @@
       "失速/喘振机理",
       "实验测量"
     ]
+  },
+  {
+    "id": "W2092181183",
+    "title": "Structural Analysis of a Small H-Darrieus Wind Turbine Using Beam Models: Development and Assessment",
+    "date": "2014-09-04",
+    "year": 2014,
+    "authors": [
+      "Alessandro Bianchini",
+      "Francesco Cangioli",
+      "Susanna Papini",
+      "Andrea Rindi",
+      "Ennio Antonio Carnevale",
+      "Lorenzo Ferrari"
+    ],
+    "affiliations": [
+      "University of Florence",
+      "Department of Industrial Engineering,University of Florence,Via di Santa Marta 3,Firenze 50139, Italye-mail: bianchini@vega.de.unifi.it",
+      "General Electric (Italy)",
+      "GE Oil & Gas,Via Felice Matteucci 10,Firenze 50127, Italye-mail: francesco.cangioli@ge.com",
+      "Department of Industrial Engineering,University of Florence,Via di Santa Marta 3,Firenze 50139, Italye-mail: susanna.papini@unifi.it",
+      "Department of Industrial Engineering,University of Florence,Via di Santa Marta 3,Firenze 50139, Italye-mail: andrea.rindi@unifi.it",
+      "Department of Industrial Engineering,University of Florence,Via di Santa Marta 3,Firenze 50139, Italye-mail: ennio.carnevale@unifi.it",
+      "Institute for the Chemistry of OrganoMetallic Compounds",
+      "National Research Council",
+      "CNR-ICCOM,National Research Council of Italy,Via Madonna del Piano 10,Sesto Fiorentino 50019, Italye-mail: lorenzo.ferrari@iccom.cnr.it"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.4028212",
+    "abstract": "In the present wind energy research, Darrieus-type vertical axis wind turbines (VAWTs) are increasingly appreciated, especially in small installations. In particular, H-shaped turbines can provide attractive spaces for novel design solutions, aimed at reducing the visual impact of the rotors and then at improving their degree of integration with several installation contexts (e.g., a built environment); moreover, novel small rotors are thought to be able in the near future to make large use also of new and cheaper materials (e.g., plastic or light alloys) which could notably reduce the final cost of the produced energy. As a consequence, the structural analysis of the rotors becomes more and more important: a continuous check between the design solutions needed to maximize the aerodynamic performance of the blades and the structural constraints must be provided. In addition, the requirements of international standards for certification encourage the development of proper numerical tools, possibly with low computational costs for the manufacturers. In this study, the structural analysis of a novel three-helix-bladed Darrieus turbine is presented; the turbine is a real industrial machine almost entirely produced with plastic with a new complex aesthetic design. In detail, a structural modeling based on beam elements has been developed and assessed in comparison to more complex models, as it was thought to provide a notable reduction of the computational cost of the simulations with an acceptable decrease of the accuracy. Moreover, the 1D structural model was exploited to verify the capabilities of a novel software, able to verify the dynamic response of the wind turbine in real functioning, i.e., with mechanical loads and interactions with the wind flow. Benefits and drawbacks of the proposed modeling approach are finally discussed by analyzing both the calculation time and the accuracy of the simulations.",
+    "keywords": [
+      "H-Darrieus wind turbine",
+      "vertical axis wind turbine",
+      "small wind turbines",
+      "beam element model",
+      "structural analysis",
+      "dynamic response",
+      "computational complexity reduction",
+      "wind turbine certification"
+    ],
+    "topics_matched": []
   },
   {
     "id": "W1971227642",
@@ -27227,6 +29030,40 @@
       "失速/喘振机理",
       "实验测量",
       "数值仿真"
+    ]
+  },
+  {
+    "id": "W1965282675",
+    "title": "Secondary Flows, Endwall Effects, and Stall Detection in Axial Compressor Design",
+    "date": "2014-09-23",
+    "year": 2014,
+    "authors": [
+      "Milan B. Banjac",
+      "Milan Petrović",
+      "Alexander Wiedermann"
+    ],
+    "affiliations": [
+      "University of Belgrade",
+      "Faculty of Mechanical Engineering, University of Belgrade, Belgrade 11120, Serbia e-mail:",
+      "MAN Diesel and Turbo SE, Oberhausen 46145, Germany e-mail:"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.4028648",
+    "abstract": "This paper describes a methodology and a fully tested and calibrated mathematical model for the treatment of endwall effects in axial compressor aerodynamic calculations. Additional losses and deviations caused by the clearance and secondary flows are analyzed. These effects are coupled with endwall boundary layer losses (EWBL) and blockage development. Stall/surge detection is included, and mutual interaction of different loss mechanisms is considered. Individual mathematical correlations for different effects have been created or adopted from earlier papers with the aim of forming one integral model that is completely described in this paper. Separate mathematical correlations and calibration measures are discussed in detail in the first part of the paper. The developed overall model is suitable for application in two-dimensional (2D) or mean-line compressor flow calculations. During the development, it was tested, calibrated, and validated using throughflow calculations comparing numerical results with experimental data for a large number of test cases. These test cases include compressors with very different configurations and operating ranges. The data on the compressors were taken from the open literature or obtained from industrial partners.",
+    "keywords": [
+      "axial compressor",
+      "endwall effects",
+      "secondary flow",
+      "stall detection",
+      "surge detection",
+      "mean-line analysis",
+      "loss correlations",
+      "compressor aerodynamic design"
+    ],
+    "topics_matched": [
+      "失速/喘振机理",
+      "实验测量"
     ]
   },
   {

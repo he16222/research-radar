@@ -26,8 +26,8 @@
       "Paduano"
     ],
     "aliases": [],
-    "total": 72,
-    "avg_relevance": 2.5,
+    "total": 75,
+    "avg_relevance": 2.6,
     "preset": true,
     "custom": false
   },
@@ -55,8 +55,29 @@
       "Institute of Aeroelasticity",
       "Fan and Compressor"
     ],
-    "total": 50,
+    "total": 51,
     "avg_relevance": 2.5,
+    "preset": true,
+    "custom": false
+  },
+  {
+    "name": "Duke Aeroelasticity",
+    "institution": "Duke University",
+    "pis": [
+      "Hall",
+      "Kielb",
+      "Spiker",
+      "Richard Hollenbach",
+      "Clark",
+      "Dowell"
+    ],
+    "aliases": [
+      "Duke University",
+      "Thomas Lord Department of Mechanical Engineering",
+      "Department of Mechanical Engineering and Material Science"
+    ],
+    "total": 49,
+    "avg_relevance": 2.6,
     "preset": true,
     "custom": false
   },
@@ -81,27 +102,6 @@
     "custom": false
   },
   {
-    "name": "Duke Aeroelasticity",
-    "institution": "Duke University",
-    "pis": [
-      "Hall",
-      "Kielb",
-      "Spiker",
-      "Richard Hollenbach",
-      "Clark",
-      "Dowell"
-    ],
-    "aliases": [
-      "Duke University",
-      "Thomas Lord Department of Mechanical Engineering",
-      "Department of Mechanical Engineering and Material Science"
-    ],
-    "total": 48,
-    "avg_relevance": 2.6,
-    "preset": true,
-    "custom": false
-  },
-  {
     "name": "Beihang BUAA",
     "institution": "Beihang University",
     "pis": [
@@ -110,7 +110,7 @@
       "Xu Dong"
     ],
     "aliases": [],
-    "total": 46,
+    "total": 47,
     "avg_relevance": 3.0,
     "preset": true,
     "custom": false
@@ -173,7 +173,7 @@
       "IISc",
       "Department of Aerospace Engineering"
     ],
-    "total": 37,
+    "total": 38,
     "avg_relevance": 2.4,
     "preset": true,
     "custom": false
@@ -187,7 +187,7 @@
       "Carl M. Sangan"
     ],
     "aliases": [],
-    "total": 32,
+    "total": 33,
     "avg_relevance": 2.4,
     "preset": true,
     "custom": false
@@ -224,8 +224,8 @@
       "Xinqian Zheng"
     ],
     "aliases": [],
-    "total": 23,
-    "avg_relevance": 2.6,
+    "total": 24,
+    "avg_relevance": 2.5,
     "preset": true,
     "custom": false
   },
@@ -378,6 +378,13 @@
     "avg_relevance": 2.2,
     "preset": true,
     "custom": false
+  },
+  {
+    "name": "★ Hui Tang",
+    "institution": "（自动识别）",
+    "total": 15,
+    "avg_relevance": 2.3,
+    "preset": false
   },
   {
     "name": "★ Luca di Mare",
