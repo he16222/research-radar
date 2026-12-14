@@ -5898,6 +5898,45 @@
     "groups": []
   },
   {
+    "id": "e65c25d0155c",
+    "title": "Three-Dimensional Flow Field Characterization and Blockage Effects in an Open-Jet Probe Calibration Wind Tunnel",
+    "abstract": "This article presents a detailed investigation into the 3-D flow field characterization and blockage effects in an open-jet probe calibration wind tunnel, utilizing a wide array of advanced measurement techniques. The design of the calibration wind tunnel, along with the sensor setup and associated uncertainties, is thoroughly described. An analysis of Mach number calculation errors highlights the unexpectedly high significance of humidity measurement in achieving accurate results. This study employs hot-wire anemometry, five-hole probes, Kiel probes, and stereo particle image velocimetry to characterize the flow in the measurement section of the probe calibration wind tunnel. These techniques are used to evaluate both the Mach number and the turbulence intensity distribution, revealing a high-quality flow field. Furthermore, stereo particle image velocimetry and computational fluid dynamics analyses are integrated to explore the interaction between the core jet of the calibration wind tunnel and the probe. An experimental investigation examines the occurrence of blockage effects, such as upstream flow disturbances caused by probe-nozzle interactions, across varying Mach numbers and probe diameters. From this analysis, an empirical equation is proposed to predict the onset of blockage, providing a valuable tool to avoid suboptimal calibration conditions.",
+    "authors": [
+      "Konstantin Speck",
+      "Carlos Mendoza",
+      "Patrick Steudel",
+      "Rares Cotenescu",
+      "Volker Gümmer"
+    ],
+    "affiliations": [
+      "Technical University of Munich",
+      "Technical University of Munich Institute of Turbomachinery and Flight Propulsion, TUM School of Engineering and Design, ,   , Garching bei München, Germany, 85748",
+      "Boltzmannstrasse 15 TUM - Chair of Turbomachinery and Flight Propulsion Garching, Bavaria 85748 Germany",
+      "Ackermannstr. 1 München, 80797 Germany"
+    ],
+    "date": "2025-12-10",
+    "year": 2025,
+    "url": "https://doi.org/10.1115/1.4070356",
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "pdf_url": "",
+    "summary_zh": "本文针对开口射流探针校准风洞，综合热线、五孔探针、Kiel探针与立体PIV测量，并结合CFD，表征测量段三维流场与湍流度分布，评估马赫数计算误差及湿度测量的显著影响，研究不同马赫数和探针直径下探针-喷管相互作用引起的堵塞效应，并提出预测堵塞起始的经验公式。",
+    "method": "实验测量（热线、五孔探针、Kiel探针、立体PIV）与CFD仿真相结合，覆盖不同马赫数和探针直径工况，并分析传感器不确定度与马赫数计算误差。",
+    "innovation": "集成多种先进测量技术系统表征开口射流校准风洞三维流场，量化湿度对马赫数计算的影响，并首次提出预测探针堵塞起始的经验公式以规避次优校准条件。",
+    "conclusions": "测量段流场品质高，湍流度与马赫数分布均匀；湿度测量对马赫数计算精度影响显著；探针-喷管相互作用导致的堵塞起始可由所提经验公式预测。",
+    "limitations": "摘要未给出具体马赫数范围、湍流度数值及经验公式形式，且未涉及旋转机械内部非定常流动。",
+    "tags": [
+      "实验测量",
+      "数值仿真",
+      "其他"
+    ],
+    "relevance": 2,
+    "relevance_reason": "论文研究探针校准风洞的流场表征与堵塞效应，属实验测量与校准技术，与风扇/压气机RI-NSV机理、预测或控制无直接关联，仅对实验测量方法有参考价值。",
+    "has_fulltext": false,
+    "fetched_at": "2026-12-14",
+    "groups": []
+  },
+  {
     "id": "4a4814f71384",
     "title": "Shape optimisation to enhance flow-induced vibration of a cylinder using Bayesian optimisation",
     "abstract": "Bayesian optimisation with Gaussian process regression was performed to optimise the shape of an elastically mounted cylinder undergoing transverse flow-induced vibration. The vibration amplitude and mean power coefficient were obtained from two-dimensional numerical simulations, with Reynolds number $Re = 100$. First, shape optimisation was performed to maximise the amplitude of undamped vibrations. The optimised shape was found to be a thin crescent cylinder aligned perpendicular to the oncoming flow. The optimised shapes exhibited simultaneous vortex-induced vibration and galloping, a response which was not observed for other cylinder geometries at the same Reynolds number. Shape optimisation was also performed to maximise the power coefficient, where the power generation device was modelled as a linear damper. The power-optimised cylinders were also thin crescents, but with greater curvature compared with the amplitude-optimised cylinders. Compared with a circular cylinder, improvements in the power coefficient and efficiency of up to $523\\,\\%$ and $152\\,\\%$, respectively, were obtained.",
@@ -8899,6 +8938,41 @@
     "relevance_reason": "论文研究畸变进气引起的旋转低能涡和压气机不稳定，与旋转不稳定性（RI）现象相关，但未涉及非同步振动（NSV）或RI-NSV机理、预测与控制。",
     "has_fulltext": false,
     "fetched_at": "2026-05-11",
+    "groups": []
+  },
+  {
+    "id": "f8645eecf668",
+    "title": "Wall-Modeled Large-Eddy Simulation of a Transonic Gas Turbine Vane—Part I: Model Setup and Assessment of Turbulent Length Scales",
+    "abstract": "The implementation of a wall-modeled large eddy simulation (WMLES) model combined with an immersed boundary method (IBM) to investigate the detailed aerodynamics of a gas turbine stator operating in a transonic regime is introduced in this study. In Part I, the potential of scale-resolved simulations within the WMLES framework is exploited by analyzing length scales and coherent structures within the wake. After a validation of the numerical model against experimental data and the identification of the optimal computational grid for balancing cost and accuracy, the presence of coherent vortices within the wake is underscored by the findings, characterized by sizes approximately 0.05 times the chord length and exhibiting primarily isotropic behavior in the cascade plane. Moreover, analysis of velocity fluctuations’ probability density functions reveals that the turbulence released is predominantly two-dimensional. Concurrently, examination of pressure signals shows the persistence of a stabilization frequency well beyond the trailing edges of the cascade contrasting with the shedding frequency. Finally, it is demonstrated that as the flow traverses the cascade, its average turbulent content escalates by roughly three orders of magnitude compared to the inflow turbulence levels.",
+    "authors": [
+      "Francesco De Vanna",
+      "Ernesto Benini"
+    ],
+    "affiliations": [
+      "University of Padua",
+      "Università degli studi di Padova Dipartimento di Ingegneria Industriale, , Via Venezia, 1,  , Padova, Italy, 35121",
+      "Via Venezia 1 Padova, n 35131 Italy",
+      "Via Venezia, 1 Padova, 35131 Italy"
+    ],
+    "date": "2025-09-12",
+    "year": 2025,
+    "url": "https://doi.org/10.1115/1.4069131",
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "pdf_url": "",
+    "summary_zh": "本文采用壁面模化大涡模拟结合浸没边界法，对跨音速燃气涡轮静叶栅进行高保真数值研究，验证模型并确定最优网格，揭示尾迹中约0.05弦长的相干涡结构及二维湍流特征，发现稳定频率在尾缘下游持续存在，湍流含量沿叶栅增大约三个量级。",
+    "method": "数值方法：壁面模化大涡模拟（WMLES）结合浸没边界法（IBM），针对跨音速燃气涡轮静叶栅，与实验数据对比验证并开展网格收敛性分析。",
+    "innovation": "将WMLES与IBM结合用于跨音速涡轮静叶栅的尺度解析模拟，系统分析尾迹湍流长度尺度、相干结构及压力信号频谱特征，兼顾计算成本与精度。",
+    "conclusions": "尾迹中存在尺寸约0.05倍弦长的相干涡，叶栅平面内近似各向同性；湍流以二维为主；压力信号显示稳定频率在尾缘下游持续存在，与脱落频率形成对比；湍流含量沿叶栅增大约三个量级。",
+    "limitations": "仅针对静叶栅跨音速工况，未涉及旋转转子、非定常来流或流固耦合，且摘要未给出具体雷诺数、马赫数及网格规模等参数。",
+    "tags": [
+      "数值仿真",
+      "其他"
+    ],
+    "relevance": 2,
+    "relevance_reason": "论文研究跨音速涡轮静叶栅的WMLES数值方法与尾迹湍流结构，未直接涉及RI-NSV机理、预测或控制，但对叶轮机械非定常流动数值模拟有方法参考价值。",
+    "has_fulltext": false,
+    "fetched_at": "2026-12-14",
     "groups": []
   },
   {
@@ -20768,6 +20842,46 @@
     "groups": []
   },
   {
+    "id": "f6a1c601d9b7",
+    "title": "Measurements of Turbulence in Compressible Low-Density Flows at the Inlet of a Transonic Linear Cascade With and Without Unsteady Wakes",
+    "abstract": "In the present work, hot-wire anemometry was employed for the characterization of the turbulent field at the inlet of a high-speed low-pressure turbine cascade, in terms of turbulence intensity and integral length scales. This work addresses two major topics relevant to the turbomachinery field: the application of hot-wire anemometry in transonic and rarefied flow regimes and the decoupling of the deterministic and the stochastic fluctuations when measuring unsteady phenomena. In compressible and rarefied flows, a hot-wire is strongly sensitive to both density and velocity fluctuations, and the commonly used Nusselt–Reynolds correlations are not valid. In this article, a nondimensional calibration methodology, based on Nusselt, Reynolds, and Knudsen numbers, was coupled with a sensitivity analysis and employed to postprocess the experimental dataset, allowing to decouple the fluctuations of density and velocity and to compute the turbulence parameters. In the presence of unsteady wakes generated upstream of the cascade, two different phase-locked averaging techniques were employed to distinguish the wake deterministic fluctuations from the background turbulence intensity.",
+    "authors": [
+      "Giacomo Pastorino",
+      "Loris Simonassi",
+      "Gustavo Lopes",
+      "Elissavet Boufidi",
+      "Fabrizio Fontaneto",
+      "Sergio Lavagnoli"
+    ],
+    "affiliations": [
+      "Von Karman Institute for Fluid Dynamics",
+      "University of Liège",
+      "Université de Liège Département d’Aérospatiale et Mécanique, , Liège B-4000 , Belgium",
+      "Von Karman Institute for Fluid Dynamics Turbomachinery and Propulsion Department, , Rhode Saint Genèse 1640 , Belgium ;",
+      "von Karman Institute for Fluid Dynamics Turbomachinery and Propulsion Department, , Rhode Saint Genèse 1640 , Belgium"
+    ],
+    "date": "2024-02-26",
+    "year": 2024,
+    "url": "https://doi.org/10.1115/1.4064369",
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "pdf_url": "",
+    "summary_zh": "本文针对跨音速低压涡轮叶栅进口，采用热线风速仪测量可压缩稀薄流中的湍流场，提出基于努塞尔数、雷诺数与克努森数的无量纲标定方法，解耦密度与速度脉动，并利用两种锁相平均技术分离尾迹确定性脉动与背景湍流。",
+    "method": "实验研究：热线风速仪测量跨音速低压涡轮线性叶栅进口湍流，涵盖可压缩稀薄流工况，结合无量纲标定、敏感性分析与锁相平均后处理。",
+    "innovation": "提出基于Nu-Re-Kn的无量纲热线标定方法，突破传统Nu-Re关联式在可压缩稀薄流中的失效限制，实现密度与速度脉动解耦及尾迹确定性/随机脉动分离。",
+    "conclusions": "所提标定与后处理方法可在跨音速稀薄流中有效解耦密度和速度脉动并计算湍流强度与积分尺度；两种锁相平均技术能区分上游非定常尾迹的确定性脉动与背景湍流。",
+    "limitations": "研究对象为低压涡轮叶栅而非风扇/压气机，未涉及旋转不稳定性或非同步振动，热线测量在强可压缩稀薄流中的精度与空间分辨率受限。",
+    "tags": [
+      "实验测量",
+      "其他"
+    ],
+    "relevance": 2,
+    "relevance_reason": "论文聚焦跨音速稀薄流热线湍流测量与尾迹/湍流脉动分离方法，可为风扇/压气机非定常来流与尾迹湍流表征提供实验测量参考，但未直接涉及RI-NSV机理、预测或控制。",
+    "has_fulltext": false,
+    "fetched_at": "2026-12-14",
+    "groups": []
+  },
+  {
     "id": "ef19e5ef6c58",
     "title": "Purge–Mainstream Interactions in a Turbine Stage With Rotor Endwall Contouring",
     "abstract": "Abstract Purge flows are prevalent in modern gas turbine design, allowing for increased turbine entry temperatures. The purge flow passes through a rim seal and interacts with the mainstream flow, modifying the blade secondary flow structures and reducing stage efficiency. These structures may be controlled using end wall contouring (EWC), though experimental demonstration of their benefit is seldom reported in the literature. The optically accessible turbine at the University of Bath was designed to directly measure and visualize the flow field within the blade passage for a rotor with EWC. The single-stage turbine enables phase-locked flow field measurements with volumetric particle image velocimetry (PIV). Purge flow was supplied to investigate a range of operating conditions in which the secondary flow structures were modified. The modular turbine rotor allowed for expedient change of a bladed ring, or bling, featuring non-axisymmetric EWC. The identified secondary flow structures were the pressure-side leg of the horse shoe vortex (PS-HSV) and an egress vortex (EV) of concurrent rotational direction. An increase in purge flowrate monotonically shifted the EV toward the suction-side (SS) of the adjacent blade. The migration of the PS-HSV toward the SS caused the two aforementioned vortices to merge. The EWC rotor design included a leading-edge (LE) feature to alter the PS-HSV and a trough to guide the EV low spanwise in the passage and maintain displacement from the adjacent suction-side. The EWC rotor was found to be effective at altering the formation and positioning of the secondary flow structures at a range of purge flow conditions.",
@@ -21406,6 +21520,52 @@
     "has_fulltext": false,
     "fetched_at": "2026-05-11",
     "groups": []
+  },
+  {
+    "id": "3d2bdfff2911",
+    "title": "Compressor Water Extraction",
+    "abstract": "The effect of putting a bleed slot behind the rotor or stator of a modern representative intermediate pressure compressor stage has been investigated using a purpose-built test rig. The first part of the paper goes over the construction and operation of a rig, which for the first time allows for accurate measurement of water extraction and rapid testing of a variety of bleed slot geometries. Using this test rig, it was found that the use of a bleed slot behind the rotor increases water extraction by up to 40 percentage points compared to placing it behind the stator. The overall extraction efficiency for the rotor exit was above 70% for all bleed rates considered from 0% to 30% and is relatively constant. Whilst rotor exit bleed might be advantageous for water extraction, further improvements in extraction efficiency are required for future engines with low fan speed and low blade solidity. The final part of the paper looks at the effect of a bleed lip protrusion to improve water extraction, as this can be retrofitted in engines. An extra 5 percentage points can be achieved by doing this without a penalty operability. This has been explained using 3D computational fluid dynamics by examining the flow separation topology.",
+    "authors": [
+      "Judith R. Farman",
+      "I. J. Day",
+      "Tony M. J. Dickens",
+      "James V. Taylor",
+      "Zahid Hussain"
+    ],
+    "affiliations": [
+      "University of Cambridge",
+      "University of Cambridge Whittle Laboratory, , Cambridge CB3 0DY , UK",
+      "1 JJ Thomson Avenue Cambridge, CB30DY United Kingdom",
+      "Cambridge University Engineering Department, 1, JJ Thomson Avenue, Cambridge, Cambridgeshire CB3 0DY United Kingdom",
+      "1 JJ Thompson Avenue Cambridge, Cambridgeshire CB3 0DY United Kingdom",
+      "Whittle Laboratory JJ Thomson Ave Cambridge, CB3 0DY United Kingdom",
+      "Rolls-Royce (United Kingdom)",
+      "Rolls-Royce plc , Moor Lane, Derby, DE24 9HY , UK",
+      "Rolls-Royce Plc Moor Lane Derby, Derbyshire DE24 9HY United Kingdom"
+    ],
+    "date": "2024-01-29",
+    "year": 2024,
+    "url": "https://doi.org/10.1115/1.4064419",
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "pdf_url": "",
+    "summary_zh": "本文针对现代中压压气机级，搭建专用试验台研究转子或静子后放气槽对水抽取的影响。结果表明转子后放气槽较静子后最多提高40个百分点，0%~30%放气率下抽取效率均超70%且较稳定；放气唇凸起可再提高5个百分点且不损失可操作性，并用三维CFD从流动分离拓扑解释。",
+    "method": "实验测量与三维CFD结合：专用试验台测量不同放气槽几何的水抽取效率，放气率0%~30%，并分析放气唇凸起与流动分离拓扑。",
+    "innovation": "首次实现水抽取的精确测量与多种放气槽几何的快速测试，并评估可工程加装的放气唇凸起对水抽取的提升及可操作性影响。",
+    "conclusions": "转子后放气槽较静子后水抽取提高最多40个百分点，0%~30%放气率下效率均超70%；放气唇凸起可再提高5个百分点且无操作性损失。",
+    "limitations": "摘要未涉及旋转不稳定性或非同步振动，且低风扇转速、低叶片稠度下抽取效率仍需提升。",
+    "tags": [
+      "机匣处理与流动控制",
+      "实验测量",
+      "数值仿真"
+    ],
+    "relevance": 2,
+    "relevance_reason": "论文研究压气机放气槽水抽取与流动控制，属压气机流动控制与实验/CFD方法，但与RI-NSV机理、预测或控制无直接关联。",
+    "has_fulltext": false,
+    "fetched_at": "2026-12-14",
+    "groups": [
+      "Cambridge Whittle Lab"
+    ]
   },
   {
     "id": "676a10bd8404",
@@ -35464,6 +35624,43 @@
     "has_fulltext": false,
     "fetched_at": "2026-05-11",
     "groups": []
+  },
+  {
+    "id": "97e7c8acfaa3",
+    "title": "The Effects of Reynolds Number on the Stall and Pre-Stall Behavior of Compact Axial Compressors",
+    "abstract": "Compact axial compression systems are of interest to the domestic appliance industry. The associated low Reynolds number leads to high losses compared to large-scale compressors due to a transitional flow field with large regions of separation. Operation off design and close to stall leads to unsteady flow that generates increased noise radiation. This paper investigates how Reynolds number variations affect the three-dimensional flow-field in a compact compressor when operating prior to stall and how this relates to both the unsteady behavior near stall and the compressor in stall characteristics. An experimental study has been conducted using a scaled-up single stage axial compressor across a Reynolds number range of to . Steady and unsteady casing static pressure measurements, along with rotor downstream unsteady flow velocity measurements have been used to observe the rotor flow field over a range of operating conditions including the design point, the near stall region, and the condition immediately after stall inception. These measurements have been repeated at several Reynolds numbers. The steady results showed that, below a critical value of 60,000, as the Reynolds number reduces, the pressure rise coefficient of the compressor decreases. This fall off in performance corresponds to an increase in the compressor rotor secondary flows. As the Reynolds number reduced from 60,000 to 20,000 the hub and casing end wall separations were found to double in size, eventually occupying 40% of the passage area downstream of the rotor. The casing unsteady pressure measurements were used to produce spectra that feature a broadband hump at around 50% of the blade passing frequency. The magnitude of this hump increases with reducing flow coefficient and at Reynolds numbers below the critical value, multiple equally spaced peaks also appear around the 50% blade passing frequency prior to stall. The spacing of these peaks has been found to be exactly equal to the measured stall cell speed once rotating stall is established. When operating in stall, the stall cell is found to increase in size and slow down as Reynolds number decreases. For a Reynolds number decrease from 60,000 to 20,000 the cell size increased by 15% at the same time as the speed decreased by 4%. The measured spectra and observed flow structures show that disturbances exist prior to stall at frequencies consistent with the frequencies within stall. The size of the stall cell that forms is related to the extent of the three-dimensional flow-field present prior to stall. Below a critical value, all of these flow features are highly sensitive to Reynolds number.",
+    "authors": [
+      "Jack Hutchings",
+      "Cesare A. Hall"
+    ],
+    "affiliations": [
+      "University of Cambridge",
+      "Whittle Laboratory, University of Cambridge, Cambridge CB3 0DY, UK"
+    ],
+    "date": "2021-08-10",
+    "year": 2021,
+    "url": "https://doi.org/10.1115/1.4051502",
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "pdf_url": "",
+    "summary_zh": "本文实验研究紧凑轴流压气机在低雷诺数下近失速与失速行为，采用放大的单级压气机，测量机匣稳态/非稳态压力及转子下游速度。发现临界雷诺数6万以下性能下降、端壁分离增大；失速前出现约50%叶片通过频率的宽带驼峰及等间距峰值，其间距等于失速团速度，且失速团尺寸随雷诺数降低而增大、速度减慢。",
+    "method": "实验研究，采用放大单级轴流压气机，在雷诺数2万至6万以上范围，进行机匣稳态/非稳态压力测量和转子下游非稳态速度测量，覆盖设计点、近失速和失速起始后工况。",
+    "innovation": "揭示了低雷诺数下失速前扰动频谱与失速团频率的一致性，并定量关联了失速前三维流动范围与失速团尺寸，强调了临界雷诺数下流动特征的高敏感性。",
+    "conclusions": "雷诺数从6万降至2万时，轮毂和机匣端壁分离区尺寸翻倍，占转子下游通道面积40%；失速团尺寸增大15%、速度降低4%；失速前出现约50%叶片通过频率的等间距峰值，间距等于失速团速度。",
+    "limitations": "摘要未提供具体压气机几何参数、雷诺数精确定义及测量不确定度，且仅针对紧凑型单级压气机，结论普适性需进一步验证。",
+    "tags": [
+      "失速/喘振机理",
+      "实验测量",
+      "旋转不稳定性 RI"
+    ],
+    "relevance": 3,
+    "relevance_reason": "论文研究近失速非定常扰动与失速团特性，涉及与旋转不稳定性相关的失速前扰动频谱，但未直接关联非同步振动或RI-NSV机理与控制。",
+    "has_fulltext": false,
+    "fetched_at": "2026-12-14",
+    "groups": [
+      "Cambridge Whittle Lab",
+      "Duke Aeroelasticity"
+    ]
   },
   {
     "id": "dd9c4c782123",
